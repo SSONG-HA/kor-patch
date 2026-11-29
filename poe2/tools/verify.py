@@ -171,9 +171,27 @@ def coverage():
             print("   %-12s %d개" % (label, len(data)))
 
 
+def name_consistency():
+    """UI 사전이 젬·유니크·베이스·트리의 정식 이름과 어긋나지 않는지 확인합니다."""
+    official = {}
+    for fname in ("gems.json", "uniques.json", "bases.json", "tree_names.json"):
+        path = os.path.join(DATA, fname)
+        if os.path.exists(path):
+            for k, v in json.load(open(path, encoding="utf-8")).items():
+                official.setdefault(k, v)
+    conflicts = []
+    path = os.path.join(DATA, "ui_ko.json")
+    if os.path.exists(path) and official:
+        for k, v in json.load(open(path, encoding="utf-8")).items():
+            if k in official and official[k] != v:
+                conflicts.append((k, v, official[k]))
+    check("UI 문구 == 정식 이름 (%d개 이름)" % len(official), not conflicts, str(conflicts[:3]))
+
+
 def main() -> int:
     syntax_checks()
     shape_parity()
+    name_consistency()
     font_metrics()
     coverage()
     print()

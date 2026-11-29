@@ -1,0 +1,23 @@
+{
+"#cascadeperPowerChargeremoved": "제거된 권능 충전 하나당 연속 %1",
+"#maximumBeamTarget": "최대 광선 대상 %1개",
+"AuramakesSmitestrike#targetwithlightning": "오라 효과를 받는 동안 징벌의 번개 타격 대상 %1",
+"Canhaveupto#activespinningblade": "활성화된 회전 칼날 최대 %1개 보유 가능",
+"CursedGroundfromSupportedSkillsTriggersBurstingToadevery#seconds": "보조 대상 스킬로 생성된 저주받은 지대가 %1초마다 터지는 두꺼비 발동",
+"EachArrowleaves#SporePod": "화살마다 포자 주머니 %1개 남김",
+"Gain#FlaskChargewhenyouHitaCursedEnemy,nomorethanonceevery#seconds": "저주받은 적 명중 시 플라스크 %1 충전, 3초마다 최대 1번 충전",
+"Maximum#AscendedSentinelofAbsolution": "승급한 면죄의 파수꾼 최대 %1마리",
+"Maximum#Field": "장 최대 %1개",
+"Maximum#Ragestorm": "격노 폭풍 최대 %1개",
+"Maximum#SummonedAgonyCrawler": "소환된 고통의 벌레 최대 %1마리",
+"Maximum#SummonedGolem": "소환된 골렘 최대 %1마리",
+"Maximum#SummonedHolyRelic": "신성한 유물 최대 %1개 소환",
+"Maximum#SummonedRareSentinelofDominance": "희귀 지배의 파수꾼 최대 %1명 소환",
+"Maximum#SummonedReaper": "소환된 수확자 최대 %1마리",
+"ProjectilescanFork#additionalTime": "투사체가 %1회 추가로 갈라질 수 있음",
+"Projectilesfiredfromexplosioncanapplynomorethan#newShell": "폭발로 발사된 투사체가 새로운 껍질을 최대 %1개까지 적용 가능",
+"Summons#LivingLightningMinion": "살아 있는 번개 소환수 %1마리 소환",
+"Summons#SkeletonGeneral": "해골 장군 %1마리 소환",
+"SupportedNon-InstantSkillshave#CooldownUse": "비-즉시 시전 보조 대상 스킬의 재사용 횟수 %1회",
+"Throwupto#additionalTrapifdualwielding": "쌍수 사용 시 덫 최대 %1개 추가 투척"
+}

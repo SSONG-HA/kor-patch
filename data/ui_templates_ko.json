@@ -1,0 +1,14 @@
+{
+ "Level: 20 (Max)": "레벨: %1 (최대)",
+ "Cost: 46 Life": "소모: 생명력 %1",
+ "Cost: 624 Energy Shield": "소모: 에너지 보호막 %1",
+ "Cost: 5% Mana": "소모: 마나 %1%",
+ "Cost: 47 Mana per second": "소모: 초당 마나 %1",
+ "Cost: 28 Mana, 28 Life, 28 Energy Shield": "소모: 마나 %1, 생명력 %2, 에너지 보호막 %3",
+ "Cooldown Time: 8.00 sec (3 uses)": "재사용 대기시간: %1초 (%2회 사용)",
+ "Reservation Override: 20% Mana": "점유 대체: 마나 %1%",
+ "Legacy Gem": "레거시 젬",
+ "Gem only exists in Standard League": "스탠다드 리그에만 존재하는 젬",
+ "Soul Gain Prevention: 8 sec": "영혼 획득 방지: %1초",
+ "Limited to Level 30": "레벨 %1 제한"
+}

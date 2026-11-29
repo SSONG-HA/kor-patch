@@ -22,6 +22,10 @@ src/KR2/                 PoE2 런타임 + 사전 + 폰트 아틀라스  → 배�
   Fonts/kr_*.png         크기별 글리프 아틀라스 (12~64px) + kr_full.png(11,172자 폴백)
   Fonts/metrics.lua      아틀라스 메트릭 (반드시 PNG 와 같은 실행에서 생성)
 tools/                   PoE1 데이터 파이프라인 (poedb)
+  gems.py                젬 이름, passives.py 패시브, items.py 아이템, cluster.py·legion.py 주얼
+  skills.py              젬 툴팁의 설명문·능력치 문장·태그 (poedb us/kr 젬 페이지 대조)
+  emit_lua.py            data/*.json → src/KR/Data/{exact,templates}.lua
+  bake_font.py           사전에 쓰인 모든 글자로 PNG 아틀라스 + metrics.lua 생성
 poe2/tools/              PoE2 데이터 파이프라인 (poe2db + PoB2 데이터)
 scripts/make_payload.py  src/KR·src/KR2 → 내장 payload zip + build json
 ```
@@ -45,6 +49,35 @@ scripts/make_payload.py  src/KR·src/KR2 → 내장 payload zip + build json
 | `bake_font.py` | 사전에 쓰인 **모든 글자**를 스캔해 PNG 아틀라스 + metrics.lua 를 한 번에 생성 | `src/KR2/Fonts/*` |
 
 PoE2 는 노드 ID 체계가 게임과 같아서, PoE1 처럼 슬러그를 추측하지 않고도 트리 문구를 정확히 맞출 수 있습니다.
+
+## PoE1 데이터 수집 — 스킬 젬 문장 (`tools/skills.py`)
+
+PoB 는 젬 툴팁을 `Data/Gems.lua`(이름) + `Data/Skills/*.lua`(설명문·능력치)로 그립니다.
+poedb 의 젬 페이지에는 게임이 실제로 그리는 툴팁(`newItemPopup GemPopup`)이 그대로 있어,
+us/kr 페이지를 슬러그로 짝지으면 다음을 1:1 로 얻습니다.
+
+| 산출물 | 내용 | 쓰이는 곳 |
+|---|---|---|
+| `data/skill_desc.json` | 젬 설명문 (PoB 가 그리는 문장 → 한글) | `exact.lua` |
+| `data/skill_stats.json` | 능력치 문장 틀 (`Deals # to # Lightning Damage`) | `templates.lua` |
+| `data/gem_tags.json` | 젬 태그 단어 (Spell→주문, AoE→효과 범위 …) | `exact.lua` |
+| `data/gem_names_extra.json` | 바알 변형 젬 이름 (`바알 ` + 원본) | `exact.lua` |
+| `data/skill_aliases.json` | PoB 문장이 게임 문장과 단수/복수만 다른 줄 | `templates.lua` |
+
+- poedb 는 레벨 범위를 `(6—198)` 로 보여 주므로, 값을 자리표시(`%1`)로 바꾸고 영문/한글의
+  숫자 순서를 값으로 맞춰 어순이 달라도 숫자가 제자리에 들어가게 합니다.
+- 숫자를 박아 넣은 문형(다른 레벨에서 값이 달라지는 줄)은 사전에서 제외합니다.
+- `POB_SRC` 가 있으면 `Data/Gems.lua`·`Data/Skills` 를 읽어 PoB 가 그리는 이름·설명문을 그대로 키로 씁니다.
+
+## 재생성 (PoE1)
+
+```bash
+export POB_SRC=/path/to/PathOfBuilding/src      # Data/Gems.lua, Data/Skills, TreeData
+python3 tools/gems.py && python3 tools/passives.py && python3 tools/items.py
+python3 tools/cluster.py && python3 tools/legion.py && python3 tools/skills.py
+python3 tools/emit_lua.py && python3 tools/bake_font.py
+python3 tools/verify.py
+```
 
 ## 재생성 (PoE2)
 
@@ -74,7 +107,9 @@ python3 poe2/tools/verify.py                                          # 문법·
 
 ## 알려진 한계
 
-- 젬 툴팁의 능력치 설명 문장(`Data/StatDescriptions` 문장 틀)은 아직 영문입니다.
-  poe2db 한글 페이지에 같은 문장 틀이 없어 자동 대조가 어렵습니다.
+- PoE1 젬 툴팁은 v2.0.3 부터 설명문·능력치 문장·태그까지 한글로 나옵니다(문장 단위 97% 이상).
+  남는 것은 젬 플레이버 문구(poedb 젬 페이지에 없음)와, 게임 문장과 표현이 다른 PoB 전용 줄입니다.
+- PoE2 젬 툴팁의 능력치 설명 문장(`Data/StatDescriptions` 문장 틀)은 아직 영문입니다.
+  poe2db 한글 페이지에 같은 문장 틀이 없어 자동 대조가 어렵습니다 (다음 과제).
 - 플레이어가 지은 희귀 아이템 이름은 그대로 표시합니다.
 - PoB2 가 개발 중(beta)이라 파일 구조가 바뀌면 `verify.py` 의 기준 경로를 갱신해야 합니다.

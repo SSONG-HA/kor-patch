@@ -165,6 +165,9 @@ def main() -> int:
         "by_area": by_area,
         "reasons": dict(reasons),
         "top_missing": [{"tag": t, "text": s} for (t, s), _ in top.most_common(60)],
+        # 영역별로 남은 문구 전체 (다음 보완 작업용)
+        "missing": [{"tag": r["tag"], "text": COLOR_RE.sub("", r["text"]).strip()}
+                    for r in sorted(misses, key=lambda r: (r["tag"], r["text"]))],
     }
     with open(os.path.join(DATA, "audit_report.json"), "w", encoding="utf-8") as f:
         json.dump(report, f, ensure_ascii=False, indent=1)

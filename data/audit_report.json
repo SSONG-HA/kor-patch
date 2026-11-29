@@ -1,17 +1,26 @@
 {
  "builds": [
-  "3단계-엔드게임.xml"
+  "1단계-리그스타트.xml",
+  "2단계-중반.xml",
+  "3단계-엔드게임.xml",
+  "4단계-우버도전.xml"
  ],
- "strings": 7687,
- "hit": 7395,
- "miss": 292,
- "rate": 96.2,
+ "strings": 12063,
+ "hit": 11852,
+ "miss": 211,
+ "rate": 98.3,
  "by_area": {
   "node": {
-   "total": 6613,
-   "hit": 6491,
-   "miss": 122,
-   "rate": 98.2
+   "total": 10429,
+   "hit": 10304,
+   "miss": 125,
+   "rate": 98.8
+  },
+  "item": {
+   "total": 761,
+   "hit": 723,
+   "miss": 38,
+   "rate": 95.0
   },
   "mastery-popup": {
    "total": 352,
@@ -19,17 +28,11 @@
    "miss": 0,
    "rate": 100.0
   },
-  "item": {
-   "total": 300,
-   "hit": 278,
-   "miss": 22,
-   "rate": 92.7
-  },
   "gem": {
-   "total": 224,
-   "hit": 117,
-   "miss": 107,
-   "rate": 52.2
+   "total": 323,
+   "hit": 316,
+   "miss": 7,
+   "rate": 97.8
   },
   "config": {
    "total": 132,
@@ -45,10 +48,10 @@
   }
  },
  "reasons": {
-  "PoB 미지원 속성 꼬리표": 18,
-  "기타 문구": 214,
+  "PoB 미지원 속성 꼬리표": 13,
+  "기타 문구": 147,
   "힌트 문구(게임 데이터에만 있음)": 20,
-  "능력치 비교 줄(라벨 사전 밖)": 31,
+  "능력치 비교 줄(라벨 사전 밖)": 22,
   "숫자·기호만 있는 줄": 9
  },
  "top_missing": [
@@ -62,7 +65,27 @@
   },
   {
    "tag": "node",
+   "text": "Can support Strength threshold jewels"
+  },
+  {
+   "tag": "node",
+   "text": "Can support Intelligence threshold jewels"
+  },
+  {
+   "tag": "node",
    "text": "The Apostate"
+  },
+  {
+   "tag": "node",
+   "text": "Grants Level 1 Embrace Madness Skill"
+  },
+  {
+   "tag": "node",
+   "text": "While affected by Glorious Madness, inflict Mania on nearby Enemies every second"
+  },
+  {
+   "tag": "node",
+   "text": "(Grants Glorious Madness. While under Glorious Madness gain a random Touched Debuff every 2 seconds. Using this skill again will remove Glorious Madness and the Touched Debuffs it inflicts, but you will be unable to Embrace Madness again until the cooldown expires)"
   },
   {
    "tag": "node",
@@ -71,6 +94,14 @@
   {
    "tag": "node",
    "text": "Warcry Skills' Cooldown Time is 4 seconds"
+  },
+  {
+   "tag": "node",
+   "text": "Bleeding you inflict deals Damage 5% faster"
+  },
+  {
+   "tag": "node",
+   "text": "(They will deal the same total damage over a shorter duration)"
   },
   {
    "tag": "node",
@@ -91,10 +122,6 @@
   {
    "tag": "node",
    "text": "Damaging Ailments deal damage 5% faster"
-  },
-  {
-   "tag": "node",
-   "text": "(They will deal the same total damage over a shorter duration)"
   },
   {
    "tag": "node",
@@ -119,10 +146,6 @@
   {
    "tag": "node",
    "text": "(Summons a Relic of a random element that stays near you. Depending on the element chosen, the relic minion will have an Anger, Hatred, or Wrath aura. These relics explode when they die, dealing elemental damage to enemies around them. If you already have a relic of the chosen element, its duration will be refreshed instead of summoning a new one)"
-  },
-  {
-   "tag": "node",
-   "text": "Can support Intelligence threshold jewels"
   },
   {
    "tag": "node",
@@ -151,10 +174,6 @@
   {
    "tag": "node",
    "text": "also apply to Spell Damage at 30% of their value)"
-  },
-  {
-   "tag": "node",
-   "text": "Can support Strength threshold jewels"
   },
   {
    "tag": "node",
@@ -190,10 +209,6 @@
   },
   {
    "tag": "node",
-   "text": "Bleeding you inflict deals Damage 5% faster"
-  },
-  {
-   "tag": "node",
    "text": "Removes Elemental Ailments when you use a Flask (Not supported in PoB yet)"
   },
   {
@@ -203,6 +218,14 @@
   {
    "tag": "node",
    "text": "You gain Onslaught for 20 seconds on using a Vaal Skill (Not supported in PoB yet)"
+  },
+  {
+   "tag": "node",
+   "text": "If you've Attacked Recently, you and nearby Allies have +25% Chance to Block Attack Damage"
+  },
+  {
+   "tag": "node",
+   "text": "If you've Cast a Spell Recently, you and nearby Allies have +25% Chance to Block Spell Damage"
   },
   {
    "tag": "node",
@@ -246,6 +269,14 @@
   },
   {
    "tag": "node",
+   "text": "Grants Summon Greater Harbinger of Directions Skill"
+  },
+  {
+   "tag": "node",
+   "text": "(Summons an immortal Harbinger minion. The minion will cast a random buff on you that grants one or all of the following: Fire 2 additional Projectiles, Chain 2 additional times, Projectiles Pierce 2 additional targets, or Projectiles Fork then Fork an additional time)"
+  },
+  {
+   "tag": "node",
    "text": "Nearby Enemies have Fire Exposure"
   },
   {
@@ -263,14 +294,428 @@
   {
    "tag": "node",
    "text": "(Increases and Reductions to Maximum Life also apply to Attack Damage at 30% of their value)"
+  }
+ ],
+ "missing": [
+  {
+   "tag": "config",
+   "text": "-20%"
+  },
+  {
+   "tag": "config",
+   "text": "-40%"
+  },
+  {
+   "tag": "config",
+   "text": "-X% maximum Res                                Resistancesof Exposure"
+  },
+  {
+   "tag": "config",
+   "text": "0%"
+  },
+  {
+   "tag": "config",
+   "text": "100%"
+  },
+  {
+   "tag": "config",
+   "text": "20%"
+  },
+  {
+   "tag": "config",
+   "text": "30%"
+  },
+  {
+   "tag": "config",
+   "text": "40%"
+  },
+  {
+   "tag": "config",
+   "text": "60%"
+  },
+  {
+   "tag": "config",
+   "text": "80%"
+  },
+  {
+   "tag": "config",
+   "text": "Boss Inc Damage / Speed                                 Unique deals increased has Attack and CastOverlord's"
+  },
+  {
+   "tag": "config",
+   "text": "Cannot Leech                                Life / Manaof Congealment"
+  },
+  {
+   "tag": "config",
+   "text": "Cannot Regen                                Life, Mana or ESof Stasis"
+  },
+  {
+   "tag": "config",
+   "text": "Elemental Ailments on Hit                                 Monsters have chance to cause Empowered"
+  },
+  {
+   "tag": "config",
+   "text": "Enemy Cannot Be Slowed                                 Monsters Taunted Action Speed modified below base valueUnstoppable"
+  },
+  {
+   "tag": "config",
+   "text": "Enemy Critical Strike                                 Monsters have to increased Chance Monster Multiplierof Deadliness"
+  },
+  {
+   "tag": "config",
+   "text": "Enemy Impale                                 Monsters have chance to with Attacks Impaling"
+  },
+  {
+   "tag": "config",
+   "text": "Enemy Inc Damage                                has increased DamageSavage"
+  },
+  {
+   "tag": "config",
+   "text": "Enemy Inc Speed                                 to increased Monster Movement Attack CastFleet"
+  },
+  {
+   "tag": "config",
+   "text": "Enemy Phys As Chaos                                 Monsters deal to extra Physical Damage Inflict Withered for seconds on Hit Profane"
+  },
+  {
+   "tag": "config",
+   "text": "Enemy Phys As Cold                                 Monsters deal to extra Physical DamageFreezing"
+  },
+  {
+   "tag": "config",
+   "text": "Enemy Phys As Fire                                 Monsters deal to extra Physical DamageBurning"
+  },
+  {
+   "tag": "config",
+   "text": "Enemy Phys As Lightning                                 Monsters deal to extra Physical DamageShocking"
+  },
+  {
+   "tag": "config",
+   "text": "Enemy Phys D R                                Physical Damage reductionArmoured"
+  },
+  {
+   "tag": "config",
+   "text": "Enemy Resist                                has Elemental / ChaosResistant"
+  },
+  {
+   "tag": "config",
+   "text": "Enemy has inc. Accuracy: / Players have to amount of Suppressed Spell Damage Prevented                                of Miring"
+  },
+  {
+   "tag": "config",
+   "text": "Enemy is Hexproof?                                Hexproof"
+  },
+  {
+   "tag": "config",
+   "text": "Enemy takes red. Extra Crit Damage:                                of Toughness"
+  },
+  {
+   "tag": "config",
+   "text": "Hits always Ignites                                 All Monster Damage from Conflagrating"
+  },
+  {
+   "tag": "config",
+   "text": "Less Accuracy                                 Players have Ratingof Imprecision"
+  },
+  {
+   "tag": "config",
+   "text": "Less Area of Effect:                                of Impotence"
+  },
+  {
+   "tag": "config",
+   "text": "Less Cooldown Recovery                                 Players have Rateof Fatigue"
+  },
+  {
+   "tag": "config",
+   "text": "Less Curse effect                                of Curses on enemyHexwarded"
+  },
+  {
+   "tag": "config",
+   "text": "Less Recovery Rate of Life and Energy Shield:                                of Smothering"
+  },
+  {
+   "tag": "config",
+   "text": "Poison On Hit                                 Monsters of Venom"
+  },
+  {
+   "tag": "config",
+   "text": "Projectile Spell"
+  },
+  {
+   "tag": "config",
+   "text": "Reduced Aura Effect                                 Players have Non-Curse Auras from Skillsof Doubt"
+  },
+  {
+   "tag": "config",
+   "text": "Reduced Block Chance / less Armour:                                of Rust"
+  },
+  {
+   "tag": "config",
+   "text": "avoid Elemental Ailments:                                Enemyof Impotence"
+  },
+  {
+   "tag": "config",
+   "text": "avoid Poison and Bleed:                                Enemy Impervious"
+  },
+  {
+   "tag": "config",
+   "text": "reduced Flask Charges                                Gainsof Drought"
+  },
+  {
+   "tag": "gem",
+   "text": "Swiftness for 1.5 seconds"
+  },
+  {
+   "tag": "gem",
+   "text": "Upfront Costs and Effects of a Supported Skill (Not supported in PoB yet)"
+  },
+  {
+   "tag": "gem",
+   "text": "Cursed enemies have -32% to Chaos Resistance"
+  },
+  {
+   "tag": "gem",
+   "text": "Cursed enemies have -33% to Chaos Resistance"
+  },
+  {
+   "tag": "gem",
+   "text": "When you reach 5 Momentum, lose all Momentum and gain"
+  },
+  {
+   "tag": "gem",
+   "text": "Gain 1 Momentum when you Use a Supported Skill"
+  },
+  {
+   "tag": "gem",
+   "text": "Gain Arcane Surge after Spending a total of 400 Mana on"
+  },
+  {
+   "tag": "item",
+   "text": "(replacing Mark of Submission, Unset Ring)"
+  },
+  {
+   "tag": "item",
+   "text": "(replacing Doom Loop, Iolite Ring)"
+  },
+  {
+   "tag": "item",
+   "text": "Activating this flask will give you:"
+  },
+  {
+   "tag": "item",
+   "text": "Charges generated: 1.00 per second"
+  },
+  {
+   "tag": "item",
+   "text": "-41 Strength Required"
+  },
+  {
+   "tag": "item",
+   "text": "Armour: 2094"
+  },
+  {
+   "tag": "item",
+   "text": "Armour: 2294"
+  },
+  {
+   "tag": "item",
+   "text": "Armour: 2343"
+  },
+  {
+   "tag": "item",
+   "text": "Armour: 2393"
+  },
+  {
+   "tag": "item",
+   "text": "Armour: 283"
+  },
+  {
+   "tag": "item",
+   "text": "Armour: 491"
+  },
+  {
+   "tag": "item",
+   "text": "Staff"
+  },
+  {
+   "tag": "item",
+   "text": "Warstaff"
+  },
+  {
+   "tag": "item",
+   "text": "100% of Cold and Lightning Damage from Hits taken as Fire Damage"
+  },
+  {
+   "tag": "item",
+   "text": "Curse Enemies with Socketed Hex Curse Gem on Hit"
+  },
+  {
+   "tag": "item",
+   "text": "\"Creation is the act of making the intangible tangible."
+  },
+  {
+   "tag": "item",
+   "text": "\"There began an eternal summer, as the"
+  },
+  {
+   "tag": "item",
+   "text": "- Doryani, Queen's Thaumaturgist"
+  },
+  {
+   "tag": "item",
+   "text": "A single facet contains the wisdom"
+  },
+  {
+   "tag": "item",
+   "text": "Mortal pleasures can hold back the memories,"
+  },
+  {
+   "tag": "item",
+   "text": "So great was the thaumaturgy of a bloodpriest's mark,"
+  },
+  {
+   "tag": "item",
+   "text": "The hungry had only to pick a fruit and eat.\""
+  },
+  {
+   "tag": "item",
+   "text": "To work backwards, to make the tangible intangible,"
+  },
+  {
+   "tag": "item",
+   "text": "but a hollow soul can never be healed."
+  },
+  {
+   "tag": "item",
+   "text": "daughters of the Hag perfected their mastery"
+  },
+  {
+   "tag": "item",
+   "text": "is to step into the mind of a god.\""
+  },
+  {
+   "tag": "item",
+   "text": "of countless disintegrated worlds."
+  },
+  {
+   "tag": "item",
+   "text": "of the Tower. The forests became as gardens."
+  },
+  {
+   "tag": "item",
+   "text": "that sacrifices soon welcomed their death."
+  },
+  {
+   "tag": "item",
+   "text": "Doom Beads"
+  },
+  {
+   "tag": "item",
+   "text": "Doom Buckle"
+  },
+  {
+   "tag": "item",
+   "text": "Doom Crown"
+  },
+  {
+   "tag": "item",
+   "text": "Doom Grip"
+  },
+  {
+   "tag": "item",
+   "text": "Doom Loop"
+  },
+  {
+   "tag": "item",
+   "text": "Doom Shelter"
+  },
+  {
+   "tag": "item",
+   "text": "Doom Stride"
+  },
+  {
+   "tag": "item",
+   "text": "Doom Talisman"
+  },
+  {
+   "tag": "item",
+   "text": "Doom Weaver"
   },
   {
    "tag": "node",
-   "text": "Damaging Ailments deal damage 10% faster"
+   "text": "Can support Intelligence threshold jewels"
   },
   {
    "tag": "node",
-   "text": "Dawnbreaker"
+   "text": "Can support Dexterity threshold jewels"
+  },
+  {
+   "tag": "node",
+   "text": "Can support Strength threshold jewels"
+  },
+  {
+   "tag": "node",
+   "text": "+0.1m AoE Radius"
+  },
+  {
+   "tag": "node",
+   "text": "+0.2m AoE Radius"
+  },
+  {
+   "tag": "node",
+   "text": "+0.4% Effective Crit Chance"
+  },
+  {
+   "tag": "node",
+   "text": "+0.99% Effective Crit Chance"
+  },
+  {
+   "tag": "node",
+   "text": "+345.5 Life Leech/On Hit Rate"
+  },
+  {
+   "tag": "node",
+   "text": "+564.6 Life Leech/On Hit Rate"
+  },
+  {
+   "tag": "node",
+   "text": "+712.6 Life Leech/On Hit Rate"
+  },
+  {
+   "tag": "node",
+   "text": "+723.2 Life Leech/On Hit Rate"
+  },
+  {
+   "tag": "node",
+   "text": "+inf Chaos Max Hit (+inf%)"
+  },
+  {
+   "tag": "node",
+   "text": "+0.4 metres to Melee Strike Range while at least 5 Enemies are Nearby"
+  },
+  {
+   "tag": "node",
+   "text": "+10% to Critical Strike Multiplier per Nearby Enemy, up to +100%"
+  },
+  {
+   "tag": "node",
+   "text": "+100% to Critical Strike Multiplier while you have no Frenzy Charges"
+  },
+  {
+   "tag": "node",
+   "text": "15% increased Area of Effect for Attacks while you have at least 1 nearby Ally"
+  },
+  {
+   "tag": "node",
+   "text": "20% more Accuracy Rating while at maximum Frenzy Charges"
+  },
+  {
+   "tag": "node",
+   "text": "25% chance to Trigger Level 20 Summon Elemental Relic when you or a nearby Ally Kill an Enemy, or Hit a Rare or Unique Enemy"
+  },
+  {
+   "tag": "node",
+   "text": "25% more Damage while there is at most one Rare or Unique Enemy nearby"
   },
   {
    "tag": "node",
@@ -286,11 +731,415 @@
   },
   {
    "tag": "node",
-   "text": "Precursor's Release"
+   "text": "35% less Damage taken while there are at least two Rare or Unique Enemies nearby"
+  },
+  {
+   "tag": "node",
+   "text": "40% increased Accuracy Rating while you have at least 1 nearby Ally"
+  },
+  {
+   "tag": "node",
+   "text": "Bleeding you inflict deals Damage 5% faster"
+  },
+  {
+   "tag": "node",
+   "text": "Cannot be Knocked Back"
+  },
+  {
+   "tag": "node",
+   "text": "Cover Enemies in Ash for 5 seconds when you Ignite them"
+  },
+  {
+   "tag": "node",
+   "text": "Cover Enemies in Frost for 5 seconds when you Freeze them"
+  },
+  {
+   "tag": "node",
+   "text": "Damaging Ailments deal damage 10% faster"
+  },
+  {
+   "tag": "node",
+   "text": "Damaging Ailments deal damage 15% faster"
+  },
+  {
+   "tag": "node",
+   "text": "Damaging Ailments deal damage 5% faster"
+  },
+  {
+   "tag": "node",
+   "text": "Deal no Physical Damage"
+  },
+  {
+   "tag": "node",
+   "text": "Each Summoned Phantasm grants you Phantasmal Might"
+  },
+  {
+   "tag": "node",
+   "text": "Each Totem applies 1% increased Damage taken to Enemies near it"
+  },
+  {
+   "tag": "node",
+   "text": "Elemental Resistances are capped by your highest Maximum Elemental Resistance instead"
+  },
+  {
+   "tag": "node",
+   "text": "Enemies Taunted by your Warcries Explode on death, dealing 8% of their maximum Life as Chaos Damage"
+  },
+  {
+   "tag": "node",
+   "text": "Every second, inflict Withered on nearby Enemies for 15 seconds"
   },
   {
    "tag": "node",
    "text": "For each nearby corpse, you and nearby Allies Regenerate 0.2% of Energy Shield per second, up to 2.0% per second"
+  },
+  {
+   "tag": "node",
+   "text": "For each nearby corpse, you and nearby Allies Regenerate 5 Mana"
+  },
+  {
+   "tag": "node",
+   "text": "Gain 20% of Physical Damage as Extra Cold Damage if you've"
+  },
+  {
+   "tag": "node",
+   "text": "Gain 20% of Physical Damage as Extra Fire Damage if you've"
+  },
+  {
+   "tag": "node",
+   "text": "Gain 20% of Physical Damage as Extra Lightning Damage if you've"
+  },
+  {
+   "tag": "node",
+   "text": "Gain a Flask Charge when you deal a Critical Strike"
+  },
+  {
+   "tag": "node",
+   "text": "Grants Armour equal to 25% of your Reserved Mana to you and nearby Allies"
+  },
+  {
+   "tag": "node",
+   "text": "Grants Level 1 Embrace Madness Skill"
+  },
+  {
+   "tag": "node",
+   "text": "Grants Level 20 Barkskin Skill"
+  },
+  {
+   "tag": "node",
+   "text": "Grants Level 20 Misty Reflection Skill"
+  },
+  {
+   "tag": "node",
+   "text": "Grants Level 20 Summon Sentinel of Radiance Skill"
+  },
+  {
+   "tag": "node",
+   "text": "Grants Level 20 Unbound Avatar Skill"
+  },
+  {
+   "tag": "node",
+   "text": "Grants Summon Greater Harbinger of Directions Skill"
+  },
+  {
+   "tag": "node",
+   "text": "Herald of Thunder has 100% increased Mana Reservation Efficiency"
+  },
+  {
+   "tag": "node",
+   "text": "If Diamond Flask Charges are consumed, 250% increased Critical Strike Chance"
+  },
+  {
+   "tag": "node",
+   "text": "If you've Attacked Recently, you and nearby Allies have +10% Chance to Block Attack Damage"
+  },
+  {
+   "tag": "node",
+   "text": "If you've Attacked Recently, you and nearby Allies have +25% Chance to Block Attack Damage"
+  },
+  {
+   "tag": "node",
+   "text": "If you've Cast a Spell Recently, you and nearby Allies have +10% Chance to Block Spell Damage"
+  },
+  {
+   "tag": "node",
+   "text": "If you've Cast a Spell Recently, you and nearby Allies have +25% Chance to Block Spell Damage"
+  },
+  {
+   "tag": "node",
+   "text": "Ignites you inflict deal Damage 15% faster"
+  },
+  {
+   "tag": "node",
+   "text": "Ignites you inflict deal Damage 5% faster"
+  },
+  {
+   "tag": "node",
+   "text": "Ignites you inflict deal Damage 8% faster"
+  },
+  {
+   "tag": "node",
+   "text": "Inflict Barnacles on nearby Enemies every second"
+  },
+  {
+   "tag": "node",
+   "text": "Nearby Allies count as having Fortification equal to yours"
+  },
+  {
+   "tag": "node",
+   "text": "Nearby Enemies Convert 25% of their Physical Damage to Fire"
+  },
+  {
+   "tag": "node",
+   "text": "Nearby Enemies are Blinded"
+  },
+  {
+   "tag": "node",
+   "text": "Nearby Enemies are Chilled"
+  },
+  {
+   "tag": "node",
+   "text": "Nearby Enemies are Covered in Ash if you haven't moved in the past 2 seconds"
+  },
+  {
+   "tag": "node",
+   "text": "Nearby Enemies have Cold Exposure while you are affected by Herald of Ice"
+  },
+  {
+   "tag": "node",
+   "text": "Nearby Enemies have Fire Exposure"
+  },
+  {
+   "tag": "node",
+   "text": "Nearby Enemies have Fire Exposure while you are affected by Herald of Ash"
+  },
+  {
+   "tag": "node",
+   "text": "Nearby Enemies have Lightning Exposure while you are affected by Herald of Thunder"
+  },
+  {
+   "tag": "node",
+   "text": "Nearby Enemy Monsters' Fire Resistance against"
+  },
+  {
+   "tag": "node",
+   "text": "Poison you inflict with Critical Strikes deals 20% more Damage"
+  },
+  {
+   "tag": "node",
+   "text": "Projectiles deal 35% increased Damage with Hits against nearby Enemies"
+  },
+  {
+   "tag": "node",
+   "text": "Recover 200 Life when you Suppress Spell Damage"
+  },
+  {
+   "tag": "node",
+   "text": "Trigger Level 20 Molten Burst on Melee Hit"
+  },
+  {
+   "tag": "node",
+   "text": "Trigger Level 20 Raise Spiders on Kill"
+  },
+  {
+   "tag": "node",
+   "text": "Warcry Skills' Cooldown Time is 4 seconds"
+  },
+  {
+   "tag": "node",
+   "text": "While affected by Glorious Madness, inflict Mania on nearby Enemies every second"
+  },
+  {
+   "tag": "node",
+   "text": "With at least one nearby corpse, nearby Enemies deal 10% reduced Damage"
+  },
+  {
+   "tag": "node",
+   "text": "With at least one nearby corpse, you and nearby Allies deal 10% more Damage"
+  },
+  {
+   "tag": "node",
+   "text": "You and nearby Allies deal 30% increased Damage"
+  },
+  {
+   "tag": "node",
+   "text": "You and nearby Allies have +30% to Elemental Resistances"
+  },
+  {
+   "tag": "node",
+   "text": "You have Impenetrable Shrine Buff while affected by no Flasks"
+  },
+  {
+   "tag": "node",
+   "text": "and nearby Allies have +1000 to Armour"
+  },
+  {
+   "tag": "node",
+   "text": "used a Ruby Flask Recently"
+  },
+  {
+   "tag": "node",
+   "text": "used a Sapphire Flask Recently"
+  },
+  {
+   "tag": "node",
+   "text": "used a Topaz Flask Recently"
+  },
+  {
+   "tag": "node",
+   "text": "you and nearby Allies"
+  },
+  {
+   "tag": "node",
+   "text": "(Adopt the power of the forest, gradually covering your body in bark. Getting hit by enemy attacks causes bark to be removed. You take reduced damage from physical attack hits the more bark builds up, but higher chance to evade when less covered in bark)"
+  },
+  {
+   "tag": "node",
+   "text": "(Being Blinded causes 20% less Accuracy Rating and Evasion Rating)"
+  },
+  {
+   "tag": "node",
+   "text": "(Being Covered in Frost applies 50% less Critical Strike Chance and 20% increased Cold Damage Taken)"
+  },
+  {
+   "tag": "node",
+   "text": "(Creates a Suspended Mirage - an astral-infused clone of yourself that is suspended in time, just before the release of the spellcast that triggered them. On reaching three Suspended Mirages, all Suspended Mirages will be released, using the spell which was cast to create them. Suspended Mirages are not created by Vaal spells, channelling spells, instant spells, or spells which create minions)"
+  },
+  {
+   "tag": "node",
+   "text": "(Curses a single enemy, making them more vulnerable to Critical Strikes. Killing the cursed enemy will grant life and mana, and a power charge. You can only have one Mark at a time)"
+  },
+  {
+   "tag": "node",
+   "text": "(Dash backwards, leaving a short-lived mist copy of yourself that Taunts nearby Enemies for a short duration. The copy can be damaged by Enemies, and copies that are killed by an Enemy will apply a debuff in an area that makes affected targets take 30% increased Damage and deal 30% less Damage for 4 seconds)"
+  },
+  {
+   "tag": "node",
+   "text": "(Grants Glorious Madness. While under Glorious Madness gain a random Touched Debuff every 2 seconds. Using this skill again will remove Glorious Madness and the Touched Debuffs it inflicts, but you will be unable to Embrace Madness again until the cooldown expires)"
+  },
+  {
+   "tag": "node",
+   "text": "(Increases and Reductions to Maximum Energy Shield"
+  },
+  {
+   "tag": "node",
+   "text": "(Increases and Reductions to Maximum Life also apply to Attack Damage at 30% of their value)"
+  },
+  {
+   "tag": "node",
+   "text": "(Increases and Reductions to Maximum Mana also apply to Damage at 30% of their value)"
+  },
+  {
+   "tag": "node",
+   "text": "(Molten Burst launches molten projectiles from the point of impact, causing area attack damage to enemies where they land)"
+  },
+  {
+   "tag": "node",
+   "text": "(Phantasmal Might grants Added Spell Physical Damage based on the level of the Phantasm. Multiple instances of Phantasmal Might stack)"
+  },
+  {
+   "tag": "node",
+   "text": "(Primal Aegis calls forth a protective aegis which takes elemental damage from hits for you until depleted. The aegis will be restored to its full value after a short delay if you stop taking elemental damage from hits, or if depleted)"
+  },
+  {
+   "tag": "node",
+   "text": "(Raise two spectral spiders from each nearby corpse that will attack your enemies with Viper Strike. Each raised spider grants you increased Attack Speed and increased Damage with Poison. Enemies will not engage the spiders directly, and they are immune to damage)"
+  },
+  {
+   "tag": "node",
+   "text": "(Summons a Relic of a random element that stays near you. Depending on the element chosen, the relic minion will have an Anger, Hatred, or Wrath aura. These relics explode when they die, dealing elemental damage to enemies around them. If you already have a relic of the chosen element, its duration will be refreshed instead of summoning a new one)"
+  },
+  {
+   "tag": "node",
+   "text": "(Summons an immortal Harbinger minion. The minion will cast a random buff on you that grants one or all of the following: Fire 2 additional Projectiles, Chain 2 additional times, Projectiles Pierce 2 additional targets, or Projectiles Fork then Fork an additional time)"
+  },
+  {
+   "tag": "node",
+   "text": "(They will deal the same total damage over a shorter duration)"
+  },
+  {
+   "tag": "node",
+   "text": "(Unbound Avatar requires 100 Unbound Fury to use and causes you to become Unbound for 10 seconds, which has no effects beyond those listed here)"
+  },
+  {
+   "tag": "node",
+   "text": "also apply to Spell Damage at 30% of their value)"
+  },
+  {
+   "tag": "node",
+   "text": "10% chance to Blind nearby Enemies when you use an Elemental Skill (Not supported in PoB yet)"
+  },
+  {
+   "tag": "node",
+   "text": "25% chance to Intimidate nearby Enemies for 4 seconds on Melee Kill (Not supported in PoB yet)"
+  },
+  {
+   "tag": "node",
+   "text": "Every 4 seconds, 50% chance to Freeze nearby Non-Frozen Enemies for 0.4 seconds (Not supported in PoB yet)"
+  },
+  {
+   "tag": "node",
+   "text": "Increases and Reductions to Light Radius also apply to Effect (Not supported in PoB yet)"
+  },
+  {
+   "tag": "node",
+   "text": "Mines Hinder Enemies near them for 2 seconds when they Land (Not supported in PoB yet)"
+  },
+  {
+   "tag": "node",
+   "text": "Non-Cluster, Non-Passage Jewels Socketed in your Passive Skill Tree have no effect (Not supported in PoB yet)"
+  },
+  {
+   "tag": "node",
+   "text": "Removes Elemental Ailments when you use a Flask (Not supported in PoB yet)"
+  },
+  {
+   "tag": "node",
+   "text": "Totems Hinder Enemies near them when Summoned (Not supported in PoB yet)"
+  },
+  {
+   "tag": "node",
+   "text": "Trigger level 1 Suspend in Time on Casting a Spell (Not supported in PoB yet)"
+  },
+  {
+   "tag": "node",
+   "text": "When your Traps Trigger, your nearby Traps also Trigger (Not supported in PoB yet)"
+  },
+  {
+   "tag": "node",
+   "text": "You gain Onslaught for 20 seconds on using a Vaal Skill (Not supported in PoB yet)"
+  },
+  {
+   "tag": "node",
+   "text": "of your Link Skill Buffs on your Mercenary (Not supported in PoB yet)"
+  },
+  {
+   "tag": "node",
+   "text": "Death Offering"
+  },
+  {
+   "tag": "node",
+   "text": "Precursor's Release"
+  },
+  {
+   "tag": "node",
+   "text": "Dawnbreaker"
+  },
+  {
+   "tag": "node",
+   "text": "Elevore"
+  },
+  {
+   "tag": "node",
+   "text": "Kaom's Roots"
+  },
+  {
+   "tag": "node",
+   "text": "The Apostate"
+  },
+  {
+   "tag": "node",
+   "text": "Vaal Caress"
   }
  ]
 }

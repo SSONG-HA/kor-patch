@@ -102,14 +102,28 @@ def main() -> None:
             exact.setdefault(k, v)
         counts[label] = len(exact) - before
 
+    # 젬·유니크·베이스·트리 이름은 poe2db 표가 기준입니다. UI 사전이 같은 키를 다른 값으로
+    # 덮어쓰면 젬 목록에 엉뚱한 이름이 뜨므로(예: "Arcane Surge" -> "신비한 쇄도") 정식 이름을 남깁니다.
+    official: dict[str, str] = {}
+    for fname in ("gems.json", "uniques.json", "bases.json", "tree_names.json"):
+        if have(fname):
+            for k, v in load_json(fname).items():
+                official.setdefault(k, v)
+
+    shadowed = 0
     for name, label in (("ui_ko.json", "PoB UI 문구"), ("overrides_ko.json", "수동 보정")):
         if not have(name):
             continue
         data = load_json(name)
         before = len(exact)
         for k, v in data.items():
+            if name == "ui_ko.json" and k in official and official[k] != v:
+                shadowed += 1
+                continue
             exact[k] = v
         counts[label] = len(exact) - before
+    if shadowed:
+        print("  %-22s %d entries (정식 이름 우선)" % ("UI 이름 충돌", shadowed))
 
     size = write_table("exact.lua", exact, "영문 -> 한글 (정확 일치)")
 

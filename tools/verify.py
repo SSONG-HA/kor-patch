@@ -262,6 +262,50 @@ def cluster_coverage():
         check("%s" % label, rate >= floor, "%d/%d (%.1f%%)" % (good, len(values), 100 * rate))
 
 
+def name_consistency():
+    """UI 사전이 젬·패시브·유니크·베이스의 정식 이름과 어긋나지 않는지 확인합니다.
+
+    v2.0.2 는 ui_ko.json 의 `"Arcane Surge": "신비한 쇄도"` 가 gems.json 의
+    `비전 쇄도 보조` 를 덮어써 젬 목록에 엉뚱한 이름이 떴습니다.
+    """
+    official = {}
+    for fname in ("gems.json", "passives_names.json", "uniques.json", "bases.json",
+                  "gem_names_extra.json"):
+        path = os.path.join(DATA, fname)
+        if os.path.exists(path):
+            for k, v in json.load(open(path, encoding="utf-8")).items():
+                official.setdefault(k, v)
+    conflicts = []
+    for fname in ("ui_ko.json", "overrides_ko.json"):
+        path = os.path.join(DATA, fname)
+        if not os.path.exists(path):
+            continue
+        for k, v in json.load(open(path, encoding="utf-8")).items():
+            if fname == "ui_ko.json" and k in official and official[k] != v:
+                conflicts.append((k, v, official[k]))
+    check("UI 문구 == 정식 이름 (%d개 이름)" % len(official), not conflicts, str(conflicts[:3]))
+
+
+def skill_shipped_coverage():
+    """젬 툴팁 문장(설명문·능력치·태그)이 배포 사전에서 번역되는 비율."""
+    for fname in ("skill_desc.json", "skill_stats.json"):
+        path = os.path.join(DATA, fname)
+        if not os.path.exists(path):
+            print("   (%s 가 없어 젬 문장 검사를 건너뜁니다)" % fname)
+            return
+    desc = load_json("skill_desc.json")
+    stats = load_json("skill_stats.json")
+    check("스킬 설명문 사전", len(desc) > 600, "%d개" % len(desc))
+    check("스킬 능력치 문장 사전", len(stats) > 1500, "%d개" % len(stats))
+    # 설명문 키가 실제로 한글 값을 갖는지 (빈 값·영문 그대로 방지)
+    bad = [k for k, v in desc.items() if not re.search(r"[\uac00-\ud7a3]", v)]
+    check("스킬 설명문 값이 한글", not bad, str(bad[:2]))
+    bad_tpl = [k for k, v in stats.items()
+               if not re.search(r"[\uac00-\ud7a3]", v) or v.count("%") and
+               not re.search(r"%\d", v)]
+    check("스킬 능력치 값이 한글", not bad_tpl, str(bad_tpl[:2]))
+
+
 def font_metrics():
     """아틀라스 PNG 와 metrics.lua 가 한 세트인지 검사합니다.
 
@@ -339,6 +383,8 @@ def font_metrics():
 def main():
     syntax_checks()
     shape_parity()
+    name_consistency()
+    skill_shipped_coverage()
     font_metrics()
     coverage()
     print("\n[배포 사전 기준 커버리지]")

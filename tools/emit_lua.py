@@ -97,6 +97,11 @@ def main() -> None:
         ("legion_exact.json", "군단 주얼 이름·문구"),
         # 클러스터 주얼(스킬 군 주얼): 주요 패시브 이름·인챈트·주얼 슬롯 문구
         ("cluster_exact.json", "클러스터 주얼 이름·문구"),
+        # 젬·아이템이 주는 스킬의 태그 단어 (Spell, AoE …) 와 바알 변형 젬 이름
+        ("gem_tags.json", "젬 태그"),
+        ("gem_names_extra.json", "바알 변형 젬 이름"),
+        # 스킬 젬 설명문 (poedb us/kr 젬 페이지 대조)
+        ("skill_desc.json", "스킬 설명문"),
     ]
     counts = {}
     for fname, label in sources:
@@ -106,18 +111,36 @@ def main() -> None:
             exact.setdefault(k, v)
         counts[label] = len(exact) - before
 
+    # 젬·패시브·유니크·베이스의 정식 이름은 poedb 표가 기준입니다.
+    # UI 사전에 같은 키가 다른 값으로 들어 있으면(예: "Arcane Surge" -> "신비한 쇄도")
+    # 정식 이름이 이기게 해, 젬 목록에 엉뚱한 이름이 뜨지 않도록 합니다.
+    official: dict[str, str] = {}
+    for fname in ("gems.json", "passives_names.json", "uniques.json", "bases.json",
+                  "gem_names_extra.json"):
+        path = os.path.join(DATA, fname)
+        if os.path.exists(path):
+            for k, v in json.load(open(path, encoding="utf-8")).items():
+                official.setdefault(k, v)
+
     # manual / curated tables win over harvested data
+    shadowed = 0
     for name, label in (("ui_ko.json", "PoB UI 문구"), ("overrides_ko.json", "수동 보정")):
         path = os.path.join(DATA, name)
         if os.path.exists(path):
             data = json.load(open(path, encoding="utf-8"))
             before = len(exact)
             for k, v in data.items():
+                if name == "ui_ko.json" and k in official and official[k] != v:
+                    shadowed += 1
+                    continue
                 exact[k] = v
             counts[label] = len(exact) - before
             print("%-14s %5d entries" % (label, len(data)))
+    if shadowed:
+        print("%-14s %5d entries (정식 이름 우선)" % ("UI 이름 충돌", shadowed))
 
-    size = write_table("exact.lua", exact, "영문 -> 한글 (정확 일치)")
+    # exact.lua 는 맨 마지막에 씁니다. 아래 계산(Calcs) 스탯 이름도 exact 에 들어가므로
+    # 여기서 미리 쓰면 그 57개가 파일에서 빠집니다 (v2.0.2 까지의 버그).
 
     mods = load_json("mods_exact.json")
     templates = {k: v["kr"] for k, v in mods.items()}
@@ -162,6 +185,31 @@ def main() -> None:
         for k, v in cluster.items():
             templates.setdefault(k, v)
         print("%-14s %5d entries (신규 %d)" % ("클러스터 주얼 효과", len(cluster), len(templates) - before))
+    # 스킬 젬 툴팁의 능력치 문장 ("Deals # to # Lightning Damage")
+    skill_stats_path = os.path.join(DATA, "skill_stats.json")
+    if os.path.exists(skill_stats_path):
+        skill_stats = json.load(open(skill_stats_path, encoding="utf-8"))
+        before = len(templates)
+        for k, v in skill_stats.items():
+            templates.setdefault(k, v)
+        print("%-14s %5d entries (신규 %d)" % ("스킬 능력치 문장", len(skill_stats), len(templates) - before))
+    # PoB 쪽 문장이 게임 문장과 단수/복수만 다른 줄 ("Maximum 1 Summoned Golem(s)")
+    alias_path = os.path.join(DATA, "skill_aliases.json")
+    if os.path.exists(alias_path):
+        aliases = json.load(open(alias_path, encoding="utf-8"))
+        before = len(templates)
+        for k, v in aliases.items():
+            templates.setdefault(k, v)
+        print("%-14s %5d entries (신규 %d)" % ("스킬 문장 별칭", len(aliases), len(templates) - before))
+    # 젬 정보 줄의 손번역 문형 ("Level: 20 (Max)" 등 숫자가 박힌 머리말)
+    ui_tpl_path = os.path.join(DATA, "ui_templates_ko.json")
+    if os.path.exists(ui_tpl_path):
+        from items import shape as _shape  # noqa: E402
+        ui_tpl = json.load(open(ui_tpl_path, encoding="utf-8"))
+        before = len(templates)
+        for en, kr in ui_tpl.items():
+            templates.setdefault(_shape(en), kr)
+        print("%-14s %5d entries (신규 %d)" % ("UI 문형", len(ui_tpl), len(templates) - before))
     fixed = 0
     for key, kr in list(templates.items()):
         new = merge_placeholder_pair(key, kr)
@@ -170,6 +218,7 @@ def main() -> None:
             fixed += 1
     if fixed:
         print("%-14s %5d entries" % ("자리표시 합침", fixed))
+    size = write_table("exact.lua", exact, "영문 -> 한글 (정확 일치)")
     size2 = write_table("templates.lua", templates, "모드 문구 템플릿 (숫자 자리표시 %1 %2)")
 
     print("exact entries: %d (%.0f KB)" % (len(exact), size / 1024))

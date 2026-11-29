@@ -50,7 +50,7 @@ do
 end
 
 local KR = {
-	version = "2.0.0",
+	version = "2.0.3",
 	enabled = true,
 	stats = { draw = 0, korean = 0, miss = 0 },
 }
@@ -83,12 +83,25 @@ local ok, err = pcall(function()
 
 	local cache = {}
 
+	--- 앞쪽 색상 이스케이프를 분리
+	local function splitPrefix(text)
+		local i, n = 1, #text
+		while i <= n do
+			local j = draw.readEscape(text, i, n)
+			if not j then break end
+			i = j
+		end
+		return text:sub(1, i - 1), text:sub(i)
+	end
+
 	local function translate(text)
 		-- PoB 가 지원하지 않는 속성 뒤에 붙이는 꼬리표: 앞부분만 번역하고 꼬리표는 그대로 붙인다
 		local core = text:match("^(.-) %^8%(Not supported in PoB yet%)$")
 		if core then
-			local inner = translate(core)
-			if inner then return inner .. " ^8(PoB 미지원)" end
+			-- 앞 색상 코드를 떼고 본문만 조회한다 (떼지 않으면 사전 키와 맞지 않는다)
+			local p, b = splitPrefix(core)
+			local inner = translate(b)
+			if inner then return p .. inner .. " ^8(PoB 미지원)" end
 		end
 		-- 노드를 할당해야 쓸 수 있는 속성 안내
 		local needNode = text:match("^Requires allocation of node: (.+)$")
@@ -113,29 +126,35 @@ local ok, err = pcall(function()
 			if #nums == 0 then return tpl end
 			return fill(tpl, nums)
 		end
-		-- "고유/베이스 이름, 베이스 종류" 형태: 뒤쪽 베이스 이름만 번역
-		local pos = 1
-		while true do
-			local i = text:find(", ", pos, true)
-			if not i then break end
-			local tail = text:sub(i + 2)
-			local tt = exact[tail]
-			if tt then
-				return text:sub(1, i + 1) .. tt
-			end
-			pos = i + 2
-		end
-		-- "스킬A, 스킬B" 형태: 모든 조각이 번역되면 이어붙임
+		-- "스킬A, 스킬B" · 젬 태그 줄("Attack, Projectile") 형태:
+		-- 조각이 모두 번역되면 이어붙임. (조각 앞에 붙은 색상 코드는 떼고 조회한다)
 		if text:find(", ", 1, true) then
 			local parts, allHit = {}, true
 			for piece in text:gmatch("[^,]+") do
 				local p = piece:gsub("^%s+", ""):gsub("%s+$", "")
+				local _, body = splitPrefix(p)
+				if #body > 0 then p = body end
 				local pp = exact[p]
 				if not pp then allHit = false break end
 				parts[#parts + 1] = pp
 			end
 			if allHit and #parts > 1 then
 				return table.concat(parts, ", ")
+			end
+		end
+		-- "고유/베이스 이름, 베이스 종류" 형태: 뒤쪽 베이스 이름만 번역
+		-- (태그 줄 · 스킬 나열은 위에서 먼저 처리되므로 여기에는 이름+베이스만 남는다)
+		do
+			local pos = 1
+			while true do
+				local i = text:find(", ", pos, true)
+				if not i then break end
+				local tail = text:sub(i + 2)
+				local tt = exact[tail]
+				if tt then
+					return text:sub(1, i + 1) .. tt
+				end
+				pos = i + 2
 			end
 		end
 		-- "A / B" 형태 (숙련 선택지 목록 라벨): 조각이 모두 번역되면 이어붙임
@@ -172,17 +191,6 @@ local ok, err = pcall(function()
 			if hh then return hh .. " (" .. rest end
 		end
 		return nil
-	end
-
-	--- 앞쪽 색상 이스케이프를 분리
-	local function splitPrefix(text)
-		local i, n = 1, #text
-		while i <= n do
-			local j = draw.readEscape(text, i, n)
-			if not j then break end
-			i = j
-		end
-		return text:sub(1, i - 1), text:sub(i)
 	end
 
 	--- 색상 이스케이프를 보존한 번역
