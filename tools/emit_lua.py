@@ -102,6 +102,9 @@ def main() -> None:
         ("gem_names_extra.json", "바알 변형 젬 이름"),
         # 스킬 젬 설명문 (poedb us/kr 젬 페이지 대조)
         ("skill_desc.json", "스킬 설명문"),
+        # PoB UI 드롭다운 라벨 — 스탯 종류("Sort by Life" 포함)·장착 부위·아이템 유형
+        # (tools/ui_labels.py 가 만듭니다)
+        ("ui_family_ko.json", "UI 드롭다운 라벨"),
     ]
     counts = {}
     for fname, label in sources:

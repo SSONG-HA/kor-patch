@@ -77,6 +77,51 @@ def main() -> int:
     kr["toggle"]()
     print("F2 전환: 한글→영문 동작 =", enabled_after is False, "/ 복귀 =", kr["enabled"] is True)
 
+    # 스킬 탭 전수 검사 (v2.0.4): 소켓 그룹 목록·툴팁·장착 위치 드롭다운·사용 팁·아이템 소켓
+    skill_rows = json.loads(lua.execute(r"""
+local out = { }
+local function add(kind, text, custom)
+  if type(text) ~= "string" or #text == 0 or custom then return end
+  out[#out+1] = { kind = kind, raw = text, ko = KR.translate(text) or "" }
+end
+local st = build.skillsTab
+for i, sg in ipairs(st.socketGroupList or {}) do
+  add("row", st.controls.groupList:GetRowValue(1, i, sg), sg.label and sg.label:match("%S") ~= nil)
+  local tt = new("Tooltip"):Tooltip()
+  pcall(function() st:AddSocketGroupTooltip(tt, sg) end)
+  for _, l in ipairs(tt.lines or {}) do add("tip", l.text) end
+end
+local slotCtl = st.controls.groupSlot
+if slotCtl and type(slotCtl.list) == "table" then
+  for _, it in ipairs(slotCtl.list) do
+    add("slot", type(it) == "table" and (it.label or it[1]) or it)
+  end
+end
+add("tips", st.controls.groupTip.label)
+local slLabel = st.controls.socketsLabel.label
+if type(slLabel) == "function" then pcall(function() add("sockets", slLabel()) end)
+else add("sockets", slLabel) end
+return require("dkjson").encode(out)
+"""))
+    bad_skill = []
+    seen = set()
+    for row in skill_rows:
+        raw = re.sub(r"\^x[0-9A-Fa-f]{6}|\^\d", "", row["raw"])
+        key = (row["kind"], raw)
+        if key in seen:
+            continue
+        seen.add(key)
+        if not re.search(r"[A-Za-z]{2}", raw):
+            continue
+        if not re.search(r"[\uac00-\ud7a3]", row["ko"]):
+            bad_skill.append((row["kind"], raw[:70]))
+    print("스킬 탭 문자열 %d개 / 미번역 %d개" % (len(seen), len(bad_skill)))
+    for kind, text in bad_skill[:8]:
+        print("   %-8s %s" % (kind, text))
+    skill_rate = 100.0 * (len(seen) - len(bad_skill)) / max(1, len(seen))
+    if bad_skill:
+        fails.append("스킬 탭 미번역 %d개 (%.1f%%) %s" % (len(bad_skill), skill_rate, bad_skill[:3]))
+
     # 사전 조회 규칙 (숙련 선택지·클러스터 주얼·능력치 비교·미지원 꼬리표·홈 표시)
     probes = lua.execute("""
 local cases = {

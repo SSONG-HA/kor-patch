@@ -5,10 +5,10 @@
   "3단계-엔드게임.xml",
   "4단계-우버도전.xml"
  ],
- "strings": 12063,
- "hit": 11852,
- "miss": 211,
- "rate": 98.3,
+ "strings": 12523,
+ "hit": 12216,
+ "miss": 307,
+ "rate": 97.5,
  "by_area": {
   "node": {
    "total": 10429,
@@ -18,9 +18,15 @@
   },
   "item": {
    "total": 761,
-   "hit": 723,
-   "miss": 38,
-   "rate": 95.0
+   "hit": 724,
+   "miss": 37,
+   "rate": 95.1
+  },
+  "dropdown": {
+   "total": 375,
+   "hit": 278,
+   "miss": 97,
+   "rate": 74.1
   },
   "mastery-popup": {
    "total": 352,
@@ -40,6 +46,12 @@
    "miss": 41,
    "rate": 68.9
   },
+  "skill": {
+   "total": 85,
+   "hit": 85,
+   "miss": 0,
+   "rate": 100.0
+  },
   "mastery": {
    "total": 66,
    "hit": 66,
@@ -49,10 +61,10 @@
  },
  "reasons": {
   "PoB 미지원 속성 꼬리표": 13,
-  "기타 문구": 147,
+  "기타 문구": 195,
   "힌트 문구(게임 데이터에만 있음)": 20,
-  "능력치 비교 줄(라벨 사전 밖)": 22,
-  "숫자·기호만 있는 줄": 9
+  "능력치 비교 줄(라벨 사전 밖)": 39,
+  "숫자·기호만 있는 줄": 40
  },
  "top_missing": [
   {
@@ -97,14 +109,6 @@
   },
   {
    "tag": "node",
-   "text": "Bleeding you inflict deals Damage 5% faster"
-  },
-  {
-   "tag": "node",
-   "text": "(They will deal the same total damage over a shorter duration)"
-  },
-  {
-   "tag": "node",
    "text": "Cover Enemies in Ash for 5 seconds when you Ignite them"
   },
   {
@@ -122,6 +126,10 @@
   {
    "tag": "node",
    "text": "Damaging Ailments deal damage 5% faster"
+  },
+  {
+   "tag": "node",
+   "text": "(They will deal the same total damage over a shorter duration)"
   },
   {
    "tag": "node",
@@ -177,6 +185,14 @@
   },
   {
    "tag": "node",
+   "text": "Grants Summon Greater Harbinger of Directions Skill"
+  },
+  {
+   "tag": "node",
+   "text": "(Summons an immortal Harbinger minion. The minion will cast a random buff on you that grants one or all of the following: Fire 2 additional Projectiles, Chain 2 additional times, Projectiles Pierce 2 additional targets, or Projectiles Fork then Fork an additional time)"
+  },
+  {
+   "tag": "node",
    "text": "Nearby Enemies Convert 25% of their Physical Damage to Fire"
   },
   {
@@ -209,6 +225,10 @@
   },
   {
    "tag": "node",
+   "text": "Bleeding you inflict deals Damage 5% faster"
+  },
+  {
+   "tag": "node",
    "text": "Removes Elemental Ailments when you use a Flask (Not supported in PoB yet)"
   },
   {
@@ -218,26 +238,6 @@
   {
    "tag": "node",
    "text": "You gain Onslaught for 20 seconds on using a Vaal Skill (Not supported in PoB yet)"
-  },
-  {
-   "tag": "node",
-   "text": "If you've Attacked Recently, you and nearby Allies have +25% Chance to Block Attack Damage"
-  },
-  {
-   "tag": "node",
-   "text": "If you've Cast a Spell Recently, you and nearby Allies have +25% Chance to Block Spell Damage"
-  },
-  {
-   "tag": "node",
-   "text": "10% chance to Blind nearby Enemies when you use an Elemental Skill (Not supported in PoB yet)"
-  },
-  {
-   "tag": "node",
-   "text": "Nearby Enemies are Blinded"
-  },
-  {
-   "tag": "node",
-   "text": "(Being Blinded causes 20% less Accuracy Rating and Evasion Rating)"
   },
   {
    "tag": "node",
@@ -265,15 +265,15 @@
   },
   {
    "tag": "node",
+   "text": "Damaging Ailments deal damage 10% faster"
+  },
+  {
+   "tag": "node",
    "text": "+0.1m AoE Radius"
   },
   {
    "tag": "node",
-   "text": "Grants Summon Greater Harbinger of Directions Skill"
-  },
-  {
-   "tag": "node",
-   "text": "(Summons an immortal Harbinger minion. The minion will cast a random buff on you that grants one or all of the following: Fire 2 additional Projectiles, Chain 2 additional times, Projectiles Pierce 2 additional targets, or Projectiles Fork then Fork an additional time)"
+   "text": "Nearby Allies count as having Fortification equal to yours"
   },
   {
    "tag": "node",
@@ -281,7 +281,19 @@
   },
   {
    "tag": "node",
+   "text": "10% chance to Blind nearby Enemies when you use an Elemental Skill (Not supported in PoB yet)"
+  },
+  {
+   "tag": "node",
    "text": "Can support Dexterity threshold jewels"
+  },
+  {
+   "tag": "node",
+   "text": "Trigger Level 20 Raise Spiders on Kill"
+  },
+  {
+   "tag": "node",
+   "text": "(Raise two spectral spiders from each nearby corpse that will attack your enemies with Viper Strike. Each raised spider grants you increased Attack Speed and increased Damage with Poison. Enemies will not engage the spiders directly, and they are immune to damage)"
   },
   {
    "tag": "node",
@@ -462,6 +474,394 @@
    "text": "reduced Flask Charges                                Gainsof Drought"
   },
   {
+   "tag": "dropdown",
+   "text": "2.6"
+  },
+  {
+   "tag": "dropdown",
+   "text": "3.10"
+  },
+  {
+   "tag": "dropdown",
+   "text": "3.11"
+  },
+  {
+   "tag": "dropdown",
+   "text": "3.12"
+  },
+  {
+   "tag": "dropdown",
+   "text": "3.13"
+  },
+  {
+   "tag": "dropdown",
+   "text": "3.14"
+  },
+  {
+   "tag": "dropdown",
+   "text": "3.15"
+  },
+  {
+   "tag": "dropdown",
+   "text": "3.16"
+  },
+  {
+   "tag": "dropdown",
+   "text": "3.17"
+  },
+  {
+   "tag": "dropdown",
+   "text": "3.18"
+  },
+  {
+   "tag": "dropdown",
+   "text": "3.19"
+  },
+  {
+   "tag": "dropdown",
+   "text": "3.20"
+  },
+  {
+   "tag": "dropdown",
+   "text": "3.21"
+  },
+  {
+   "tag": "dropdown",
+   "text": "3.22"
+  },
+  {
+   "tag": "dropdown",
+   "text": "3.22 (ruthless)"
+  },
+  {
+   "tag": "dropdown",
+   "text": "3.23"
+  },
+  {
+   "tag": "dropdown",
+   "text": "3.23 (ruthless)"
+  },
+  {
+   "tag": "dropdown",
+   "text": "3.24"
+  },
+  {
+   "tag": "dropdown",
+   "text": "3.24 (ruthless)"
+  },
+  {
+   "tag": "dropdown",
+   "text": "3.25"
+  },
+  {
+   "tag": "dropdown",
+   "text": "3.25 (alternate)"
+  },
+  {
+   "tag": "dropdown",
+   "text": "3.25 (ruthless alternate)"
+  },
+  {
+   "tag": "dropdown",
+   "text": "3.25 (ruthless)"
+  },
+  {
+   "tag": "dropdown",
+   "text": "3.26"
+  },
+  {
+   "tag": "dropdown",
+   "text": "3.26 (alternate)"
+  },
+  {
+   "tag": "dropdown",
+   "text": "3.26 (ruthless alternate)"
+  },
+  {
+   "tag": "dropdown",
+   "text": "3.26 (ruthless)"
+  },
+  {
+   "tag": "dropdown",
+   "text": "3.27"
+  },
+  {
+   "tag": "dropdown",
+   "text": "3.27 (alternate)"
+  },
+  {
+   "tag": "dropdown",
+   "text": "3.27 (ruthless alternate)"
+  },
+  {
+   "tag": "dropdown",
+   "text": "3.27 (ruthless)"
+  },
+  {
+   "tag": "dropdown",
+   "text": "3.28"
+  },
+  {
+   "tag": "dropdown",
+   "text": "3.28 (alternate)"
+  },
+  {
+   "tag": "dropdown",
+   "text": "3.28 (ruthless alternate)"
+  },
+  {
+   "tag": "dropdown",
+   "text": "3.28 (ruthless)"
+  },
+  {
+   "tag": "dropdown",
+   "text": "3.29"
+  },
+  {
+   "tag": "dropdown",
+   "text": "3.29 (ruthless)"
+  },
+  {
+   "tag": "dropdown",
+   "text": "3.30"
+  },
+  {
+   "tag": "dropdown",
+   "text": "3.30 (ruthless)"
+  },
+  {
+   "tag": "dropdown",
+   "text": "3.6"
+  },
+  {
+   "tag": "dropdown",
+   "text": "3.7"
+  },
+  {
+   "tag": "dropdown",
+   "text": "3.8"
+  },
+  {
+   "tag": "dropdown",
+   "text": "3.9"
+  },
+  {
+   "tag": "dropdown",
+   "text": "Abyss"
+  },
+  {
+   "tag": "dropdown",
+   "text": "Affliction"
+  },
+  {
+   "tag": "dropdown",
+   "text": "Allflame"
+  },
+  {
+   "tag": "dropdown",
+   "text": "Anarchy"
+  },
+  {
+   "tag": "dropdown",
+   "text": "Ancestor"
+  },
+  {
+   "tag": "dropdown",
+   "text": "Bestiary"
+  },
+  {
+   "tag": "dropdown",
+   "text": "Betrayal"
+  },
+  {
+   "tag": "dropdown",
+   "text": "Beyond"
+  },
+  {
+   "tag": "dropdown",
+   "text": "Bloodlines"
+  },
+  {
+   "tag": "dropdown",
+   "text": "Breach"
+  },
+  {
+   "tag": "dropdown",
+   "text": "Covens"
+  },
+  {
+   "tag": "dropdown",
+   "text": "Crucible"
+  },
+  {
+   "tag": "dropdown",
+   "text": "Delirium"
+  },
+  {
+   "tag": "dropdown",
+   "text": "Delve"
+  },
+  {
+   "tag": "dropdown",
+   "text": "Domination"
+  },
+  {
+   "tag": "dropdown",
+   "text": "Expedition"
+  },
+  {
+   "tag": "dropdown",
+   "text": "Graft 1"
+  },
+  {
+   "tag": "dropdown",
+   "text": "Graft 2"
+  },
+  {
+   "tag": "dropdown",
+   "text": "Harbinger"
+  },
+  {
+   "tag": "dropdown",
+   "text": "Harvest"
+  },
+  {
+   "tag": "dropdown",
+   "text": "Heist"
+  },
+  {
+   "tag": "dropdown",
+   "text": "Incursion"
+  },
+  {
+   "tag": "dropdown",
+   "text": "Invasion"
+  },
+  {
+   "tag": "dropdown",
+   "text": "Kalandra"
+  },
+  {
+   "tag": "dropdown",
+   "text": "Legion"
+  },
+  {
+   "tag": "dropdown",
+   "text": "Mercenaries of Trarthus"
+  },
+  {
+   "tag": "dropdown",
+   "text": "Mirage"
+  },
+  {
+   "tag": "dropdown",
+   "text": "Necropolis"
+  },
+  {
+   "tag": "dropdown",
+   "text": "Nemesis"
+  },
+  {
+   "tag": "dropdown",
+   "text": "Perandus"
+  },
+  {
+   "tag": "dropdown",
+   "text": "Rampage"
+  },
+  {
+   "tag": "dropdown",
+   "text": "Ritual"
+  },
+  {
+   "tag": "dropdown",
+   "text": "Sanctum"
+  },
+  {
+   "tag": "dropdown",
+   "text": "Settlers"
+  },
+  {
+   "tag": "dropdown",
+   "text": "Settlers of Kalguur"
+  },
+  {
+   "tag": "dropdown",
+   "text": "Synthesis"
+  },
+  {
+   "tag": "dropdown",
+   "text": "Talisman"
+  },
+  {
+   "tag": "dropdown",
+   "text": "Talisman Hardcore"
+  },
+  {
+   "tag": "dropdown",
+   "text": "Talisman Standard"
+  },
+  {
+   "tag": "dropdown",
+   "text": "Tempest"
+  },
+  {
+   "tag": "dropdown",
+   "text": "Tincture"
+  },
+  {
+   "tag": "dropdown",
+   "text": "Torment"
+  },
+  {
+   "tag": "dropdown",
+   "text": "Ultimatum"
+  },
+  {
+   "tag": "dropdown",
+   "text": "Viscera"
+  },
+  {
+   "tag": "dropdown",
+   "text": "Warbands"
+  },
+  {
+   "tag": "dropdown",
+   "text": "[3.29] 1"
+  },
+  {
+   "tag": "dropdown",
+   "text": "B"
+  },
+  {
+   "tag": "dropdown",
+   "text": "G"
+  },
+  {
+   "tag": "dropdown",
+   "text": "R"
+  },
+  {
+   "tag": "dropdown",
+   "text": "W"
+  },
+  {
+   "tag": "dropdown",
+   "text": "stage1"
+  },
+  {
+   "tag": "dropdown",
+   "text": "stage2"
+  },
+  {
+   "tag": "dropdown",
+   "text": "stage3"
+  },
+  {
+   "tag": "dropdown",
+   "text": "stage4"
+  },
+  {
    "tag": "gem",
    "text": "Swiftness for 1.5 seconds"
   },
@@ -532,10 +932,6 @@
   {
    "tag": "item",
    "text": "Armour: 491"
-  },
-  {
-   "tag": "item",
-   "text": "Staff"
   },
   {
    "tag": "item",

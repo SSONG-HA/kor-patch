@@ -2624,6 +2624,8 @@ return {
 ["Activatesevery#secondswhileAttached"]="낙인이 부착된 동안 %1초마다 활성화",
 ["ActivateseverysecondwhileAttached"]="낙인이 부착된 동안 1초마다 활성화",
 ["ActivatesoncewhenAttached,thenisDestroyed"]="부착 시 1회 활성화한 후 파괴",
+["ActiveSkill##'sMainMinionSkill:"]="활성 스킬 %1의 주 소환수 스킬:",
+["ActiveSkill##:"]="활성 스킬 %1:",
 ["AddedChaosDamageequalto#%ofFlask'sRecoveryAmountifChargeswereconsumedfromaLifeFlask"]="충전이 생명력 플라스크에서 소모되었을 경우, 플라스크의 회복량의 %1%와 동일한 카오스 피해 추가",
 ["AddedSmallPassiveSkillsalsogrant:#%increasedDamage"]="추가되는 소형 패시브 스킬이 주는 피해 %1% 증가",
 ["AddedSmallPassiveSkillsalsogrant:#%increasedManaRegenerationRate"]="추가되는 소형 패시브 스킬이 마나 재생 속도 %1% 증가",

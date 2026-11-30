@@ -116,6 +116,43 @@ def main() -> int:
         if not re.search(r"[\uac00-\ud7a3]", str(value)):
             fails.append("사전 조회 실패: " + key)
 
+    # 스킬 탭 전수 검사 (v2.0.4): 소켓 그룹 행·툴팁·장착 위치·사용 팁
+    skill_rows = run_lua_to_json(lua, """
+      local out = {}
+      local function add(kind, text)
+        if type(text) ~= "string" or #text == 0 then return end
+        out[#out+1] = { kind = kind, raw = text, ko = KR.translate(text) or "" }
+      end
+      local st = build.skillsTab
+      for i, sg in ipairs(st.socketGroupList or {}) do
+        local ok, row = pcall(function() return st.controls.groupList:GetRowValue(1, i, sg) end)
+        if ok and not (sg.label and sg.label:match("%S")) then add("row", row) end
+        local tip = new("Tooltip")
+        pcall(function() st:AddSocketGroupTooltip(tip, sg) end)
+        for _, l in ipairs(tip.lines or {}) do add("tip", l.text) end
+      end
+      local slotCtl = st.controls.groupSlot
+      if slotCtl and type(slotCtl.list) == "table" then
+        for _, it in ipairs(slotCtl.list) do add("slot", type(it) == "table" and (it.label or it[1]) or it) end
+      end
+      add("tips", st.controls.groupTip.label)
+      return out
+    """)
+    bad_skill, seen_skill = [], set()
+    for row in (skill_rows or []):
+        if not isinstance(row, dict):
+            continue
+        raw = re.sub(r"\^x[0-9A-Fa-f]{6}|\^\d", "", row.get("raw", ""))
+        if not re.search(r"[A-Za-z]{2}", raw) or (row.get("kind"), raw) in seen_skill:
+            continue
+        seen_skill.add((row.get("kind"), raw))
+        if not re.search(r"[\uac00-\ud7a3]", row.get("ko", "")):
+            bad_skill.append((row.get("kind"), raw[:60]))
+    print("스킬 탭 문자열 %d개 / 미번역 %d개" % (len(seen_skill), len(bad_skill)))
+    if bad_skill:
+        print("   ", bad_skill[:5])
+        fails.append("스킬 탭 미번역 %d개" % len(bad_skill))
+
     # 미등록 글자·폭 계산
     res = run_lua_to_json(lua, """
       local ok1 = pcall(function()

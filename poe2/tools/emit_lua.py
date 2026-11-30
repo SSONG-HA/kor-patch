@@ -27,6 +27,8 @@ EXACT_SOURCES = (
     ("mods_static.json", "숫자 없는 속성 문구"),
     ("keywords.json", "태그·키워드 이름"),
     ("properties_exact.json", "아이템·젬 창 고정 문구"),
+    # UI 드롭다운 라벨 — 스탯 종류("Sort by …" 포함)·장착 부위·아이템 유형 (tools/ui_labels.py)
+    ("ui_family_ko.json", "UI 드롭다운 라벨"),
 )
 
 
@@ -138,6 +140,13 @@ def main() -> None:
             for k, v in extra.items():
                 templates.setdefault(k, v)
             counts["추가 템플릿 " + name] = len(templates) - before
+    # 숫자가 박힌 UI 문형 ("Active Skill #1:" 등) — 숫자를 자리표시로 바꿔 넣는다
+    if have("ui_templates_ko.json"):
+        ui_tpl = load_json("ui_templates_ko.json")
+        before = len(templates)
+        for en, kr in ui_tpl.items():
+            templates.setdefault(shape(en), kr)
+        counts["UI 문형"] = len(templates) - before
 
     if have("calcs_ko.json"):
         calcs = load_json("calcs_ko.json")

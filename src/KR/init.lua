@@ -50,7 +50,7 @@ do
 end
 
 local KR = {
-	version = "2.0.3",
+	version = "2.0.4",
 	enabled = true,
 	stats = { draw = 0, korean = 0, miss = 0 },
 }
@@ -94,7 +94,87 @@ local ok, err = pcall(function()
 		return text:sub(1, i - 1), text:sub(i)
 	end
 
-	local function translate(text)
+	--- 문자열을 색상 코드와 글자 조각으로 나눕니다.
+	-- (소켓 그룹 목록 행처럼 "이름^xRRGGBB (Active)^xRRGGBB (FullDPS) ^7색" 처럼
+	--  색상 코드가 중간중간에 붙은 줄을 조각별로 번역하기 위해 씁니다)
+	local function colorSegments(s)
+		local out, buf, i, n = {}, {}, 1, #s
+		local function flush()
+			if #buf > 0 then
+				out[#out + 1] = { text = table.concat(buf) }
+				buf = {}
+			end
+		end
+		while i <= n do
+			local c = s:sub(i, i)
+			if c == "^" then
+				local j = draw.readEscape(s, i, n)
+				if j then
+					flush()
+					out[#out + 1] = { code = s:sub(i, j - 1) }
+					i = j
+				else
+					buf[#buf + 1] = c
+					i = i + 1
+				end
+			else
+				buf[#buf + 1] = c
+				i = i + 1
+			end
+		end
+		flush()
+		return out
+	end
+
+	-- 소켓 그룹 목록 행에 붙는 꼬리표 (PoB: SkillListControl:GetRowValue)
+	local ROW_SUFFIX = {
+		[" (Active)"] = " (활성)",
+		[" (Disabled)"] = " (비활성)",
+		[" (Forced Active)"] = " (강제 활성)",
+		[" (FullDPS)"] = " (전체 DPS)",
+	}
+
+	local translate
+
+	--- 문자열 끝에 붙은 색상 코드를 떼어냅니다 -> (본문, 색상 코드)
+	local function stripTailCode(t)
+		local body, code = t:match("^(.-)(%^x%x%x%x%x%x%x)$")
+		if body then return body, code end
+		body, code = t:match("^(.-)(%^%d)$")
+		if body then return body, code end
+		return t, ""
+	end
+
+	--- 이름 목록 + 꼬리표("A, B (Active)")를 번역합니다. 조각이 모두 사전에 있을 때만.
+	local function translateLabel(t)
+		local head, suf = t:match("^(.-)( %([%a][%w%s]*%))$")
+		if head and ROW_SUFFIX[suf] then
+			if head == "" then return ROW_SUFFIX[suf] end
+			local body, code = stripTailCode(head)
+			local r = translate(body)
+			if r then return r .. code .. ROW_SUFFIX[suf] end
+			return nil
+		end
+		local body, code = stripTailCode(t)
+		local r = translate(body)
+		if r then return r .. code end
+		return nil
+	end
+
+	function translate(text)
+		-- 여러 줄 라벨(사용 팁·도움말 블록): 줄마다 번역하고 줄바꿈을 유지한다
+		if text:find("\n", 1, true) then
+			local parts, hit, pos = {}, false, 1
+			while true do
+				local i = text:find("\n", pos, true)
+				local line = text:sub(pos, (i and i - 1) or #text)
+				local r = translate(line)
+				if r then hit = true; parts[#parts + 1] = r else parts[#parts + 1] = line end
+				if not i then break end
+				pos = i + 1
+			end
+			if hit then return table.concat(parts, "\n") end
+		end
 		-- PoB 가 지원하지 않는 속성 뒤에 붙이는 꼬리표: 앞부분만 번역하고 꼬리표는 그대로 붙인다
 		local core = text:match("^(.-) %^8%(Not supported in PoB yet%)$")
 		if core then
@@ -169,6 +249,67 @@ local ok, err = pcall(function()
 		local socks = text:match("^Sockets: ([BGRWA= ]+)$")
 		if socks then return "홈: " .. socks end
 
+		-- "Item sockets: G=W=W=W" 형태 (스킬 탭 장착 위치 아래 줄)
+		do
+			local body = text:match("^Item sockets: (.*)$")
+			if body then return "아이템 소켓: " .. (translate(body) or body) end
+		end
+
+		-- 소켓 그룹 툴팁의 출처 줄: "Source: <색>이름"
+		do
+			local body = text:match("^Source: (.*)$")
+			if body then
+				local p, b = splitPrefix(body)
+				local t = exact[b] or (b ~= body and translate(b)) or translate(body)
+				if t then return "출처: " .. p .. t end
+			end
+		end
+
+		-- 젬 이름 입력 오류 안내 (스킬 탭 젬 선택 팝업)
+		do
+			local name = text:match("^Ambiguous gem name '(.-)'$")
+			if name then return "젬 이름이 모호합니다: '" .. name .. "'" end
+			local unknown = text:match("^Unrecognised gem name '(.-)'$")
+			if unknown then return "알 수 없는 젬 이름: '" .. unknown .. "'" end
+		end
+
+		-- 소켓 그룹 목록의 한 줄: "이름목록 <색>(Active)<색>(FullDPS) ^7<홈 색 표시>"
+		-- 왼쪽 목록에는 젬 이름이 영어 그대로 남아 있었습니다 (v2.0.3 제보).
+		do
+			local core, run = text:match("^(.*) (%^7%^x%x%x%x%x%x%x[RGBW].*)$")
+			if core and run:gsub("%^7%-?%^x%x%x%x%x%x%x[RGBW]", "") == "" then
+				local parts, hit = {}, false
+				for _, seg in ipairs(colorSegments(core)) do
+					if seg.code then
+						parts[#parts + 1] = seg.code
+					else
+						local r = translateLabel(seg.text)
+						if r then hit = true; parts[#parts + 1] = r else parts[#parts + 1] = seg.text end
+					end
+				end
+				if hit then return table.concat(parts) .. " " .. run end
+			end
+		end
+
+		-- 소켓 그룹 툴팁의 젬 줄: "<색>젬 이름 ^7<레벨>.../<품질>..."
+		do
+			local col, gname, rest = text:match("^(%^x%x%x%x%x%x%x)(.-) %^7(%d.*)$")
+			if col and gname ~= "" then
+				local g = exact[gname] or translate(gname)
+				if g then return col .. g .. " ^7" .. rest end
+			end
+		end
+
+		-- 목록 이름 + 꼬리표가 색상 코드와 함께 붙은 줄 (홈 색 표시가 없는 줄)
+		do
+			for suf, ko in pairs(ROW_SUFFIX) do
+				if #text > #suf and text:sub(-#suf) == suf then
+					local h = translateLabel(text:sub(1, #text - #suf))
+					if h then return h .. ko end
+				end
+			end
+		end
+
 		-- "스킬이름 B-G-R" 형태: 앞쪽 이름만 번역
 		local head2, cols = text:match("^(.-) ([BGRW%-]+)$")
 		if head2 and cols then
@@ -206,7 +347,7 @@ local ok, err = pcall(function()
 			end
 		end
 		if res then
-			if prefix ~= "" then res = prefix .. res end
+			if prefix ~= "" and res:sub(1, #prefix) ~= prefix then res = prefix .. res end
 		else
 			res = false
 		end

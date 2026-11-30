@@ -1,45 +1,57 @@
 {
- "strings": 2832,
- "hit": 1431,
- "miss": 1401,
- "rate": 50.5,
+ "strings": 3128,
+ "hit": 1669,
+ "miss": 1459,
+ "rate": 53.4,
  "by_area": {
   "gem": {
-   "total": 1865,
-   "hit": 742,
-   "miss": 1123,
-   "rate": 39.8
+   "total": 1882,
+   "hit": 717,
+   "miss": 1165,
+   "rate": 38.1
   },
   "screen": {
    "total": 591,
-   "hit": 352,
-   "miss": 239,
-   "rate": 59.6
+   "hit": 358,
+   "miss": 233,
+   "rate": 60.6
+  },
+  "dropdown": {
+   "total": 265,
+   "hit": 241,
+   "miss": 24,
+   "rate": 90.9
   },
   "item": {
-   "total": 185,
-   "hit": 177,
+   "total": 181,
+   "hit": 173,
    "miss": 8,
-   "rate": 95.7
+   "rate": 95.6
   },
   "config": {
    "total": 109,
-   "hit": 79,
-   "miss": 30,
-   "rate": 72.5
+   "hit": 82,
+   "miss": 27,
+   "rate": 75.2
   },
   "node": {
    "total": 82,
    "hit": 81,
    "miss": 1,
    "rate": 98.8
+  },
+  "skill": {
+   "total": 18,
+   "hit": 17,
+   "miss": 1,
+   "rate": 94.4
   }
  },
  "reasons": {
-  "기타 문구": 954,
-  "능력치 비교 줄(라벨 사전 밖)": 87,
-  "PoB 미지원 꼬리표": 222,
-  "숫자·기호만 있는 줄": 138
+  "기타 문구": 998,
+  "PoB 미지원 꼬리표": 238,
+  "능력치 비교 줄(라벨 사전 밖)": 80,
+  "숫자·기호만 있는 줄": 143
  },
  "top_missing": [
   {
@@ -52,7 +64,11 @@
   },
   {
    "tag": "screen",
-   "text": "67"
+   "text": "1"
+  },
+  {
+   "tag": "screen",
+   "text": "59"
   },
   {
    "tag": "screen",
@@ -60,11 +76,7 @@
   },
   {
    "tag": "screen",
-   "text": "63"
-  },
-  {
-   "tag": "screen",
-   "text": "1"
+   "text": "121"
   },
   {
    "tag": "screen",
@@ -124,191 +136,87 @@
   },
   {
    "tag": "gem",
-   "text": "Supports Projectile skills and any other skills that Chain, causing them to Chain additional times."
+   "text": "Supports Warcries, Triggering Corrupted Cry to inflict Corrupted Blood on enemies in their area of effect."
   },
   {
    "tag": "gem",
-   "text": "Supported Skills Chain +1 times"
+   "text": "Supported Skills Trigger Corrupted Cry for each enemy in range"
   },
   {
    "tag": "gem",
-   "text": "Supported Skills deal 30% less Damage with Hits"
+   "text": "Corrupted Cry"
   },
   {
    "tag": "gem",
-   "text": "Requires: Level 90, 86 Str, 86 Dex"
+   "text": "Covers the target in Corrupted Blood which damages them."
   },
   {
    "tag": "gem",
-   "text": "Load your Crossbow with a clip of bolts that can be fired rapidly and Break enemy Armour. Using this Skill again reloads the clip."
+   "text": "Corrupted Blood deals 286.9 Physical damage per second"
   },
   {
    "tag": "gem",
-   "text": "+21 Bolts loaded per clip"
+   "text": "Corrupted Blood duration is 5 seconds"
   },
   {
    "tag": "gem",
-   "text": "Rapidly fire bolts that Break enemy Armour. Can fire a limited number of bolts before needing to reload."
+   "text": "Supports any skill that Hits enemies. Nearby enemies are marked when they are Primed for Electrocution, and hitting a marked enemy with a supported skill will Electrocute them."
   },
   {
    "tag": "gem",
-   "text": "Hits Break 845 Armour"
+   "text": "Supported Skills Electrocute Primed enemies on Hit (Not supported in PoB yet)"
   },
   {
    "tag": "gem",
-   "text": "Supports Projectile skills, making their Projectiles Fork."
+   "text": "Supports Cold skills, granting them an additional level. Does not support skills which do not have levels."
   },
   {
    "tag": "gem",
-   "text": "Projectiles from Supported Skills Fork"
+   "text": "+1 to Level of Supported Cold Skills"
   },
   {
    "tag": "gem",
-   "text": "Projectiles from Supported Skills deal"
+   "text": "Raise spikes of bone from the earth in front of you, damaging enemies. The bones of Corpses and dead Reviving Minions in the area are ripped out and reassembled into short-lived Bone Construct Minions that fight for you. Larger Corpses create more than one Bone Construct."
   },
   {
    "tag": "gem",
-   "text": "30% less Damage after Forking"
+   "text": "Deals 117 to 176 Physical Damage"
   },
   {
    "tag": "gem",
-   "text": "Curse all targets in an area after a short delay. making Hits against them ignore a portion of their Armour."
+   "text": "Limit 20 Bone Constructs"
   },
   {
    "tag": "gem",
-   "text": "Curse applies after 1.5 seconds delay"
+   "text": "Cone length is 6 metres"
   },
   {
    "tag": "gem",
-   "text": "Curse radius is 3.1 metres"
+   "text": "Bone Construct duration is 15 seconds"
   },
   {
    "tag": "gem",
-   "text": "Curse inflicts -19210 to Total Armour"
+   "text": "Reviving Minions can only create"
   },
   {
    "tag": "gem",
-   "text": "Curse duration is 7.4 seconds"
+   "text": "one Bone Construct per death"
   },
   {
    "tag": "gem",
-   "text": "Raise a Totem that bombards enemies afflicted by Chaos damage over time Debuffs."
+   "text": "Supports Physical skills, granting them an additional level. Does not support skills which do not have levels."
   },
   {
    "tag": "gem",
-   "text": "Totem duration is 8 seconds"
+   "text": "+1 to Level of Supported Physical Skills"
   },
   {
    "tag": "gem",
-   "text": "Limit 1 Totem"
+   "text": "Launch a fiery Projectile towards a target. The Projectile explodes on impact, damaging foes in a small area."
   },
   {
    "tag": "gem",
-   "text": "Totem gains +75% to all Elemental Resistances"
-  },
-  {
-   "tag": "gem",
-   "text": "Totem gains +35% to Chaos Resistance"
-  },
-  {
-   "tag": "gem",
-   "text": "Vile Effusion"
-  },
-  {
-   "tag": "gem",
-   "text": "Fire a Projectile at every nearby enemy that is afflicted by a Chaos damage over time Debuff. Fires multiple Projectiles at enemies afflicted by multiple Debuffs, but Projectile count cannot be otherwise modified."
-  },
-  {
-   "tag": "gem",
-   "text": "Deals 69 to 128 Chaos Damage"
-  },
-  {
-   "tag": "gem",
-   "text": "Impact radius is 1.2 metres"
-  },
-  {
-   "tag": "gem",
-   "text": "Supports Projectile skills, making those Projectiles travel more slowly."
-  },
-  {
-   "tag": "gem",
-   "text": "Supported Skills have 25% less Projectile Speed"
-  },
-  {
-   "tag": "gem",
-   "text": "Supports any skill that Hits enemies, causing enemies it kills to grant more Mana Flask charges."
-  },
-  {
-   "tag": "gem",
-   "text": "Enemies killed by Hits from Supported Skills grant 100% more Mana Flask Charges (Not supported in PoB yet)"
-  },
-  {
-   "tag": "gem",
-   "text": "Load your Crossbow with charged bolts that fragment in flight, releasing Chaining Lightning beams when they Hit enemies. These fragments can Merge."
-  },
-  {
-   "tag": "gem",
-   "text": "1 Bolt loaded per clip"
-  },
-  {
-   "tag": "gem",
-   "text": "Rapidly fire charged bolts that fragment in flight, releasing Chaining Lightning beams when they Hit enemies. Can fire a limited number of bursts before needing to reload. These fragments can Merge."
-  },
-  {
-   "tag": "gem",
-   "text": "Fires 8 fragments per shot"
-  },
-  {
-   "tag": "gem",
-   "text": "Attack Damage: 272%"
-  },
-  {
-   "tag": "gem",
-   "text": "Beam Chains to 1 enemy"
-  },
-  {
-   "tag": "gem",
-   "text": "Mark a target, making them more susceptible to being Frozen. When the Marked target is Frozen, the Mark Activates, granting you a Buff which gives extra Cold damage and Consuming the Mark. Marking another target while you have the Buff will remove the Buff."
-  },
-  {
-   "tag": "gem",
-   "text": "Limit 1 Marked target (Not supported in PoB yet)"
-  },
-  {
-   "tag": "gem",
-   "text": "Hits against Marked enemy cause 35% more Freeze buildup"
-  },
-  {
-   "tag": "gem",
-   "text": "Marked enemy becomes Frozen when"
-  },
-  {
-   "tag": "gem",
-   "text": "Hit while Primed for Freeze"
-  },
-  {
-   "tag": "gem",
-   "text": "Mark duration is 8 seconds"
-  },
-  {
-   "tag": "gem",
-   "text": "Buff grants 30% of damage Gained as Cold damage"
-  },
-  {
-   "tag": "gem",
-   "text": "Buff duration is 10 seconds"
-  },
-  {
-   "tag": "gem",
-   "text": "Consume a Corpse to create a volatile core that seeks out enemies and Ignites enemies near it. The core explodes at the end of its duration."
-  },
-  {
-   "tag": "gem",
-   "text": "Consumes up to 1 Corpse (Not supported in PoB yet)"
-  },
-  {
-   "tag": "gem",
-   "text": "Core duration is 5 seconds"
+   "text": "Deals 290 to 435 Fire Damage"
   },
   {
    "tag": "gem",
@@ -316,51 +224,155 @@
   },
   {
    "tag": "gem",
-   "text": "Deals 20 to 29 Fire Damage"
+   "text": "Explosion radius is 0.7 metres"
   },
   {
    "tag": "gem",
-   "text": "Explosion radius is 2.2 metres"
+   "text": "Fires an arrow that embeds where it lands for a short duration. At the end of the duration, the arrow explodes in spectral flame, turning it to ashes and damaging enemies, with a high chance to Ignite. Igniting any enemy with the Explosion also applies Ignite to enemies within range."
   },
   {
    "tag": "gem",
-   "text": "Core"
+   "text": "Arrow"
   },
   {
    "tag": "gem",
-   "text": "Ignites as though dealing 146 to 218 Fire damage"
+   "text": "Arrow duration is 1.5 seconds"
   },
   {
    "tag": "gem",
-   "text": "Ignites enemies within 1.5 metre radius"
+   "text": "Attack Damage: 374%"
   },
   {
    "tag": "gem",
-   "text": "Supports Attacks, causing them to Attack faster."
+   "text": "Inflicts 200% more Flammability Magnitude"
   },
   {
    "tag": "gem",
-   "text": "Supported Skills have 15% increased Attack Speed"
+   "text": "Ignites inflicted by this Skill Spread to other"
   },
   {
    "tag": "gem",
-   "text": "Supports Attacks, causing them to Attack faster at the cost of Damage."
+   "text": "enemies that stay within 1.8 metres for 1 second (Not supported in PoB yet)"
   },
   {
    "tag": "gem",
-   "text": "Supported Skills have 35% increased Attack Speed"
+   "text": "Explosion radius is 2.4 metres"
   },
   {
    "tag": "gem",
-   "text": "Supported Skills deal 50% less Damage"
+   "text": "Create a fiery Orb that periodically releases fiery pulses. Enemies that are very close to the Orb are Ignited. Flameblast can target a Solar Orb to be centred on the Orb instead of your location."
   },
   {
    "tag": "gem",
-   "text": "Supports Projectile skills, making them fire extra Projectiles. Also lowers Attack and Cast speed of supported skills, as well as lessening their damage."
+   "text": "Pulse"
   },
   {
    "tag": "gem",
-   "text": "Supported Skills deal 25% less Damage"
+   "text": "Deals 181 to 271 Fire Damage"
+  },
+  {
+   "tag": "gem",
+   "text": "Pulses every 1.4 seconds"
+  },
+  {
+   "tag": "gem",
+   "text": "Explosion radius is 2.5 metres"
+  },
+  {
+   "tag": "gem",
+   "text": "Orb duration is 10 seconds"
+  },
+  {
+   "tag": "gem",
+   "text": "Limit 1 Solar Orb (Not supported in PoB yet)"
+  },
+  {
+   "tag": "gem",
+   "text": "Ignite radius is 1 metre"
+  },
+  {
+   "tag": "gem",
+   "text": "Ignites as though dealing 468 to 701 Fire damage"
+  },
+  {
+   "tag": "gem",
+   "text": "Smash to Smithereens"
+  },
+  {
+   "tag": "gem",
+   "text": "Requires: Any Martial Weapon, Unarmed"
+  },
+  {
+   "tag": "gem",
+   "text": "Blows strong enough to Heavy Stun an enemy reverberate in an area around the enemy and heavily Break Armour."
+  },
+  {
+   "tag": "gem",
+   "text": "Has no Sockets (Not supported in PoB yet)"
+  },
+  {
+   "tag": "gem",
+   "text": "Break Armour equal to 200% of Fire Damage dealt"
+  },
+  {
+   "tag": "gem",
+   "text": "Triggers when you Heavy Stun an enemy (Not supported in PoB yet)"
+  },
+  {
+   "tag": "gem",
+   "text": "Impact radius is 1.6 metres"
+  },
+  {
+   "tag": "gem",
+   "text": "While active, picking up Remnants Triggers a deadly explosion, dealing damage at the location of the Remnant based on the type of Remnant picked up."
+  },
+  {
+   "tag": "gem",
+   "text": "Trigger Transmutation Explosion on picking up a Remnant"
+  },
+  {
+   "tag": "gem",
+   "text": "Transmutation Explosion"
+  },
+  {
+   "tag": "gem",
+   "text": "Cost: 30 Ward"
+  },
+  {
+   "tag": "gem",
+   "text": "Cooldown Time: 0.50 sec (5 uses)"
+  },
+  {
+   "tag": "gem",
+   "text": "Deals 149 to 223 Physical Damage"
+  },
+  {
+   "tag": "gem",
+   "text": "Explosion radius is 1.8 metres"
+  },
+  {
+   "tag": "gem",
+   "text": "Deals 103 to 155 Cold Damage"
+  },
+  {
+   "tag": "gem",
+   "text": "Deals 116 to 174 Fire Damage"
+  },
+  {
+   "tag": "gem",
+   "text": "Deals 16 to 295 Lightning Damage"
+  },
+  {
+   "tag": "gem",
+   "text": "Deals 139 to 259 Chaos Damage"
+  },
+  {
+   "tag": "gem",
+   "text": "Cost: 108 Ward"
+  },
+  {
+   "tag": "gem",
+   "text": "Requires: Any non-Talisman Martial Weapon"
   }
  ]
 }

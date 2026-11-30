@@ -39,12 +39,14 @@ SLOTS = {
 
 # 숫자가 들어가는 아이템 속성 줄 (영문 견본 → 한글 템플릿)
 TEMPLATES: list[tuple[str, str]] = [
-    ("Physical Damage: 10-20 (15.0 DPS)", "물리 피해: %1-%2 (%3 DPS)"),
-    ("Elemental Damage: 10-20 (15.0 DPS)", "원소 피해: %1-%2 (%3 DPS)"),
-    ("Fire Damage: 10-20 (15.0 DPS)", "화염 피해: %1-%2 (%3 DPS)"),
-    ("Cold Damage: 10-20 (15.0 DPS)", "냉기 피해: %1-%2 (%3 DPS)"),
-    ("Lightning Damage: 10-20 (15.0 DPS)", "번개 피해: %1-%2 (%3 DPS)"),
-    ("Chaos Damage: 10-20 (15.0 DPS)", "카오스 피해: %1-%2 (%3 DPS)"),
+    # 괄호는 숫자 토큰(shape)이 함께 먹으므로 번역문에 다시 넣지 않는다
+    # ("Physical Damage: 47-79 (75.6 DPS)" 의 %3 = "(75.6")
+    ("Physical Damage: 10-20 (15.0 DPS)", "물리 피해: %1-%2 %3 DPS)"),
+    ("Elemental Damage: 10-20 (15.0 DPS)", "원소 피해: %1-%2 %3 DPS)"),
+    ("Fire Damage: 10-20 (15.0 DPS)", "화염 피해: %1-%2 %3 DPS)"),
+    ("Cold Damage: 10-20 (15.0 DPS)", "냉기 피해: %1-%2 %3 DPS)"),
+    ("Lightning Damage: 10-20 (15.0 DPS)", "번개 피해: %1-%2 %3 DPS)"),
+    ("Chaos Damage: 10-20 (15.0 DPS)", "카오스 피해: %1-%2 %3 DPS)"),
     ("Total DPS: 15.0", "총 DPS: %1"),
     ("Critical Hit Chance: 5.00%", "치명타 명중 확률: %1%"),
     ("Attacks per Second: 1.20", "초당 공격 횟수: %1"),

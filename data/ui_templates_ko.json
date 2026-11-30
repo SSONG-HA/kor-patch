@@ -10,5 +10,7 @@
  "Legacy Gem": "레거시 젬",
  "Gem only exists in Standard League": "스탠다드 리그에만 존재하는 젬",
  "Soul Gain Prevention: 8 sec": "영혼 획득 방지: %1초",
- "Limited to Level 30": "레벨 %1 제한"
+ "Limited to Level 30": "레벨 %1 제한",
+ "Active Skill #1:": "활성 스킬 %1:",
+ "Active Skill #1's Main Minion Skill:": "활성 스킬 %1의 주 소환수 스킬:"
 }

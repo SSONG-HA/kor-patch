@@ -114,6 +114,55 @@ if build and build.configTab then
   end)
 end
 
+-- 스킬 탭: 소켓 그룹 목록 행 · 소켓 그룹 툴팁 · 장착 위치 드롭다운 · 사용 팁
+if build and build.skillsTab then
+  pcall(function()
+    local st = build.skillsTab
+    for i, sg in ipairs(st.socketGroupList or {}) do
+      local ok, row = pcall(function() return st.controls.groupList:GetRowValue(1, i, sg) end)
+      if ok then record(row, "skill") end
+      local tip = new("Tooltip")
+      pcall(function() st:AddSocketGroupTooltip(tip, sg) end)
+      scan(tip, "skill")
+    end
+    local slotCtl = st.controls.groupSlot
+    if slotCtl and type(slotCtl.list) == "table" then
+      for _, it in ipairs(slotCtl.list) do
+        local label = type(it) == "table" and (it.label or it[1]) or it
+        if type(label) == "string" then record(label, "skill") end
+      end
+    end
+    record(st.controls.groupTip.label, "skill")
+    local sl = st.controls.socketsLabel and st.controls.socketsLabel.label
+    if type(sl) == "function" then pcall(function() record(sl(), "skill") end) else record(sl, "skill") end
+  end)
+end
+
+-- 모든 탭의 드롭다운·목록 항목 (펼치면 보이는 라벨)
+if build then
+  pcall(function()
+    local seen = {}
+    local function walk(c, depth)
+      if type(c) ~= "table" or depth > 6 or seen[c] then return end
+      seen[c] = true
+      if type(c.list) == "table" then
+        for _, it in ipairs(c.list) do
+          local label = type(it) == "table" and (it.label or it[1]) or it
+          if type(label) == "string" then record(label, "dropdown") end
+        end
+      end
+      if type(c.controls) == "table" then
+        for k, v in pairs(c.controls) do
+          if type(k) == "string" then walk(v, depth + 1) end
+        end
+      end
+    end
+    for _, key in ipairs({"itemsTab", "skillsTab", "treeTab", "calcsTab", "configTab", "notesTab", "compareTab"}) do
+      if build[key] then walk(build[key], 0) end
+    end
+  end)
+end
+
 return out
 """
 
