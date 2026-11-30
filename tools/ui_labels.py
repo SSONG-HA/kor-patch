@@ -52,6 +52,17 @@ SKILL_UI = {
         "이 그룹은 삭제할 수 없습니다. 위 출처를 잃으면 사라집니다.",
     "Custom Modifiers": "사용자 속성",
 
+    # 상단 바 레벨 조정 버튼 · 계산 탭 소환수 패널
+    "Auto": "자동",
+    "Manual": "수동",
+    "Minion Skill:": "소환수 스킬:",
+    "Show Minion Stats:": "소환수 스탯 표시:",
+
+    # 경고 패널 · 아이템 안내
+    "Warnings": "경고",
+    "Activating this flask will give you:": "이 플라스크를 활성화하면 다음을 얻습니다:",
+    "# of Nearby Non-Golem Minions:": "주변 비골렘 소환수 수:",
+
     # 스킬 세트 관리 / 젬 선택 팝업
     "Manage Skill Sets": "스킬 세트 관리",
     "Remove this gem.": "이 젬을 제거합니다.",
@@ -83,6 +94,14 @@ SKILL_UI = {
     # 계산 탭
     "Dmg. Mit. Regen": "피해 완화·재생",
     "Enemy Degens:": "적 지속 피해:",
+
+    # 사이드바 섹션 머리말 (Modules/Build.lua RefreshStatList)
+    "Minion": "소환수",
+    "Player": "플레이어",
+    "Skill disabled": "스킬 비활성",
+    "Current build": "현재 빌드",
+    "Skill Set": "스킬 세트",
+    "Main": "메인",
 
     # 공통
     "<< Back": "<< 뒤로",
@@ -151,6 +170,115 @@ PARTY_HELP_KO = (
     "\t\n"
     "\t이 효과들은 모두 계산 탭에서 확인할 수 있습니다"
 )
+
+
+# ── 1-2) 사이드바 스탯 라벨 (Modules/BuildDisplayStats.lua) ──────────────────
+# 화면에는 label..":" 형태로 그려지므로 런타임이 콜론을 떼고 본문만 찾습니다.
+STAT_SIDEBAR = {
+    "%Inc Armour from Tree": "트리 방어도 증가 %",
+    "%Inc ES from Tree": "트리 에너지 보호막 증가 %",
+    "%Inc Evasion from Tree": "트리 회피 증가 %",
+    "%Inc Life from Tree": "트리 생명력 증가 %",
+    "%Inc Mana from Tree": "트리 마나 증가 %",
+    "Activations per Brand": "브랜드당 활성화 횟수",
+    "Active Minion Limit": "활성 소환수 제한",
+    "Attachment Range": "부착 거리",
+    "Attack Dodge Chance": "공격 회피 확률",
+    "Attack Rate": "공격 속도",
+    "Attack/Cast Rate": "공격/시전 속도",
+    "Aura Duration": "오라 지속시간",
+    "Aura Effect Mod": "오라 효과",
+    "Average Burst Damage": "평균 폭발 피해",
+    "Average Dmg. inc. Ignite": "점화 포함 평균 피해",
+    "Avg. Mines per Throw": "투척당 평균 지뢰",
+    "Avg. Traps per Throw": "투척당 평균 함정",
+    "Bounces Count": "튕김 횟수",
+    "Burning Ground DPS": "불타는 지면 DPS",
+    "Cast Time": "시전 시간",
+    "Caustic Ground DPS": "부식성 지면 DPS",
+    "Channel Time": "집중 시간",
+    "Combined Total Damage": "합산 총 피해",
+    "Corrupting Blood DPS": "부패한 피 DPS",
+    "Curse Effect Mod": "저주 효과",
+    "Damage inc. Impale": "관통 포함 피해",
+    "Decay DPS": "부패 DPS",
+    "Dexterity Required": "민첩 요구",
+    "ES Leech/Gain per Hit": "에너지 보호막 흡수/명중당 획득",
+    "ES Recovery": "에너지 보호막 회복",
+    "Effective Crit Chance": "유효 치명타 확률",
+    "Enemy Life Equivalent": "적 생명력 환산",
+    "Energy Shield Cost": "에너지 보호막 소모",
+    "Fork Count": "분기 횟수",
+    "Full Dot DPS": "전체 지속 피해 DPS",
+    "Hit Chance": "명중 확률",
+    "Hit Rate": "명중 속도",
+    "Impale DPS": "관통 DPS",
+    "Impale Damage": "관통 피해",
+    "Intelligence Required": "지능 요구",
+    "Life Leech/Gain per Hit": "생명력 흡수/명중당 획득",
+    "Life Leech/On Hit Rate": "생명력 흡수/명중 시 회복량",
+    "Life Recoverable": "회복 가능 생명력",
+    "MH Accuracy": "주무기 정확도",
+    "Mana Leech/Gain per Hit": "마나 흡수/명중당 획득",
+    "Mana Leech/On Hit Rate": "마나 흡수/명중 시 회복량",
+    "Mana Recovery": "마나 회복",
+    "Max Chain Count": "최대 연쇄 횟수",
+    "Max Eff. KF Attack Rate": "최대 유효 KF 공격 속도",
+    "Max Number of Seals": "최대 인장 수",
+    "Mine Throwing Time": "지뢰 투척 시간",
+    "Mirage Burning Ground DPS": "환영 불타는 지면 DPS",
+    "Mirage Caustic Ground DPS": "환영 부식성 지면 DPS",
+    "Net ES Recovery": "순 에너지 보호막 회복",
+    "Net Life Recovery": "순 생명력 회복",
+    "Net Mana Recovery": "순 마나 회복",
+    "OH Accuracy": "보조무기 정확도",
+    "Omniscience": "전지",
+    "Omniscience Required": "전지 요구",
+    "Pierce Count": "관통 횟수",
+    "Proj, Split Count": "투사체 분할 횟수",
+    "Proj. Speed Mod": "투사체 속도",
+    "Projectile Count": "투사체 수",
+    "PvP Average Damage": "PvP 평균 피해",
+    "PvP Average Hit": "PvP 평균 명중 피해",
+    "PvP Hit DPS": "PvP 명중 DPS",
+    "PvP Hit Taken": "PvP 받는 피격",
+    "Quantity Multiplier": "수량 배율",
+    "Rage Cost": "격노 소모",
+    "Rage Cost per second": "초당 격노 소모",
+    "Rage Regen": "격노 재생",
+    "Reservation DPS": "점유 DPS",
+    "Reserve Duration": "점유 지속시간",
+    "Seal Gain Frequency": "인장 획득 빈도",
+    "Secondary Duration": "보조 지속시간",
+    "Skill Cooldown": "스킬 재사용 대기시간",
+    "Skill DPS": "스킬 DPS",
+    "Soul Cost": "영혼 소모",
+    "Soul Gain Prevent.": "영혼 획득 방지",
+    "Stored Uses": "충전 사용 횟수",
+    "Strength Required": "힘 요구",
+    "Sustainable Trauma": "지속 가능한 외상",
+    "Time to Gain Max Seals": "최대 인장 획득 시간",
+    "Total DPS inc. Bleed": "출혈 포함 총 DPS",
+    "Total DPS inc. Impale": "관통 포함 총 DPS",
+    "Total Damage per Bleed": "출혈당 총 피해",
+    "Total Damage per Ignite": "점화당 총 피해",
+    "Total Degen": "총 손실",
+    "Total Explode Chance": "총 폭발 확률",
+    "Total Mirage DPS": "환영 전체 DPS",
+    "Total Net Recovery": "총 순 회복",
+    "Total Wisp DPS": "위습 전체 DPS",
+    "Totem Placement Time": "토템 설치 시간",
+    "Trap Cooldown": "함정 재사용 대기시간",
+    "Trap Throwing Time": "함정 투척 시간",
+}
+
+# 버튼 폭이 좁아 긴 라벨이 옆 버튼을 침범하는 곳 (PoB 가 잡아 둔 폭에 맞춘 짧은 표기)
+SHORT_BUTTONS = {
+    "Save As": "다른 이름",
+    "Import/Export Build": "가져오기/내보내기",
+    "Manual": "수동",
+    "Auto": "자동",
+}
 
 
 # ── 2) PoB data.powerStatList 라벨 (Modules/Data.lua) ─────────────────────────
@@ -302,9 +430,33 @@ def main() -> None:
     ui_path = os.path.join(DATA, "ui_ko.json")
     ui = json.load(open(ui_path, encoding="utf-8"))
     before = len(ui)
-    for table in (SKILL_UI, MISC_ITEMS, MISC_TABS):
+    for table in (SKILL_UI, STAT_SIDEBAR, MISC_ITEMS, MISC_TABS):
         for k, v in table.items():
             ui.setdefault(k, v)
+    for k, v in SHORT_BUTTONS.items():
+        ui[k] = v
+    # 젬·패시브·유니크·베이스의 정식 이름이 기준입니다.
+    # 보조 사전에 같은 영문 키가 있으면 정식 이름을 남기고 건너뜁니다.
+    official = {}
+    for fname in ("gems.json", "passives_names.json", "uniques.json", "bases.json",
+                  "gem_names_extra.json"):
+        path = os.path.join(DATA, fname)
+        if os.path.exists(path):
+            for k, v in json.load(open(path, encoding="utf-8")).items():
+                official.setdefault(k, v)
+    for name, label in (("pob_skills_ko.json", "스킬 이름 사전"), ("config_ko.json", "설정 항목 사전")):
+        path = os.path.join(DATA, name)
+        if not os.path.exists(path):
+            continue
+        extra = json.load(open(path, encoding="utf-8"))
+        before = len(ui)
+        skipped = []
+        for k, v in extra.items():
+            if k in official and official[k] != v:
+                skipped.append(k)
+                continue
+            ui.setdefault(k, v)
+        print("%s %d개 (신규 %d, 정식 이름 우선 %d)" % (label, len(extra), len(ui) - before, len(skipped)))
     ui.setdefault(ITEMS_HELP, ITEMS_HELP_KO)
     ui.setdefault(NOTES_HELP, NOTES_HELP_KO)
     ui.setdefault(PARTY_HELP, PARTY_HELP_KO)

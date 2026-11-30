@@ -56,8 +56,16 @@ def main() -> None:
     ui_path = os.path.join(DATA, "ui_ko.json")
     ui = json.load(open(ui_path, encoding="utf-8"))
     before = len(ui)
-    for table in (SKILL_UI, POE1.MISC_TABS):
+    for table in (SKILL_UI, POE1.MISC_TABS, POE1.STAT_SIDEBAR):
         for k, v in table.items():
+            ui.setdefault(k, v)
+    # 버튼 폭에 맞춘 짧은 표기 (상단 바 저장·가져오기 버튼). PoE2 도 같은 레이아웃이다.
+    for k, v in POE1.SHORT_BUTTONS.items():
+        ui[k] = v
+    # 설정 탭 항목은 두 게임의 문구가 같은 것이 대부분이다 (없는 항목은 그냥 남는다).
+    cfg_path = os.path.join(HERE, "..", "..", "data", "config_ko.json")
+    if os.path.exists(cfg_path):
+        for k, v in json.load(open(cfg_path, encoding="utf-8")).items():
             ui.setdefault(k, v)
     ui.setdefault(POE1.ITEMS_HELP, POE1.ITEMS_HELP_KO)
     ui.setdefault(POE1.NOTES_HELP, POE1.NOTES_HELP_KO)

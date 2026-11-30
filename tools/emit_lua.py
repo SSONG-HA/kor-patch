@@ -181,6 +181,29 @@ def main() -> None:
                 templates.setdefault(key, kr)
                 added += len(templates) - before
         print("%-14s %5d entries (비교 문형 %d)" % ("계산 스탯 이름", len(calcs), added))
+    # 사이드바 스탯 라벨의 비교 문형 — 트리 노드·아이템 툴팁의 "+1,017.9 Average Damage (+4.1%)"
+    # (modules/BuildDisplayStats.lua 의 label 목록을 사이드바 사전과 이어 만든다)
+    stats_path = os.path.join(DATA, "display_stats_labels.json")
+    if os.path.exists(stats_path):
+        labels = json.load(open(stats_path, encoding="utf-8"))
+        added, skipped = 0, 0
+        for label in labels:
+            ko = exact.get(label)
+            if not ko:
+                skipped += 1
+                continue
+            forms = (
+                ("+0 %s (+0%%)" % label, "%%1 %s (%%2%%)" % ko),
+                ("+0%% %s (+0%%)" % label, "%%1%% %s (%%2%%)" % ko),
+                ("+0 %s" % label, "%%1 %s" % ko),
+                ("+0%% %s" % label, "%%1%% %s" % ko),
+            )
+            for en, kr in forms:
+                key = shape(en)
+                before = len(templates)
+                templates.setdefault(key, kr)
+                added += len(templates) - before
+        print("%-14s %5d entries (비교 문형 %d, 사전 없음 %d)" % ("스탯 비교 문형", len(labels), added, skipped))
     cluster_path = os.path.join(DATA, "cluster_templates.json")
     if os.path.exists(cluster_path):
         cluster = json.load(open(cluster_path, encoding="utf-8"))

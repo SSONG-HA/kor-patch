@@ -3,30 +3,139 @@
   "1단계-리그스타트.xml",
   "2단계-중반.xml",
   "3단계-엔드게임.xml",
-  "4단계-우버도전.xml"
+  "4단계-우버도전.xml",
+  "미니언-테스트.xml"
  ],
- "strings": 12523,
- "hit": 12216,
- "miss": 307,
- "rate": 97.5,
- "by_area": {
+ "strings": 16597,
+ "hit": 14850,
+ "miss": 1747,
+ "rate": 89.5,
+ "word_strings": 15126,
+ "word_hit": 14848,
+ "word_rate": 98.2,
+ "word_by_area": {
   "node": {
-   "total": 10429,
-   "hit": 10304,
-   "miss": 125,
-   "rate": 98.8
+   "total": 11294,
+   "hit": 11179,
+   "rate": 99.0
   },
   "item": {
-   "total": 761,
-   "hit": 724,
-   "miss": 37,
-   "rate": 95.1
+   "total": 871,
+   "hit": 845,
+   "rate": 97.0
+  },
+  "gem": {
+   "total": 432,
+   "hit": 424,
+   "rate": 98.1
+  },
+  "mastery-popup": {
+   "total": 352,
+   "hit": 352,
+   "rate": 100.0
   },
   "dropdown": {
-   "total": 375,
-   "hit": 278,
-   "miss": 97,
-   "rate": 74.1
+   "total": 348,
+   "hit": 281,
+   "rate": 80.7
+  },
+  "draw:CALCS": {
+   "total": 299,
+   "hit": 295,
+   "rate": 98.7
+  },
+  "draw:CONFIG": {
+   "total": 250,
+   "hit": 249,
+   "rate": 99.6
+  },
+  "draw:ITEMS": {
+   "total": 200,
+   "hit": 195,
+   "rate": 97.5
+  },
+  "draw:SKILLS": {
+   "total": 183,
+   "hit": 178,
+   "rate": 97.3
+  },
+  "draw:NOTES": {
+   "total": 145,
+   "hit": 132,
+   "rate": 91.0
+  },
+  "draw:PARTY": {
+   "total": 135,
+   "hit": 134,
+   "rate": 99.3
+  },
+  "draw:TREE": {
+   "total": 129,
+   "hit": 128,
+   "rate": 99.2
+  },
+  "draw:COMPARE": {
+   "total": 125,
+   "hit": 124,
+   "rate": 99.2
+  },
+  "config": {
+   "total": 123,
+   "hit": 92,
+   "rate": 74.8
+  },
+  "skill": {
+   "total": 112,
+   "hit": 112,
+   "rate": 100.0
+  },
+  "mastery": {
+   "total": 66,
+   "hit": 66,
+   "rate": 100.0
+  },
+  "draw:stats": {
+   "total": 62,
+   "hit": 62,
+   "rate": 100.0
+  }
+ },
+ "by_area": {
+  "node": {
+   "total": 11294,
+   "hit": 11179,
+   "miss": 115,
+   "rate": 99.0
+  },
+  "item": {
+   "total": 871,
+   "hit": 845,
+   "miss": 26,
+   "rate": 97.0
+  },
+  "draw:CALCS": {
+   "total": 726,
+   "hit": 295,
+   "miss": 431,
+   "rate": 40.6
+  },
+  "gem": {
+   "total": 432,
+   "hit": 424,
+   "miss": 8,
+   "rate": 98.1
+  },
+  "draw:CONFIG": {
+   "total": 400,
+   "hit": 250,
+   "miss": 150,
+   "rate": 62.5
+  },
+  "dropdown": {
+   "total": 380,
+   "hit": 281,
+   "miss": 99,
+   "rate": 73.9
   },
   "mastery-popup": {
    "total": 352,
@@ -34,21 +143,51 @@
    "miss": 0,
    "rate": 100.0
   },
-  "gem": {
-   "total": 323,
-   "hit": 316,
-   "miss": 7,
-   "rate": 97.8
+  "draw:ITEMS": {
+   "total": 339,
+   "hit": 196,
+   "miss": 143,
+   "rate": 57.8
+  },
+  "draw:SKILLS": {
+   "total": 331,
+   "hit": 178,
+   "miss": 153,
+   "rate": 53.8
+  },
+  "draw:NOTES": {
+   "total": 293,
+   "hit": 132,
+   "miss": 161,
+   "rate": 45.1
+  },
+  "draw:PARTY": {
+   "total": 275,
+   "hit": 134,
+   "miss": 141,
+   "rate": 48.7
+  },
+  "draw:TREE": {
+   "total": 269,
+   "hit": 128,
+   "miss": 141,
+   "rate": 47.6
+  },
+  "draw:COMPARE": {
+   "total": 263,
+   "hit": 124,
+   "miss": 139,
+   "rate": 47.1
   },
   "config": {
    "total": 132,
-   "hit": 91,
-   "miss": 41,
-   "rate": 68.9
+   "hit": 92,
+   "miss": 40,
+   "rate": 69.7
   },
   "skill": {
-   "total": 85,
-   "hit": 85,
+   "total": 112,
+   "hit": 112,
    "miss": 0,
    "rate": 100.0
   },
@@ -57,255 +196,261 @@
    "hit": 66,
    "miss": 0,
    "rate": 100.0
+  },
+  "draw:stats": {
+   "total": 62,
+   "hit": 62,
+   "miss": 0,
+   "rate": 100.0
   }
  },
  "reasons": {
+  "기타 문구": 214,
+  "숫자·기호만 있는 줄": 1469,
+  "능력치 비교 줄(라벨 사전 밖)": 33,
   "PoB 미지원 속성 꼬리표": 13,
-  "기타 문구": 195,
-  "힌트 문구(게임 데이터에만 있음)": 20,
-  "능력치 비교 줄(라벨 사전 밖)": 39,
-  "숫자·기호만 있는 줄": 40
+  "힌트 문구(게임 데이터에만 있음)": 18
  },
  "top_missing": [
   {
-   "tag": "node",
-   "text": "Increases and Reductions to Light Radius also apply to Effect (Not supported in PoB yet)"
+   "tag": "draw:CALCS",
+   "text": ""
   },
   {
-   "tag": "node",
-   "text": "of your Link Skill Buffs on your Mercenary (Not supported in PoB yet)"
+   "tag": "draw:CALCS",
+   "text": "173"
   },
   {
-   "tag": "node",
-   "text": "Can support Strength threshold jewels"
+   "tag": "draw:CALCS",
+   "text": "70"
   },
   {
-   "tag": "node",
-   "text": "Can support Intelligence threshold jewels"
+   "tag": "draw:CALCS",
+   "text": "75% (+173%)"
   },
   {
-   "tag": "node",
-   "text": "The Apostate"
+   "tag": "draw:CALCS",
+   "text": "75% (+106%)"
   },
   {
-   "tag": "node",
-   "text": "Grants Level 1 Embrace Madness Skill"
+   "tag": "draw:CALCS",
+   "text": "75% (+91%)"
   },
   {
-   "tag": "node",
-   "text": "While affected by Glorious Madness, inflict Mania on nearby Enemies every second"
+   "tag": "draw:CALCS",
+   "text": "75% (+16%)"
   },
   {
-   "tag": "node",
-   "text": "(Grants Glorious Madness. While under Glorious Madness gain a random Touched Debuff every 2 seconds. Using this skill again will remove Glorious Madness and the Touched Debuffs it inflicts, but you will be unable to Embrace Madness again until the cooldown expires)"
+   "tag": "draw:CONFIG",
+   "text": "84"
   },
   {
-   "tag": "node",
-   "text": "Enemies Taunted by your Warcries Explode on death, dealing 8% of their maximum Life as Chaos Damage"
+   "tag": "draw:SKILLS",
+   "text": "21"
   },
   {
-   "tag": "node",
-   "text": "Warcry Skills' Cooldown Time is 4 seconds"
+   "tag": "draw:CALCS",
+   "text": "78% (+76%)"
   },
   {
-   "tag": "node",
-   "text": "Cover Enemies in Ash for 5 seconds when you Ignite them"
+   "tag": "draw:CALCS",
+   "text": "75% (+14%)"
   },
   {
-   "tag": "node",
-   "text": "Cover Enemies in Frost for 5 seconds when you Freeze them"
+   "tag": "draw:CALCS",
+   "text": "76% (+79%)"
   },
   {
-   "tag": "node",
-   "text": "(Being Covered in Frost applies 50% less Critical Strike Chance and 20% increased Cold Damage Taken)"
+   "tag": "draw:CALCS",
+   "text": "111"
   },
   {
-   "tag": "node",
-   "text": "You have Impenetrable Shrine Buff while affected by no Flasks"
+   "tag": "draw:CALCS",
+   "text": "78% (+68%)"
   },
   {
-   "tag": "node",
-   "text": "Damaging Ailments deal damage 5% faster"
+   "tag": "draw:CALCS",
+   "text": "75% (+36%)"
   },
   {
-   "tag": "node",
-   "text": "(They will deal the same total damage over a shorter duration)"
+   "tag": "draw:CALCS",
+   "text": "76% (+45%)"
   },
   {
-   "tag": "node",
-   "text": "+0.2m AoE Radius"
+   "tag": "draw:CALCS",
+   "text": "126"
   },
   {
-   "tag": "node",
-   "text": "Trigger level 1 Suspend in Time on Casting a Spell (Not supported in PoB yet)"
+   "tag": "draw:CALCS",
+   "text": "78% (+93%)"
   },
   {
-   "tag": "node",
-   "text": "(Creates a Suspended Mirage - an astral-infused clone of yourself that is suspended in time, just before the release of the spellcast that triggered them. On reaching three Suspended Mirages, all Suspended Mirages will be released, using the spell which was cast to create them. Suspended Mirages are not created by Vaal spells, channelling spells, instant spells, or spells which create minions)"
+   "tag": "draw:CALCS",
+   "text": "75% (+56%)"
   },
   {
-   "tag": "node",
-   "text": "Nearby Enemy Monsters' Fire Resistance against"
+   "tag": "draw:CALCS",
+   "text": "76% (+65%)"
   },
   {
-   "tag": "node",
-   "text": "25% chance to Trigger Level 20 Summon Elemental Relic when you or a nearby Ally Kill an Enemy, or Hit a Rare or Unique Enemy"
+   "tag": "draw:CALCS",
+   "text": "114"
   },
   {
-   "tag": "node",
-   "text": "(Summons a Relic of a random element that stays near you. Depending on the element chosen, the relic minion will have an Anger, Hatred, or Wrath aura. These relics explode when they die, dealing elemental damage to enemies around them. If you already have a relic of the chosen element, its duration will be refreshed instead of summoning a new one)"
+   "tag": "draw:ITEMS",
+   "text": "stage1"
   },
   {
-   "tag": "node",
-   "text": "Trigger Level 20 Raise Spiders on Kill"
+   "tag": "draw:ITEMS",
+   "text": "100 / 122   8 / 8"
   },
   {
-   "tag": "node",
-   "text": "(Raise two spectral spiders from each nearby corpse that will attack your enemies with Viper Strike. Each raised spider grants you increased Attack Speed and increased Damage with Poison. Enemies will not engage the spiders directly, and they are immune to damage)"
+   "tag": "draw:ITEMS",
+   "text": "81"
   },
   {
-   "tag": "node",
-   "text": "(Increases and Reductions to Maximum Mana also apply to Damage at 30% of their value)"
+   "tag": "draw:ITEMS",
+   "text": "32,681.6"
   },
   {
-   "tag": "node",
-   "text": "+0.4% Effective Crit Chance"
+   "tag": "draw:ITEMS",
+   "text": "2.11"
   },
   {
-   "tag": "node",
-   "text": "With at least one nearby corpse, you and nearby Allies deal 10% more Damage"
+   "tag": "draw:ITEMS",
+   "text": "1%"
   },
   {
-   "tag": "node",
-   "text": "With at least one nearby corpse, nearby Enemies deal 10% reduced Damage"
+   "tag": "draw:ITEMS",
+   "text": "150%"
   },
   {
-   "tag": "node",
-   "text": "Ignites you inflict deal Damage 8% faster"
+   "tag": "draw:ITEMS",
+   "text": "69,098.2"
   },
   {
-   "tag": "node",
-   "text": "(Increases and Reductions to Maximum Energy Shield"
+   "tag": "draw:ITEMS",
+   "text": "447,993.9"
   },
   {
-   "tag": "node",
-   "text": "also apply to Spell Damage at 30% of their value)"
+   "tag": "draw:ITEMS",
+   "text": "517,092.1"
   },
   {
-   "tag": "node",
-   "text": "Nearby Enemies Convert 25% of their Physical Damage to Fire"
+   "tag": "draw:ITEMS",
+   "text": "1m"
   },
   {
-   "tag": "node",
-   "text": "(Primal Aegis calls forth a protective aegis which takes elemental damage from hits for you until depleted. The aegis will be restored to its full value after a short delay if you stop taking elemental damage from hits, or if depleted)"
+   "tag": "draw:ITEMS",
+   "text": "77"
   },
   {
-   "tag": "node",
-   "text": "Grants Armour equal to 25% of your Reserved Mana to you and nearby Allies"
+   "tag": "draw:ITEMS",
+   "text": "162.8"
   },
   {
-   "tag": "node",
-   "text": "you and nearby Allies"
+   "tag": "draw:ITEMS",
+   "text": "174"
   },
   {
-   "tag": "node",
-   "text": "Grants Level 20 Misty Reflection Skill"
+   "tag": "draw:ITEMS",
+   "text": "84"
   },
   {
-   "tag": "node",
-   "text": "(Dash backwards, leaving a short-lived mist copy of yourself that Taunts nearby Enemies for a short duration. The copy can be damaged by Enemies, and copies that are killed by an Enemy will apply a debuff in an area that makes affected targets take 30% increased Damage and deal 30% less Damage for 4 seconds)"
+   "tag": "draw:ITEMS",
+   "text": "212"
   },
   {
-   "tag": "node",
-   "text": "Nearby Enemies are Chilled"
+   "tag": "draw:ITEMS",
+   "text": "3,367"
   },
   {
-   "tag": "node",
-   "text": "Damaging Ailments deal damage 15% faster"
+   "tag": "draw:ITEMS",
+   "text": "102%"
   },
   {
-   "tag": "node",
-   "text": "Each Summoned Phantasm grants you Phantasmal Might"
+   "tag": "draw:ITEMS",
+   "text": "67.3"
   },
   {
-   "tag": "node",
-   "text": "(Phantasmal Might grants Added Spell Physical Damage based on the level of the Phantasm. Multiple instances of Phantasmal Might stack)"
+   "tag": "draw:ITEMS",
+   "text": "803"
   },
   {
-   "tag": "node",
-   "text": "Bleeding you inflict deals Damage 5% faster"
+   "tag": "draw:ITEMS",
+   "text": "25%"
   },
   {
-   "tag": "node",
-   "text": "Removes Elemental Ailments when you use a Flask (Not supported in PoB yet)"
+   "tag": "draw:ITEMS",
+   "text": "160"
   },
   {
-   "tag": "node",
-   "text": "Vaal Caress"
+   "tag": "draw:ITEMS",
+   "text": "19%"
   },
   {
-   "tag": "node",
-   "text": "You gain Onslaught for 20 seconds on using a Vaal Skill (Not supported in PoB yet)"
+   "tag": "draw:ITEMS",
+   "text": "38.3"
   },
   {
-   "tag": "node",
-   "text": "Damaging Ailments deal damage 10% faster"
+   "tag": "draw:ITEMS",
+   "text": "2,433"
   },
   {
-   "tag": "node",
-   "text": "10% chance to Blind nearby Enemies when you use an Elemental Skill (Not supported in PoB yet)"
+   "tag": "draw:ITEMS",
+   "text": "110%"
   },
   {
-   "tag": "node",
-   "text": "Nearby Enemies are Blinded"
+   "tag": "draw:ITEMS",
+   "text": "100"
   },
   {
-   "tag": "node",
-   "text": "(Being Blinded causes 20% less Accuracy Rating and Evasion Rating)"
+   "tag": "draw:ITEMS",
+   "text": "243.3"
   },
   {
-   "tag": "node",
-   "text": "Nearby Enemies are Covered in Ash if you haven't moved in the past 2 seconds"
+   "tag": "draw:ITEMS",
+   "text": "22"
   },
   {
-   "tag": "node",
-   "text": "Each Totem applies 1% increased Damage taken to Enemies near it"
+   "tag": "draw:ITEMS",
+   "text": "8,052"
   },
   {
-   "tag": "node",
-   "text": "Projectiles deal 35% increased Damage with Hits against nearby Enemies"
+   "tag": "draw:ITEMS",
+   "text": "43%"
   },
   {
-   "tag": "node",
-   "text": "Nearby Enemies have Cold Exposure while you are affected by Herald of Ice"
+   "tag": "draw:ITEMS",
+   "text": "40%"
   },
   {
-   "tag": "node",
-   "text": "Nearby Enemies have Fire Exposure while you are affected by Herald of Ash"
+   "tag": "draw:ITEMS",
+   "text": "75% (+16%)"
   },
   {
-   "tag": "node",
-   "text": "Nearby Enemies have Lightning Exposure while you are affected by Herald of Thunder"
+   "tag": "draw:ITEMS",
+   "text": "41%"
   },
   {
-   "tag": "node",
-   "text": "+0.1m AoE Radius"
+   "tag": "draw:ITEMS",
+   "text": "75% (+173%)"
   },
   {
-   "tag": "node",
-   "text": "Grants Summon Greater Harbinger of Directions Skill"
+   "tag": "draw:ITEMS",
+   "text": "75% (+106%)"
   },
   {
-   "tag": "node",
-   "text": "(Summons an immortal Harbinger minion. The minion will cast a random buff on you that grants one or all of the following: Fire 2 additional Projectiles, Chain 2 additional times, Projectiles Pierce 2 additional targets, or Projectiles Fork then Fork an additional time)"
+   "tag": "draw:ITEMS",
+   "text": "75% (+91%)"
   },
   {
-   "tag": "node",
-   "text": "Nearby Enemies have Fire Exposure"
+   "tag": "draw:ITEMS",
+   "text": "28%"
   },
   {
-   "tag": "node",
-   "text": "Can support Dexterity threshold jewels"
+   "tag": "draw:ITEMS",
+   "text": "+25%"
   }
  ],
  "missing": [
@@ -451,10 +596,6 @@
   },
   {
    "tag": "config",
-   "text": "Projectile Spell"
-  },
-  {
-   "tag": "config",
    "text": "Reduced Aura Effect                                 Players have Non-Curse Auras from Skillsof Doubt"
   },
   {
@@ -472,6 +613,5842 @@
   {
    "tag": "config",
    "text": "reduced Flask Charges                                Gainsof Drought"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "81"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "90"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "Holy Relic - Main Links"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "^"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": ""
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": ""
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "+0%, 0/s"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "+0%, 1"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "+25%"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "+30%"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "-100%"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "-150%"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "0"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "0 (0%)"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "0 (0)"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "0%"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "0% (+0%)"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "0%/0%"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "0.198s"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "0.35s"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "0.3s"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "0.46"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "0.47s"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "0.5"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "0.5/s"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "0/s"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "1"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "1%"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "1% x1.5"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "1,021"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "1,044"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "1,047,662.8"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "1,061"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "1,193,082.7"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "1,194"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "1,342.02"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "1,667"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "1,744"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "1,766.33"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "1,788.98"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "1,818"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "1,845"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "1,902.21"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "1,931"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "1,950.6"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "1.155s"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "1.485s"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "1.69"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "1.914s"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "1/s"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "10%"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "10,007.9"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "10,209"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "10,299"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "10,443"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "100"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "100 (1.7%)"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "100 (1.8%)"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "100 (1.9%)"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "100 (2.5%)"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "100 (4.1%)"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "100 / 122   8 / 8"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "100%"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "102%"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "109 / 122   8 / 8"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "11,393.5"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "11,901"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "110%"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "111"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "111%"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "113,005"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "113,005.0 DPS"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "114"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "115"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "12%"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "12,820"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "124"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "126"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "13,276"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "13,428"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "13,933"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "134%"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "135.31"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "137"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "137.43"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "138,822.4"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "14,739"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "14,800"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "141.66"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "145,419.9"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "15"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "15,316"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "15,591.3"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "15,822"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "150%"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "156%"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "160"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "160 (20%)"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "160/803"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "161%"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "162.8"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "17,000"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "172"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "172 (20%)"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "172/864"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "173"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "174"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "174 (20%)"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "174/871"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "180%"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "182%"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "184%"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "19%"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "198%"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "199%"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "1m"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "2"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "2,003,744.2"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "2,247.2"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "2,264.53"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "2,274.61"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "2,297,254.4"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "2,311"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "2,355"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "2,433"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "2,548"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "2,762.73"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "2.013s"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "2.01s"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "2.11"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "2.11/s"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "2.61"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "2.68"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "2.95"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "202"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "21"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "211%"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "212"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "215"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "22"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "22%"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "22,744"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "227.4"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "229%"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "23"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "23,200"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "23,590"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "236%"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "239.5"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "239.5 (6.7%)"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "24,976.5"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "241%"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "243.3"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "248%"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "25"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "25%"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "250%"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "258%"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "26"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "28%"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "28% (+0%)"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "293"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "293,510.2"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "293,510.2 DPS"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "2s"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "3,151"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "3,310.04"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "3,351"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "3,355.31"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "3,367"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "3,367 (100%)"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "3,367/3,367"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "3,372.95"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "3,400"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "3,450"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "3,563"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "3,563 (100%)"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "3,563/3,563"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "3,616"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "3,616 (100%)"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "3,616/3,616"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "3,785"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "3,785 (100%)"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "3,785/3,785"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "3,907.5"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "3.13s"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "3.18"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "3.99s"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "30"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "30%"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "31"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "31,240"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "319%"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "32,132"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "32,542"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "32,681.6"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "324%"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "328"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "33%"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "33% (+0%)"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "33,322"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "339%"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "34%"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "349%"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "35,233"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "35,414"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "35,500"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "35,580"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "35,988"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "354%"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "36,726"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "365"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "37%"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "37,063"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "37,488"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "37,644"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "37,984"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "38%"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "38% (+0%)"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "38.1"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "38.1 (4.4%)"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "38.3"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "38.3 (4.8%)"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "39%"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "39,038"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "39,567"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "39,633"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "39,664"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "39.74"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "4,025"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "4,676"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "4.02"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "40%"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "40,432"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "40,895"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "402.5"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "41%"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "41% (+0%)"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "42%"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "42,161"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "43%"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "43,164"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "447,993.9"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "45%"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "46%"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "46.7"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "46.7 (5.4%)"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "47%"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "47.2"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "47.2 (5.4%)"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "48%"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "48% (+0%)"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "48%/58%"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "5"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "5,332"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "5,407"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "5,434"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "5,795"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "5,800"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "5,880"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "5.7"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "5.97s"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "50%"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "51%"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "517,092.1"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "53%"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "53,448.3"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "533.2"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "54%"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "540"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "55%"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "56,159"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "561.35"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "58%"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "58% (+0%)"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "588"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "6.85s"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "60%"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "60% (+0%)"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "60%/72%"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "60%/73%"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "602"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "606.62"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "611.42"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "629"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "63%"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "634.07"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "636.89"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "64"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "642"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "643 (80%)"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "65"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "651.89"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "654.8"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "67"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "67.3"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "67.3 (2%)"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "68%"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "68,779.7"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "69%"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "69,098.2"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "69,098.2 DPS"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "690.68"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "691"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "692 (80%)"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "697"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "697 (80%)"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "7,155.92"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "7,510"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "7,810"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "7,944"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "7.38s"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "7.67"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "70"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "70%"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "71.3"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "71.3 (2%)"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "72%"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "72% (+0%)"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "72.3"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "72.3 (2%)"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "721"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "73%"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "73% (+0%)"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "732"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "75% (+106%)"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "75% (+14%)"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "75% (+16%)"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "75% (+173%)"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "75% (+36%)"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "75% (+56%)"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "75% (+91%)"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "75%/41%"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "75% (+106%)"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "75% (+14%)"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "75% (+16%)"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "75% (+173%)"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "75% (+36%)"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "75% (+56%)"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "75% (+91%)"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "75,647"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "75.7"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "75.7 (2%)"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "76% (+45%)"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "76% (+65%)"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "76% (+79%)"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "76% (+45%)"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "76% (+65%)"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "76% (+79%)"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "77"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "78% (+68%)"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "78% (+76%)"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "78% (+93%)"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "78% (+68%)"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "78% (+76%)"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "78% (+93%)"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "79%"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "8,052"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "8,895"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "8,896"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "8,997"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "8.81"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "80"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "803"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "805"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "81%"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "812.51"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "84"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "856"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "86,889"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "864"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "871"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "871 (100%)"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "871/871"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "882,152"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "9,496"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "9,963.53"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "9,983"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "9.49"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "905.41"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "909.44"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "93,594"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "932.08"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "933"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "96%"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "995,157"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "998"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "75+173/75+106/75+91"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "78+68/75+36/76+45"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "78+76/75+14/76+79"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "78+93/75+56/76+65"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "111"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "114"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "126"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "173"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "70"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "0, 0, 63"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "0, 0, 82"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "0, 0, 90"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "0, 0, 93"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "0, 0, 95"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "124, 64, 202, 0"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "137, 77, 215, 0"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "174, 84, 212, 0"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "0, 0, 0"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "x 0"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "x 0.22"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "x 0.24"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "x 0.25"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "x 0.27"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "x 0.28"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "x 0.46"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "x 0.49"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "x 0.59"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "x 0.62"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "x 0.67"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "x 0.72"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "x 1"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "x 1.005"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "x 1.245"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "x 1.25"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "x 1.3"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "x 1.5"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "x 1.599"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "x 1.64"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "x 1.65"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "x 1.651"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "x 1.69"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "x 1.703"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "x 1.742"
+  },
+  {
+   "tag": "draw:CALCS",
+   "text": "x 1.794"
+  },
+  {
+   "tag": "draw:COMPARE",
+   "text": "81"
+  },
+  {
+   "tag": "draw:COMPARE",
+   "text": "90"
+  },
+  {
+   "tag": "draw:COMPARE",
+   "text": "Holy Relic - Main Links"
+  },
+  {
+   "tag": "draw:COMPARE",
+   "text": "+25%"
+  },
+  {
+   "tag": "draw:COMPARE",
+   "text": "+30%"
+  },
+  {
+   "tag": "draw:COMPARE",
+   "text": "0.198s"
+  },
+  {
+   "tag": "draw:COMPARE",
+   "text": "0.46"
+  },
+  {
+   "tag": "draw:COMPARE",
+   "text": "0.5"
+  },
+  {
+   "tag": "draw:COMPARE",
+   "text": "1%"
+  },
+  {
+   "tag": "draw:COMPARE",
+   "text": "1,047,662.8"
+  },
+  {
+   "tag": "draw:COMPARE",
+   "text": "1,193,082.7"
+  },
+  {
+   "tag": "draw:COMPARE",
+   "text": "1,950.6"
+  },
+  {
+   "tag": "draw:COMPARE",
+   "text": "10,209"
+  },
+  {
+   "tag": "draw:COMPARE",
+   "text": "10,299"
+  },
+  {
+   "tag": "draw:COMPARE",
+   "text": "10,443"
+  },
+  {
+   "tag": "draw:COMPARE",
+   "text": "100"
+  },
+  {
+   "tag": "draw:COMPARE",
+   "text": "100 / 122   8 / 8"
+  },
+  {
+   "tag": "draw:COMPARE",
+   "text": "102%"
+  },
+  {
+   "tag": "draw:COMPARE",
+   "text": "109 / 122   8 / 8"
+  },
+  {
+   "tag": "draw:COMPARE",
+   "text": "11,393.5"
+  },
+  {
+   "tag": "draw:COMPARE",
+   "text": "110%"
+  },
+  {
+   "tag": "draw:COMPARE",
+   "text": "111"
+  },
+  {
+   "tag": "draw:COMPARE",
+   "text": "113,005"
+  },
+  {
+   "tag": "draw:COMPARE",
+   "text": "114"
+  },
+  {
+   "tag": "draw:COMPARE",
+   "text": "12,820"
+  },
+  {
+   "tag": "draw:COMPARE",
+   "text": "124"
+  },
+  {
+   "tag": "draw:COMPARE",
+   "text": "126"
+  },
+  {
+   "tag": "draw:COMPARE",
+   "text": "13,428"
+  },
+  {
+   "tag": "draw:COMPARE",
+   "text": "135.31"
+  },
+  {
+   "tag": "draw:COMPARE",
+   "text": "137"
+  },
+  {
+   "tag": "draw:COMPARE",
+   "text": "137.43"
+  },
+  {
+   "tag": "draw:COMPARE",
+   "text": "138,822.4"
+  },
+  {
+   "tag": "draw:COMPARE",
+   "text": "141.66"
+  },
+  {
+   "tag": "draw:COMPARE",
+   "text": "145,419.9"
+  },
+  {
+   "tag": "draw:COMPARE",
+   "text": "15,591.3"
+  },
+  {
+   "tag": "draw:COMPARE",
+   "text": "15,822"
+  },
+  {
+   "tag": "draw:COMPARE",
+   "text": "150%"
+  },
+  {
+   "tag": "draw:COMPARE",
+   "text": "160"
+  },
+  {
+   "tag": "draw:COMPARE",
+   "text": "162.8"
+  },
+  {
+   "tag": "draw:COMPARE",
+   "text": "172"
+  },
+  {
+   "tag": "draw:COMPARE",
+   "text": "173"
+  },
+  {
+   "tag": "draw:COMPARE",
+   "text": "174"
+  },
+  {
+   "tag": "draw:COMPARE",
+   "text": "184%"
+  },
+  {
+   "tag": "draw:COMPARE",
+   "text": "19%"
+  },
+  {
+   "tag": "draw:COMPARE",
+   "text": "198%"
+  },
+  {
+   "tag": "draw:COMPARE",
+   "text": "199%"
+  },
+  {
+   "tag": "draw:COMPARE",
+   "text": "1m"
+  },
+  {
+   "tag": "draw:COMPARE",
+   "text": "2"
+  },
+  {
+   "tag": "draw:COMPARE",
+   "text": "2,003,744.2"
+  },
+  {
+   "tag": "draw:COMPARE",
+   "text": "2,247.2"
+  },
+  {
+   "tag": "draw:COMPARE",
+   "text": "2,297,254.4"
+  },
+  {
+   "tag": "draw:COMPARE",
+   "text": "2,433"
+  },
+  {
+   "tag": "draw:COMPARE",
+   "text": "2.013s"
+  },
+  {
+   "tag": "draw:COMPARE",
+   "text": "2.11"
+  },
+  {
+   "tag": "draw:COMPARE",
+   "text": "202"
+  },
+  {
+   "tag": "draw:COMPARE",
+   "text": "21"
+  },
+  {
+   "tag": "draw:COMPARE",
+   "text": "212"
+  },
+  {
+   "tag": "draw:COMPARE",
+   "text": "215"
+  },
+  {
+   "tag": "draw:COMPARE",
+   "text": "22"
+  },
+  {
+   "tag": "draw:COMPARE",
+   "text": "22,744"
+  },
+  {
+   "tag": "draw:COMPARE",
+   "text": "227.4"
+  },
+  {
+   "tag": "draw:COMPARE",
+   "text": "239.5"
+  },
+  {
+   "tag": "draw:COMPARE",
+   "text": "24,976.5"
+  },
+  {
+   "tag": "draw:COMPARE",
+   "text": "243.3"
+  },
+  {
+   "tag": "draw:COMPARE",
+   "text": "25"
+  },
+  {
+   "tag": "draw:COMPARE",
+   "text": "25%"
+  },
+  {
+   "tag": "draw:COMPARE",
+   "text": "28%"
+  },
+  {
+   "tag": "draw:COMPARE",
+   "text": "293,510.2"
+  },
+  {
+   "tag": "draw:COMPARE",
+   "text": "3,367"
+  },
+  {
+   "tag": "draw:COMPARE",
+   "text": "3,563"
+  },
+  {
+   "tag": "draw:COMPARE",
+   "text": "3,616"
+  },
+  {
+   "tag": "draw:COMPARE",
+   "text": "3,785"
+  },
+  {
+   "tag": "draw:COMPARE",
+   "text": "32,132"
+  },
+  {
+   "tag": "draw:COMPARE",
+   "text": "32,681.6"
+  },
+  {
+   "tag": "draw:COMPARE",
+   "text": "33%"
+  },
+  {
+   "tag": "draw:COMPARE",
+   "text": "33,322"
+  },
+  {
+   "tag": "draw:COMPARE",
+   "text": "35,988"
+  },
+  {
+   "tag": "draw:COMPARE",
+   "text": "38%"
+  },
+  {
+   "tag": "draw:COMPARE",
+   "text": "38.1"
+  },
+  {
+   "tag": "draw:COMPARE",
+   "text": "38.3"
+  },
+  {
+   "tag": "draw:COMPARE",
+   "text": "39.74"
+  },
+  {
+   "tag": "draw:COMPARE",
+   "text": "4,025"
+  },
+  {
+   "tag": "draw:COMPARE",
+   "text": "40%"
+  },
+  {
+   "tag": "draw:COMPARE",
+   "text": "402.5"
+  },
+  {
+   "tag": "draw:COMPARE",
+   "text": "41%"
+  },
+  {
+   "tag": "draw:COMPARE",
+   "text": "43%"
+  },
+  {
+   "tag": "draw:COMPARE",
+   "text": "447,993.9"
+  },
+  {
+   "tag": "draw:COMPARE",
+   "text": "46.7"
+  },
+  {
+   "tag": "draw:COMPARE",
+   "text": "47.2"
+  },
+  {
+   "tag": "draw:COMPARE",
+   "text": "48%"
+  },
+  {
+   "tag": "draw:COMPARE",
+   "text": "5,332"
+  },
+  {
+   "tag": "draw:COMPARE",
+   "text": "5,434"
+  },
+  {
+   "tag": "draw:COMPARE",
+   "text": "5,880"
+  },
+  {
+   "tag": "draw:COMPARE",
+   "text": "51%"
+  },
+  {
+   "tag": "draw:COMPARE",
+   "text": "517,092.1"
+  },
+  {
+   "tag": "draw:COMPARE",
+   "text": "53,448.3"
+  },
+  {
+   "tag": "draw:COMPARE",
+   "text": "533.2"
+  },
+  {
+   "tag": "draw:COMPARE",
+   "text": "54%"
+  },
+  {
+   "tag": "draw:COMPARE",
+   "text": "56,159"
+  },
+  {
+   "tag": "draw:COMPARE",
+   "text": "58%"
+  },
+  {
+   "tag": "draw:COMPARE",
+   "text": "588"
+  },
+  {
+   "tag": "draw:COMPARE",
+   "text": "60%"
+  },
+  {
+   "tag": "draw:COMPARE",
+   "text": "64"
+  },
+  {
+   "tag": "draw:COMPARE",
+   "text": "65"
+  },
+  {
+   "tag": "draw:COMPARE",
+   "text": "67"
+  },
+  {
+   "tag": "draw:COMPARE",
+   "text": "67.3"
+  },
+  {
+   "tag": "draw:COMPARE",
+   "text": "68,779.7"
+  },
+  {
+   "tag": "draw:COMPARE",
+   "text": "69,098.2"
+  },
+  {
+   "tag": "draw:COMPARE",
+   "text": "70"
+  },
+  {
+   "tag": "draw:COMPARE",
+   "text": "71.3"
+  },
+  {
+   "tag": "draw:COMPARE",
+   "text": "72%"
+  },
+  {
+   "tag": "draw:COMPARE",
+   "text": "72.3"
+  },
+  {
+   "tag": "draw:COMPARE",
+   "text": "73%"
+  },
+  {
+   "tag": "draw:COMPARE",
+   "text": "75% (+106%)"
+  },
+  {
+   "tag": "draw:COMPARE",
+   "text": "75% (+14%)"
+  },
+  {
+   "tag": "draw:COMPARE",
+   "text": "75% (+16%)"
+  },
+  {
+   "tag": "draw:COMPARE",
+   "text": "75% (+173%)"
+  },
+  {
+   "tag": "draw:COMPARE",
+   "text": "75% (+36%)"
+  },
+  {
+   "tag": "draw:COMPARE",
+   "text": "75% (+56%)"
+  },
+  {
+   "tag": "draw:COMPARE",
+   "text": "75% (+91%)"
+  },
+  {
+   "tag": "draw:COMPARE",
+   "text": "75.7"
+  },
+  {
+   "tag": "draw:COMPARE",
+   "text": "76% (+45%)"
+  },
+  {
+   "tag": "draw:COMPARE",
+   "text": "76% (+65%)"
+  },
+  {
+   "tag": "draw:COMPARE",
+   "text": "76% (+79%)"
+  },
+  {
+   "tag": "draw:COMPARE",
+   "text": "77"
+  },
+  {
+   "tag": "draw:COMPARE",
+   "text": "78% (+68%)"
+  },
+  {
+   "tag": "draw:COMPARE",
+   "text": "78% (+76%)"
+  },
+  {
+   "tag": "draw:COMPARE",
+   "text": "78% (+93%)"
+  },
+  {
+   "tag": "draw:COMPARE",
+   "text": "8,052"
+  },
+  {
+   "tag": "draw:COMPARE",
+   "text": "80"
+  },
+  {
+   "tag": "draw:COMPARE",
+   "text": "803"
+  },
+  {
+   "tag": "draw:COMPARE",
+   "text": "81%"
+  },
+  {
+   "tag": "draw:COMPARE",
+   "text": "84"
+  },
+  {
+   "tag": "draw:COMPARE",
+   "text": "864"
+  },
+  {
+   "tag": "draw:COMPARE",
+   "text": "871"
+  },
+  {
+   "tag": "draw:COMPARE",
+   "text": "882,152"
+  },
+  {
+   "tag": "draw:COMPARE",
+   "text": "9,983"
+  },
+  {
+   "tag": "draw:COMPARE",
+   "text": "96%"
+  },
+  {
+   "tag": "draw:COMPARE",
+   "text": "995,157"
+  },
+  {
+   "tag": "draw:CONFIG",
+   "text": "10143"
+  },
+  {
+   "tag": "draw:CONFIG",
+   "text": "2241"
+  },
+  {
+   "tag": "draw:CONFIG",
+   "text": "3"
+  },
+  {
+   "tag": "draw:CONFIG",
+   "text": "30"
+  },
+  {
+   "tag": "draw:CONFIG",
+   "text": "5"
+  },
+  {
+   "tag": "draw:CONFIG",
+   "text": "50"
+  },
+  {
+   "tag": "draw:CONFIG",
+   "text": "61989"
+  },
+  {
+   "tag": "draw:CONFIG",
+   "text": "700"
+  },
+  {
+   "tag": "draw:CONFIG",
+   "text": "81"
+  },
+  {
+   "tag": "draw:CONFIG",
+   "text": "84"
+  },
+  {
+   "tag": "draw:CONFIG",
+   "text": "896"
+  },
+  {
+   "tag": "draw:CONFIG",
+   "text": "90"
+  },
+  {
+   "tag": "draw:CONFIG",
+   "text": "Holy Relic - Main Links"
+  },
+  {
+   "tag": "draw:CONFIG",
+   "text": "+25%"
+  },
+  {
+   "tag": "draw:CONFIG",
+   "text": "+30%"
+  },
+  {
+   "tag": "draw:CONFIG",
+   "text": "0.198s"
+  },
+  {
+   "tag": "draw:CONFIG",
+   "text": "0.46"
+  },
+  {
+   "tag": "draw:CONFIG",
+   "text": "0.5"
+  },
+  {
+   "tag": "draw:CONFIG",
+   "text": "1%"
+  },
+  {
+   "tag": "draw:CONFIG",
+   "text": "1,047,662.8"
+  },
+  {
+   "tag": "draw:CONFIG",
+   "text": "1,193,082.7"
+  },
+  {
+   "tag": "draw:CONFIG",
+   "text": "1,950.6"
+  },
+  {
+   "tag": "draw:CONFIG",
+   "text": "10,209"
+  },
+  {
+   "tag": "draw:CONFIG",
+   "text": "10,299"
+  },
+  {
+   "tag": "draw:CONFIG",
+   "text": "10,443"
+  },
+  {
+   "tag": "draw:CONFIG",
+   "text": "100"
+  },
+  {
+   "tag": "draw:CONFIG",
+   "text": "100 / 122   8 / 8"
+  },
+  {
+   "tag": "draw:CONFIG",
+   "text": "102%"
+  },
+  {
+   "tag": "draw:CONFIG",
+   "text": "109 / 122   8 / 8"
+  },
+  {
+   "tag": "draw:CONFIG",
+   "text": "11,393.5"
+  },
+  {
+   "tag": "draw:CONFIG",
+   "text": "110%"
+  },
+  {
+   "tag": "draw:CONFIG",
+   "text": "111"
+  },
+  {
+   "tag": "draw:CONFIG",
+   "text": "113,005"
+  },
+  {
+   "tag": "draw:CONFIG",
+   "text": "114"
+  },
+  {
+   "tag": "draw:CONFIG",
+   "text": "12,820"
+  },
+  {
+   "tag": "draw:CONFIG",
+   "text": "124"
+  },
+  {
+   "tag": "draw:CONFIG",
+   "text": "126"
+  },
+  {
+   "tag": "draw:CONFIG",
+   "text": "13,428"
+  },
+  {
+   "tag": "draw:CONFIG",
+   "text": "135.31"
+  },
+  {
+   "tag": "draw:CONFIG",
+   "text": "137"
+  },
+  {
+   "tag": "draw:CONFIG",
+   "text": "137.43"
+  },
+  {
+   "tag": "draw:CONFIG",
+   "text": "138,822.4"
+  },
+  {
+   "tag": "draw:CONFIG",
+   "text": "141.66"
+  },
+  {
+   "tag": "draw:CONFIG",
+   "text": "145,419.9"
+  },
+  {
+   "tag": "draw:CONFIG",
+   "text": "15,591.3"
+  },
+  {
+   "tag": "draw:CONFIG",
+   "text": "15,822"
+  },
+  {
+   "tag": "draw:CONFIG",
+   "text": "150%"
+  },
+  {
+   "tag": "draw:CONFIG",
+   "text": "160"
+  },
+  {
+   "tag": "draw:CONFIG",
+   "text": "162.8"
+  },
+  {
+   "tag": "draw:CONFIG",
+   "text": "172"
+  },
+  {
+   "tag": "draw:CONFIG",
+   "text": "173"
+  },
+  {
+   "tag": "draw:CONFIG",
+   "text": "174"
+  },
+  {
+   "tag": "draw:CONFIG",
+   "text": "184%"
+  },
+  {
+   "tag": "draw:CONFIG",
+   "text": "19%"
+  },
+  {
+   "tag": "draw:CONFIG",
+   "text": "198%"
+  },
+  {
+   "tag": "draw:CONFIG",
+   "text": "199%"
+  },
+  {
+   "tag": "draw:CONFIG",
+   "text": "1m"
+  },
+  {
+   "tag": "draw:CONFIG",
+   "text": "2"
+  },
+  {
+   "tag": "draw:CONFIG",
+   "text": "2,003,744.2"
+  },
+  {
+   "tag": "draw:CONFIG",
+   "text": "2,247.2"
+  },
+  {
+   "tag": "draw:CONFIG",
+   "text": "2,297,254.4"
+  },
+  {
+   "tag": "draw:CONFIG",
+   "text": "2,433"
+  },
+  {
+   "tag": "draw:CONFIG",
+   "text": "2.013s"
+  },
+  {
+   "tag": "draw:CONFIG",
+   "text": "2.11"
+  },
+  {
+   "tag": "draw:CONFIG",
+   "text": "202"
+  },
+  {
+   "tag": "draw:CONFIG",
+   "text": "21"
+  },
+  {
+   "tag": "draw:CONFIG",
+   "text": "212"
+  },
+  {
+   "tag": "draw:CONFIG",
+   "text": "215"
+  },
+  {
+   "tag": "draw:CONFIG",
+   "text": "22"
+  },
+  {
+   "tag": "draw:CONFIG",
+   "text": "22,744"
+  },
+  {
+   "tag": "draw:CONFIG",
+   "text": "227.4"
+  },
+  {
+   "tag": "draw:CONFIG",
+   "text": "239.5"
+  },
+  {
+   "tag": "draw:CONFIG",
+   "text": "24,976.5"
+  },
+  {
+   "tag": "draw:CONFIG",
+   "text": "243.3"
+  },
+  {
+   "tag": "draw:CONFIG",
+   "text": "25"
+  },
+  {
+   "tag": "draw:CONFIG",
+   "text": "25%"
+  },
+  {
+   "tag": "draw:CONFIG",
+   "text": "28%"
+  },
+  {
+   "tag": "draw:CONFIG",
+   "text": "293,510.2"
+  },
+  {
+   "tag": "draw:CONFIG",
+   "text": "3,367"
+  },
+  {
+   "tag": "draw:CONFIG",
+   "text": "3,563"
+  },
+  {
+   "tag": "draw:CONFIG",
+   "text": "3,616"
+  },
+  {
+   "tag": "draw:CONFIG",
+   "text": "3,785"
+  },
+  {
+   "tag": "draw:CONFIG",
+   "text": "32,132"
+  },
+  {
+   "tag": "draw:CONFIG",
+   "text": "32,681.6"
+  },
+  {
+   "tag": "draw:CONFIG",
+   "text": "33%"
+  },
+  {
+   "tag": "draw:CONFIG",
+   "text": "33,322"
+  },
+  {
+   "tag": "draw:CONFIG",
+   "text": "35,988"
+  },
+  {
+   "tag": "draw:CONFIG",
+   "text": "38%"
+  },
+  {
+   "tag": "draw:CONFIG",
+   "text": "38.1"
+  },
+  {
+   "tag": "draw:CONFIG",
+   "text": "38.3"
+  },
+  {
+   "tag": "draw:CONFIG",
+   "text": "39.74"
+  },
+  {
+   "tag": "draw:CONFIG",
+   "text": "4,025"
+  },
+  {
+   "tag": "draw:CONFIG",
+   "text": "40%"
+  },
+  {
+   "tag": "draw:CONFIG",
+   "text": "402.5"
+  },
+  {
+   "tag": "draw:CONFIG",
+   "text": "41%"
+  },
+  {
+   "tag": "draw:CONFIG",
+   "text": "43%"
+  },
+  {
+   "tag": "draw:CONFIG",
+   "text": "447,993.9"
+  },
+  {
+   "tag": "draw:CONFIG",
+   "text": "46.7"
+  },
+  {
+   "tag": "draw:CONFIG",
+   "text": "47.2"
+  },
+  {
+   "tag": "draw:CONFIG",
+   "text": "48%"
+  },
+  {
+   "tag": "draw:CONFIG",
+   "text": "5,332"
+  },
+  {
+   "tag": "draw:CONFIG",
+   "text": "5,434"
+  },
+  {
+   "tag": "draw:CONFIG",
+   "text": "5,880"
+  },
+  {
+   "tag": "draw:CONFIG",
+   "text": "51%"
+  },
+  {
+   "tag": "draw:CONFIG",
+   "text": "517,092.1"
+  },
+  {
+   "tag": "draw:CONFIG",
+   "text": "53,448.3"
+  },
+  {
+   "tag": "draw:CONFIG",
+   "text": "533.2"
+  },
+  {
+   "tag": "draw:CONFIG",
+   "text": "54%"
+  },
+  {
+   "tag": "draw:CONFIG",
+   "text": "56,159"
+  },
+  {
+   "tag": "draw:CONFIG",
+   "text": "58%"
+  },
+  {
+   "tag": "draw:CONFIG",
+   "text": "588"
+  },
+  {
+   "tag": "draw:CONFIG",
+   "text": "60%"
+  },
+  {
+   "tag": "draw:CONFIG",
+   "text": "64"
+  },
+  {
+   "tag": "draw:CONFIG",
+   "text": "65"
+  },
+  {
+   "tag": "draw:CONFIG",
+   "text": "67"
+  },
+  {
+   "tag": "draw:CONFIG",
+   "text": "67.3"
+  },
+  {
+   "tag": "draw:CONFIG",
+   "text": "68,779.7"
+  },
+  {
+   "tag": "draw:CONFIG",
+   "text": "69,098.2"
+  },
+  {
+   "tag": "draw:CONFIG",
+   "text": "70"
+  },
+  {
+   "tag": "draw:CONFIG",
+   "text": "71.3"
+  },
+  {
+   "tag": "draw:CONFIG",
+   "text": "72%"
+  },
+  {
+   "tag": "draw:CONFIG",
+   "text": "72.3"
+  },
+  {
+   "tag": "draw:CONFIG",
+   "text": "73%"
+  },
+  {
+   "tag": "draw:CONFIG",
+   "text": "75% (+106%)"
+  },
+  {
+   "tag": "draw:CONFIG",
+   "text": "75% (+14%)"
+  },
+  {
+   "tag": "draw:CONFIG",
+   "text": "75% (+16%)"
+  },
+  {
+   "tag": "draw:CONFIG",
+   "text": "75% (+173%)"
+  },
+  {
+   "tag": "draw:CONFIG",
+   "text": "75% (+36%)"
+  },
+  {
+   "tag": "draw:CONFIG",
+   "text": "75% (+56%)"
+  },
+  {
+   "tag": "draw:CONFIG",
+   "text": "75% (+91%)"
+  },
+  {
+   "tag": "draw:CONFIG",
+   "text": "75.7"
+  },
+  {
+   "tag": "draw:CONFIG",
+   "text": "76% (+45%)"
+  },
+  {
+   "tag": "draw:CONFIG",
+   "text": "76% (+65%)"
+  },
+  {
+   "tag": "draw:CONFIG",
+   "text": "76% (+79%)"
+  },
+  {
+   "tag": "draw:CONFIG",
+   "text": "77"
+  },
+  {
+   "tag": "draw:CONFIG",
+   "text": "78% (+68%)"
+  },
+  {
+   "tag": "draw:CONFIG",
+   "text": "78% (+76%)"
+  },
+  {
+   "tag": "draw:CONFIG",
+   "text": "78% (+93%)"
+  },
+  {
+   "tag": "draw:CONFIG",
+   "text": "8,052"
+  },
+  {
+   "tag": "draw:CONFIG",
+   "text": "80"
+  },
+  {
+   "tag": "draw:CONFIG",
+   "text": "803"
+  },
+  {
+   "tag": "draw:CONFIG",
+   "text": "81%"
+  },
+  {
+   "tag": "draw:CONFIG",
+   "text": "84"
+  },
+  {
+   "tag": "draw:CONFIG",
+   "text": "864"
+  },
+  {
+   "tag": "draw:CONFIG",
+   "text": "871"
+  },
+  {
+   "tag": "draw:CONFIG",
+   "text": "882,152"
+  },
+  {
+   "tag": "draw:CONFIG",
+   "text": "9,983"
+  },
+  {
+   "tag": "draw:CONFIG",
+   "text": "96%"
+  },
+  {
+   "tag": "draw:CONFIG",
+   "text": "995,157"
+  },
+  {
+   "tag": "draw:CONFIG",
+   "text": ""
+  },
+  {
+   "tag": "draw:ITEMS",
+   "text": "81"
+  },
+  {
+   "tag": "draw:ITEMS",
+   "text": "90"
+  },
+  {
+   "tag": "draw:ITEMS",
+   "text": "Holy Relic - Main Links"
+  },
+  {
+   "tag": "draw:ITEMS",
+   "text": "+25%"
+  },
+  {
+   "tag": "draw:ITEMS",
+   "text": "+30%"
+  },
+  {
+   "tag": "draw:ITEMS",
+   "text": "0.198s"
+  },
+  {
+   "tag": "draw:ITEMS",
+   "text": "0.46"
+  },
+  {
+   "tag": "draw:ITEMS",
+   "text": "0.5"
+  },
+  {
+   "tag": "draw:ITEMS",
+   "text": "1%"
+  },
+  {
+   "tag": "draw:ITEMS",
+   "text": "1,047,662.8"
+  },
+  {
+   "tag": "draw:ITEMS",
+   "text": "1,193,082.7"
+  },
+  {
+   "tag": "draw:ITEMS",
+   "text": "1,950.6"
+  },
+  {
+   "tag": "draw:ITEMS",
+   "text": "10,209"
+  },
+  {
+   "tag": "draw:ITEMS",
+   "text": "10,299"
+  },
+  {
+   "tag": "draw:ITEMS",
+   "text": "10,443"
+  },
+  {
+   "tag": "draw:ITEMS",
+   "text": "100"
+  },
+  {
+   "tag": "draw:ITEMS",
+   "text": "100 / 122   8 / 8"
+  },
+  {
+   "tag": "draw:ITEMS",
+   "text": "102%"
+  },
+  {
+   "tag": "draw:ITEMS",
+   "text": "109 / 122   8 / 8"
+  },
+  {
+   "tag": "draw:ITEMS",
+   "text": "11,393.5"
+  },
+  {
+   "tag": "draw:ITEMS",
+   "text": "110%"
+  },
+  {
+   "tag": "draw:ITEMS",
+   "text": "111"
+  },
+  {
+   "tag": "draw:ITEMS",
+   "text": "113,005"
+  },
+  {
+   "tag": "draw:ITEMS",
+   "text": "114"
+  },
+  {
+   "tag": "draw:ITEMS",
+   "text": "12,820"
+  },
+  {
+   "tag": "draw:ITEMS",
+   "text": "124"
+  },
+  {
+   "tag": "draw:ITEMS",
+   "text": "126"
+  },
+  {
+   "tag": "draw:ITEMS",
+   "text": "13,428"
+  },
+  {
+   "tag": "draw:ITEMS",
+   "text": "135.31"
+  },
+  {
+   "tag": "draw:ITEMS",
+   "text": "137"
+  },
+  {
+   "tag": "draw:ITEMS",
+   "text": "137.43"
+  },
+  {
+   "tag": "draw:ITEMS",
+   "text": "138,822.4"
+  },
+  {
+   "tag": "draw:ITEMS",
+   "text": "141.66"
+  },
+  {
+   "tag": "draw:ITEMS",
+   "text": "145,419.9"
+  },
+  {
+   "tag": "draw:ITEMS",
+   "text": "15,591.3"
+  },
+  {
+   "tag": "draw:ITEMS",
+   "text": "15,822"
+  },
+  {
+   "tag": "draw:ITEMS",
+   "text": "150%"
+  },
+  {
+   "tag": "draw:ITEMS",
+   "text": "160"
+  },
+  {
+   "tag": "draw:ITEMS",
+   "text": "162.8"
+  },
+  {
+   "tag": "draw:ITEMS",
+   "text": "172"
+  },
+  {
+   "tag": "draw:ITEMS",
+   "text": "173"
+  },
+  {
+   "tag": "draw:ITEMS",
+   "text": "174"
+  },
+  {
+   "tag": "draw:ITEMS",
+   "text": "184%"
+  },
+  {
+   "tag": "draw:ITEMS",
+   "text": "19%"
+  },
+  {
+   "tag": "draw:ITEMS",
+   "text": "198%"
+  },
+  {
+   "tag": "draw:ITEMS",
+   "text": "199%"
+  },
+  {
+   "tag": "draw:ITEMS",
+   "text": "1m"
+  },
+  {
+   "tag": "draw:ITEMS",
+   "text": "2"
+  },
+  {
+   "tag": "draw:ITEMS",
+   "text": "2,003,744.2"
+  },
+  {
+   "tag": "draw:ITEMS",
+   "text": "2,247.2"
+  },
+  {
+   "tag": "draw:ITEMS",
+   "text": "2,297,254.4"
+  },
+  {
+   "tag": "draw:ITEMS",
+   "text": "2,433"
+  },
+  {
+   "tag": "draw:ITEMS",
+   "text": "2.013s"
+  },
+  {
+   "tag": "draw:ITEMS",
+   "text": "2.11"
+  },
+  {
+   "tag": "draw:ITEMS",
+   "text": "202"
+  },
+  {
+   "tag": "draw:ITEMS",
+   "text": "21"
+  },
+  {
+   "tag": "draw:ITEMS",
+   "text": "212"
+  },
+  {
+   "tag": "draw:ITEMS",
+   "text": "215"
+  },
+  {
+   "tag": "draw:ITEMS",
+   "text": "22"
+  },
+  {
+   "tag": "draw:ITEMS",
+   "text": "22,744"
+  },
+  {
+   "tag": "draw:ITEMS",
+   "text": "227.4"
+  },
+  {
+   "tag": "draw:ITEMS",
+   "text": "239.5"
+  },
+  {
+   "tag": "draw:ITEMS",
+   "text": "24,976.5"
+  },
+  {
+   "tag": "draw:ITEMS",
+   "text": "243.3"
+  },
+  {
+   "tag": "draw:ITEMS",
+   "text": "25"
+  },
+  {
+   "tag": "draw:ITEMS",
+   "text": "25%"
+  },
+  {
+   "tag": "draw:ITEMS",
+   "text": "28%"
+  },
+  {
+   "tag": "draw:ITEMS",
+   "text": "293,510.2"
+  },
+  {
+   "tag": "draw:ITEMS",
+   "text": "3,367"
+  },
+  {
+   "tag": "draw:ITEMS",
+   "text": "3,563"
+  },
+  {
+   "tag": "draw:ITEMS",
+   "text": "3,616"
+  },
+  {
+   "tag": "draw:ITEMS",
+   "text": "3,785"
+  },
+  {
+   "tag": "draw:ITEMS",
+   "text": "32,132"
+  },
+  {
+   "tag": "draw:ITEMS",
+   "text": "32,681.6"
+  },
+  {
+   "tag": "draw:ITEMS",
+   "text": "33%"
+  },
+  {
+   "tag": "draw:ITEMS",
+   "text": "33,322"
+  },
+  {
+   "tag": "draw:ITEMS",
+   "text": "35,988"
+  },
+  {
+   "tag": "draw:ITEMS",
+   "text": "38%"
+  },
+  {
+   "tag": "draw:ITEMS",
+   "text": "38.1"
+  },
+  {
+   "tag": "draw:ITEMS",
+   "text": "38.3"
+  },
+  {
+   "tag": "draw:ITEMS",
+   "text": "39.74"
+  },
+  {
+   "tag": "draw:ITEMS",
+   "text": "4,025"
+  },
+  {
+   "tag": "draw:ITEMS",
+   "text": "40%"
+  },
+  {
+   "tag": "draw:ITEMS",
+   "text": "402.5"
+  },
+  {
+   "tag": "draw:ITEMS",
+   "text": "41%"
+  },
+  {
+   "tag": "draw:ITEMS",
+   "text": "43%"
+  },
+  {
+   "tag": "draw:ITEMS",
+   "text": "447,993.9"
+  },
+  {
+   "tag": "draw:ITEMS",
+   "text": "46.7"
+  },
+  {
+   "tag": "draw:ITEMS",
+   "text": "47.2"
+  },
+  {
+   "tag": "draw:ITEMS",
+   "text": "48%"
+  },
+  {
+   "tag": "draw:ITEMS",
+   "text": "5,332"
+  },
+  {
+   "tag": "draw:ITEMS",
+   "text": "5,434"
+  },
+  {
+   "tag": "draw:ITEMS",
+   "text": "5,880"
+  },
+  {
+   "tag": "draw:ITEMS",
+   "text": "51%"
+  },
+  {
+   "tag": "draw:ITEMS",
+   "text": "517,092.1"
+  },
+  {
+   "tag": "draw:ITEMS",
+   "text": "53,448.3"
+  },
+  {
+   "tag": "draw:ITEMS",
+   "text": "533.2"
+  },
+  {
+   "tag": "draw:ITEMS",
+   "text": "54%"
+  },
+  {
+   "tag": "draw:ITEMS",
+   "text": "56,159"
+  },
+  {
+   "tag": "draw:ITEMS",
+   "text": "58%"
+  },
+  {
+   "tag": "draw:ITEMS",
+   "text": "588"
+  },
+  {
+   "tag": "draw:ITEMS",
+   "text": "60%"
+  },
+  {
+   "tag": "draw:ITEMS",
+   "text": "64"
+  },
+  {
+   "tag": "draw:ITEMS",
+   "text": "65"
+  },
+  {
+   "tag": "draw:ITEMS",
+   "text": "67"
+  },
+  {
+   "tag": "draw:ITEMS",
+   "text": "67.3"
+  },
+  {
+   "tag": "draw:ITEMS",
+   "text": "68,779.7"
+  },
+  {
+   "tag": "draw:ITEMS",
+   "text": "69,098.2"
+  },
+  {
+   "tag": "draw:ITEMS",
+   "text": "70"
+  },
+  {
+   "tag": "draw:ITEMS",
+   "text": "71.3"
+  },
+  {
+   "tag": "draw:ITEMS",
+   "text": "72%"
+  },
+  {
+   "tag": "draw:ITEMS",
+   "text": "72.3"
+  },
+  {
+   "tag": "draw:ITEMS",
+   "text": "73%"
+  },
+  {
+   "tag": "draw:ITEMS",
+   "text": "75% (+106%)"
+  },
+  {
+   "tag": "draw:ITEMS",
+   "text": "75% (+14%)"
+  },
+  {
+   "tag": "draw:ITEMS",
+   "text": "75% (+16%)"
+  },
+  {
+   "tag": "draw:ITEMS",
+   "text": "75% (+173%)"
+  },
+  {
+   "tag": "draw:ITEMS",
+   "text": "75% (+36%)"
+  },
+  {
+   "tag": "draw:ITEMS",
+   "text": "75% (+56%)"
+  },
+  {
+   "tag": "draw:ITEMS",
+   "text": "75% (+91%)"
+  },
+  {
+   "tag": "draw:ITEMS",
+   "text": "75.7"
+  },
+  {
+   "tag": "draw:ITEMS",
+   "text": "76% (+45%)"
+  },
+  {
+   "tag": "draw:ITEMS",
+   "text": "76% (+65%)"
+  },
+  {
+   "tag": "draw:ITEMS",
+   "text": "76% (+79%)"
+  },
+  {
+   "tag": "draw:ITEMS",
+   "text": "77"
+  },
+  {
+   "tag": "draw:ITEMS",
+   "text": "78% (+68%)"
+  },
+  {
+   "tag": "draw:ITEMS",
+   "text": "78% (+76%)"
+  },
+  {
+   "tag": "draw:ITEMS",
+   "text": "78% (+93%)"
+  },
+  {
+   "tag": "draw:ITEMS",
+   "text": "8,052"
+  },
+  {
+   "tag": "draw:ITEMS",
+   "text": "80"
+  },
+  {
+   "tag": "draw:ITEMS",
+   "text": "803"
+  },
+  {
+   "tag": "draw:ITEMS",
+   "text": "81%"
+  },
+  {
+   "tag": "draw:ITEMS",
+   "text": "84"
+  },
+  {
+   "tag": "draw:ITEMS",
+   "text": "864"
+  },
+  {
+   "tag": "draw:ITEMS",
+   "text": "871"
+  },
+  {
+   "tag": "draw:ITEMS",
+   "text": "882,152"
+  },
+  {
+   "tag": "draw:ITEMS",
+   "text": "9,983"
+  },
+  {
+   "tag": "draw:ITEMS",
+   "text": "96%"
+  },
+  {
+   "tag": "draw:ITEMS",
+   "text": "995,157"
+  },
+  {
+   "tag": "draw:ITEMS",
+   "text": "stage1"
+  },
+  {
+   "tag": "draw:ITEMS",
+   "text": "stage2"
+  },
+  {
+   "tag": "draw:ITEMS",
+   "text": "stage3"
+  },
+  {
+   "tag": "draw:ITEMS",
+   "text": "stage4"
+  },
+  {
+   "tag": "draw:NOTES",
+   "text": "- 6링크는 '몸통(방어구)'에 넣고 Soulrend를 메인으로 씁니다. 무기는 값싼 유니크 Cane of Unravelling(+2 카오스 젬, 카오스 지속피해 배율 48%)."
+  },
+  {
+   "tag": "draw:NOTES",
+   "text": "- 6링크였던 방어구는 Vaal Blight + Empower 3(단일 대상 보조딜)로 사용."
+  },
+  {
+   "tag": "draw:NOTES",
+   "text": "- Soulrend 21/23(바알 부패), 스태프에 +1 모든 주문 스킬 젬 추가, 카오스 지속피해 배율 55%."
+  },
+  {
+   "tag": "draw:NOTES",
+   "text": "- Vaal Blight 6링크에 Empower 4, Storm Burst 21/20 + Decay 21로 단일 대상 딜 보강."
+  },
+  {
+   "tag": "draw:NOTES",
+   "text": "- 나머지 부위는 방어도/에쉴 베이스에 생명력 + 저항만 붙인 레어. 엑자크/이터 고정 속성 없음."
+  },
+  {
+   "tag": "draw:NOTES",
+   "text": "- 메인 6링크를 각성 보조로 교체: Awakened Void Manipulation 5/20, Awakened Swift Affliction 5/20, Awakened Empower 4. (매핑할 때는 Awakened Swift Affliction 자리에 Greater Multiple Projectiles를 넣으면 됩니다.)"
+  },
+  {
+   "tag": "draw:NOTES",
+   "text": "- 메인 링크의 Void Manipulation을 Awakened Void Manipulation 5/20으로 교체."
+  },
+  {
+   "tag": "draw:NOTES",
+   "text": "- 목걸이 Ashes of the Stars(+1 모든 스킬 젬, 젬 퀄리티 +25%)로 교체."
+  },
+  {
+   "tag": "draw:NOTES",
+   "text": "- 목걸이는 +1 카오스 스킬 젬 탈리스만(냉기/번개 피격 피해를 화염으로), 반지는 카오스 피해 + 지속피해 배율."
+  },
+  {
+   "tag": "draw:NOTES",
+   "text": "- 무기를 Lathi(+3 카오스 스킬 젬 / 카오스 지속피해 배율 50% / 카오스 피해 증가)로 교체하고, 6링크를 무기로 옮깁니다. Soulrend가 6링크 메인."
+  },
+  {
+   "tag": "draw:NOTES",
+   "text": "- 보조딜은 Vaal Blight(4링크)로 카오스 저항을 깎고, Despair는 Mark of Submission 반지로 자동 시전."
+  },
+  {
+   "tag": "draw:NOTES",
+   "text": "- 생명력 3.3k / 에쉴 2.4k, 저항 75% 캡. 여기서 T16 맵까지 무리 없이 돌 수 있습니다."
+  },
+  {
+   "tag": "draw:NOTES",
+   "text": "- 엑자크/이터 고정 속성 추가: 방어구 +2% 최대 화염저항 / 피격 물리 10% 화염 전환, 장갑 카오스 지속피해 배율 +13%, 신발 +1% 최대 화염저항."
+  },
+  {
+   "tag": "draw:NOTES",
+   "text": "- 여기서 일반 보스·엘더·시리우스·맵 전체가 무난합니다."
+  },
+  {
+   "tag": "draw:NOTES",
+   "text": "- 장비를 상급 롤로 교체: 방어구 130%+ 방어도/에쉴, 생명력 129, 저항 오버캡, 장갑/신발/투구에 엑자크·이터 고정 속성."
+  },
+  {
+   "tag": "draw:NOTES",
+   "text": "- 젬을 21/20으로 올리고 Empower 3을 넣습니다. 생명력 3.8k / 에쉴 4.0k."
+  },
+  {
+   "tag": "draw:NOTES",
+   "text": "- 주의: 이 빌드는 여기가 사실상 상한입니다. 우버 보스를 편하게 잡는 수준(도트 1천만+)은 저체력(LL)/에쉴 전환 빌드로 넘어가야 합니다."
+  },
+  {
+   "tag": "draw:NOTES",
+   "text": "- 허리띠 The Burden of Truth(에쉴 + 생명력 8%를 추가 에쉴로), 목걸이 Ashes of the Stars(+1 모든 스킬 젬 / 젬 퀄리티 +25%)."
+  },
+  {
+   "tag": "draw:NOTES",
+   "text": "1단계 - 리그 스타트 뼈대 (레벨 81, 예산 1~5 디바인)"
+  },
+  {
+   "tag": "draw:NOTES",
+   "text": "2단계 - 중반 (레벨 90, 예산 20~50 디바인)"
+  },
+  {
+   "tag": "draw:NOTES",
+   "text": "3단계 - 엔드게임, 모든 콘텐츠 무난 (레벨 90, 예산 100~200 디바인)"
+  },
+  {
+   "tag": "draw:NOTES",
+   "text": "4단계 - 우버 도전 / 이 뼈대의 상한 (레벨 90, 예산 300 디바인+)"
+  },
+  {
+   "tag": "draw:NOTES",
+   "text": "81"
+  },
+  {
+   "tag": "draw:NOTES",
+   "text": "90"
+  },
+  {
+   "tag": "draw:NOTES",
+   "text": "Holy Relic - Main Links"
+  },
+  {
+   "tag": "draw:NOTES",
+   "text": "+25%"
+  },
+  {
+   "tag": "draw:NOTES",
+   "text": "+30%"
+  },
+  {
+   "tag": "draw:NOTES",
+   "text": "0.198s"
+  },
+  {
+   "tag": "draw:NOTES",
+   "text": "0.46"
+  },
+  {
+   "tag": "draw:NOTES",
+   "text": "0.5"
+  },
+  {
+   "tag": "draw:NOTES",
+   "text": "1%"
+  },
+  {
+   "tag": "draw:NOTES",
+   "text": "1,047,662.8"
+  },
+  {
+   "tag": "draw:NOTES",
+   "text": "1,193,082.7"
+  },
+  {
+   "tag": "draw:NOTES",
+   "text": "1,950.6"
+  },
+  {
+   "tag": "draw:NOTES",
+   "text": "10,209"
+  },
+  {
+   "tag": "draw:NOTES",
+   "text": "10,299"
+  },
+  {
+   "tag": "draw:NOTES",
+   "text": "10,443"
+  },
+  {
+   "tag": "draw:NOTES",
+   "text": "100"
+  },
+  {
+   "tag": "draw:NOTES",
+   "text": "100 / 122   8 / 8"
+  },
+  {
+   "tag": "draw:NOTES",
+   "text": "102%"
+  },
+  {
+   "tag": "draw:NOTES",
+   "text": "109 / 122   8 / 8"
+  },
+  {
+   "tag": "draw:NOTES",
+   "text": "11,393.5"
+  },
+  {
+   "tag": "draw:NOTES",
+   "text": "110%"
+  },
+  {
+   "tag": "draw:NOTES",
+   "text": "111"
+  },
+  {
+   "tag": "draw:NOTES",
+   "text": "113,005"
+  },
+  {
+   "tag": "draw:NOTES",
+   "text": "114"
+  },
+  {
+   "tag": "draw:NOTES",
+   "text": "12,820"
+  },
+  {
+   "tag": "draw:NOTES",
+   "text": "124"
+  },
+  {
+   "tag": "draw:NOTES",
+   "text": "126"
+  },
+  {
+   "tag": "draw:NOTES",
+   "text": "13,428"
+  },
+  {
+   "tag": "draw:NOTES",
+   "text": "135.31"
+  },
+  {
+   "tag": "draw:NOTES",
+   "text": "137"
+  },
+  {
+   "tag": "draw:NOTES",
+   "text": "137.43"
+  },
+  {
+   "tag": "draw:NOTES",
+   "text": "138,822.4"
+  },
+  {
+   "tag": "draw:NOTES",
+   "text": "141.66"
+  },
+  {
+   "tag": "draw:NOTES",
+   "text": "145,419.9"
+  },
+  {
+   "tag": "draw:NOTES",
+   "text": "15,591.3"
+  },
+  {
+   "tag": "draw:NOTES",
+   "text": "15,822"
+  },
+  {
+   "tag": "draw:NOTES",
+   "text": "150%"
+  },
+  {
+   "tag": "draw:NOTES",
+   "text": "160"
+  },
+  {
+   "tag": "draw:NOTES",
+   "text": "162.8"
+  },
+  {
+   "tag": "draw:NOTES",
+   "text": "172"
+  },
+  {
+   "tag": "draw:NOTES",
+   "text": "173"
+  },
+  {
+   "tag": "draw:NOTES",
+   "text": "174"
+  },
+  {
+   "tag": "draw:NOTES",
+   "text": "184%"
+  },
+  {
+   "tag": "draw:NOTES",
+   "text": "19%"
+  },
+  {
+   "tag": "draw:NOTES",
+   "text": "198%"
+  },
+  {
+   "tag": "draw:NOTES",
+   "text": "199%"
+  },
+  {
+   "tag": "draw:NOTES",
+   "text": "1m"
+  },
+  {
+   "tag": "draw:NOTES",
+   "text": "2"
+  },
+  {
+   "tag": "draw:NOTES",
+   "text": "2,003,744.2"
+  },
+  {
+   "tag": "draw:NOTES",
+   "text": "2,247.2"
+  },
+  {
+   "tag": "draw:NOTES",
+   "text": "2,297,254.4"
+  },
+  {
+   "tag": "draw:NOTES",
+   "text": "2,433"
+  },
+  {
+   "tag": "draw:NOTES",
+   "text": "2.013s"
+  },
+  {
+   "tag": "draw:NOTES",
+   "text": "2.11"
+  },
+  {
+   "tag": "draw:NOTES",
+   "text": "202"
+  },
+  {
+   "tag": "draw:NOTES",
+   "text": "21"
+  },
+  {
+   "tag": "draw:NOTES",
+   "text": "212"
+  },
+  {
+   "tag": "draw:NOTES",
+   "text": "215"
+  },
+  {
+   "tag": "draw:NOTES",
+   "text": "22"
+  },
+  {
+   "tag": "draw:NOTES",
+   "text": "22,744"
+  },
+  {
+   "tag": "draw:NOTES",
+   "text": "227.4"
+  },
+  {
+   "tag": "draw:NOTES",
+   "text": "239.5"
+  },
+  {
+   "tag": "draw:NOTES",
+   "text": "24,976.5"
+  },
+  {
+   "tag": "draw:NOTES",
+   "text": "243.3"
+  },
+  {
+   "tag": "draw:NOTES",
+   "text": "25"
+  },
+  {
+   "tag": "draw:NOTES",
+   "text": "25%"
+  },
+  {
+   "tag": "draw:NOTES",
+   "text": "28%"
+  },
+  {
+   "tag": "draw:NOTES",
+   "text": "293,510.2"
+  },
+  {
+   "tag": "draw:NOTES",
+   "text": "3,367"
+  },
+  {
+   "tag": "draw:NOTES",
+   "text": "3,563"
+  },
+  {
+   "tag": "draw:NOTES",
+   "text": "3,616"
+  },
+  {
+   "tag": "draw:NOTES",
+   "text": "3,785"
+  },
+  {
+   "tag": "draw:NOTES",
+   "text": "32,132"
+  },
+  {
+   "tag": "draw:NOTES",
+   "text": "32,681.6"
+  },
+  {
+   "tag": "draw:NOTES",
+   "text": "33%"
+  },
+  {
+   "tag": "draw:NOTES",
+   "text": "33,322"
+  },
+  {
+   "tag": "draw:NOTES",
+   "text": "35,988"
+  },
+  {
+   "tag": "draw:NOTES",
+   "text": "38%"
+  },
+  {
+   "tag": "draw:NOTES",
+   "text": "38.1"
+  },
+  {
+   "tag": "draw:NOTES",
+   "text": "38.3"
+  },
+  {
+   "tag": "draw:NOTES",
+   "text": "39.74"
+  },
+  {
+   "tag": "draw:NOTES",
+   "text": "4,025"
+  },
+  {
+   "tag": "draw:NOTES",
+   "text": "40%"
+  },
+  {
+   "tag": "draw:NOTES",
+   "text": "402.5"
+  },
+  {
+   "tag": "draw:NOTES",
+   "text": "41%"
+  },
+  {
+   "tag": "draw:NOTES",
+   "text": "43%"
+  },
+  {
+   "tag": "draw:NOTES",
+   "text": "447,993.9"
+  },
+  {
+   "tag": "draw:NOTES",
+   "text": "46.7"
+  },
+  {
+   "tag": "draw:NOTES",
+   "text": "47.2"
+  },
+  {
+   "tag": "draw:NOTES",
+   "text": "48%"
+  },
+  {
+   "tag": "draw:NOTES",
+   "text": "5,332"
+  },
+  {
+   "tag": "draw:NOTES",
+   "text": "5,434"
+  },
+  {
+   "tag": "draw:NOTES",
+   "text": "5,880"
+  },
+  {
+   "tag": "draw:NOTES",
+   "text": "51%"
+  },
+  {
+   "tag": "draw:NOTES",
+   "text": "517,092.1"
+  },
+  {
+   "tag": "draw:NOTES",
+   "text": "53,448.3"
+  },
+  {
+   "tag": "draw:NOTES",
+   "text": "533.2"
+  },
+  {
+   "tag": "draw:NOTES",
+   "text": "54%"
+  },
+  {
+   "tag": "draw:NOTES",
+   "text": "56,159"
+  },
+  {
+   "tag": "draw:NOTES",
+   "text": "58%"
+  },
+  {
+   "tag": "draw:NOTES",
+   "text": "588"
+  },
+  {
+   "tag": "draw:NOTES",
+   "text": "60%"
+  },
+  {
+   "tag": "draw:NOTES",
+   "text": "64"
+  },
+  {
+   "tag": "draw:NOTES",
+   "text": "65"
+  },
+  {
+   "tag": "draw:NOTES",
+   "text": "67"
+  },
+  {
+   "tag": "draw:NOTES",
+   "text": "67.3"
+  },
+  {
+   "tag": "draw:NOTES",
+   "text": "68,779.7"
+  },
+  {
+   "tag": "draw:NOTES",
+   "text": "69,098.2"
+  },
+  {
+   "tag": "draw:NOTES",
+   "text": "70"
+  },
+  {
+   "tag": "draw:NOTES",
+   "text": "71.3"
+  },
+  {
+   "tag": "draw:NOTES",
+   "text": "72%"
+  },
+  {
+   "tag": "draw:NOTES",
+   "text": "72.3"
+  },
+  {
+   "tag": "draw:NOTES",
+   "text": "73%"
+  },
+  {
+   "tag": "draw:NOTES",
+   "text": "75% (+106%)"
+  },
+  {
+   "tag": "draw:NOTES",
+   "text": "75% (+14%)"
+  },
+  {
+   "tag": "draw:NOTES",
+   "text": "75% (+16%)"
+  },
+  {
+   "tag": "draw:NOTES",
+   "text": "75% (+173%)"
+  },
+  {
+   "tag": "draw:NOTES",
+   "text": "75% (+36%)"
+  },
+  {
+   "tag": "draw:NOTES",
+   "text": "75% (+56%)"
+  },
+  {
+   "tag": "draw:NOTES",
+   "text": "75% (+91%)"
+  },
+  {
+   "tag": "draw:NOTES",
+   "text": "75.7"
+  },
+  {
+   "tag": "draw:NOTES",
+   "text": "76% (+45%)"
+  },
+  {
+   "tag": "draw:NOTES",
+   "text": "76% (+65%)"
+  },
+  {
+   "tag": "draw:NOTES",
+   "text": "76% (+79%)"
+  },
+  {
+   "tag": "draw:NOTES",
+   "text": "77"
+  },
+  {
+   "tag": "draw:NOTES",
+   "text": "78% (+68%)"
+  },
+  {
+   "tag": "draw:NOTES",
+   "text": "78% (+76%)"
+  },
+  {
+   "tag": "draw:NOTES",
+   "text": "78% (+93%)"
+  },
+  {
+   "tag": "draw:NOTES",
+   "text": "8,052"
+  },
+  {
+   "tag": "draw:NOTES",
+   "text": "80"
+  },
+  {
+   "tag": "draw:NOTES",
+   "text": "803"
+  },
+  {
+   "tag": "draw:NOTES",
+   "text": "81%"
+  },
+  {
+   "tag": "draw:NOTES",
+   "text": "84"
+  },
+  {
+   "tag": "draw:NOTES",
+   "text": "864"
+  },
+  {
+   "tag": "draw:NOTES",
+   "text": "871"
+  },
+  {
+   "tag": "draw:NOTES",
+   "text": "882,152"
+  },
+  {
+   "tag": "draw:NOTES",
+   "text": "9,983"
+  },
+  {
+   "tag": "draw:NOTES",
+   "text": "96%"
+  },
+  {
+   "tag": "draw:NOTES",
+   "text": "995,157"
+  },
+  {
+   "tag": "draw:PARTY",
+   "text": ""
+  },
+  {
+   "tag": "draw:PARTY",
+   "text": "81"
+  },
+  {
+   "tag": "draw:PARTY",
+   "text": "90"
+  },
+  {
+   "tag": "draw:PARTY",
+   "text": "Holy Relic - Main Links"
+  },
+  {
+   "tag": "draw:PARTY",
+   "text": "+25%"
+  },
+  {
+   "tag": "draw:PARTY",
+   "text": "+30%"
+  },
+  {
+   "tag": "draw:PARTY",
+   "text": "---------------------------"
+  },
+  {
+   "tag": "draw:PARTY",
+   "text": "0.198s"
+  },
+  {
+   "tag": "draw:PARTY",
+   "text": "0.46"
+  },
+  {
+   "tag": "draw:PARTY",
+   "text": "0.5"
+  },
+  {
+   "tag": "draw:PARTY",
+   "text": "1%"
+  },
+  {
+   "tag": "draw:PARTY",
+   "text": "1,047,662.8"
+  },
+  {
+   "tag": "draw:PARTY",
+   "text": "1,193,082.7"
+  },
+  {
+   "tag": "draw:PARTY",
+   "text": "1,950.6"
+  },
+  {
+   "tag": "draw:PARTY",
+   "text": "10,209"
+  },
+  {
+   "tag": "draw:PARTY",
+   "text": "10,299"
+  },
+  {
+   "tag": "draw:PARTY",
+   "text": "10,443"
+  },
+  {
+   "tag": "draw:PARTY",
+   "text": "100"
+  },
+  {
+   "tag": "draw:PARTY",
+   "text": "100 / 122   8 / 8"
+  },
+  {
+   "tag": "draw:PARTY",
+   "text": "102%"
+  },
+  {
+   "tag": "draw:PARTY",
+   "text": "109 / 122   8 / 8"
+  },
+  {
+   "tag": "draw:PARTY",
+   "text": "11,393.5"
+  },
+  {
+   "tag": "draw:PARTY",
+   "text": "110%"
+  },
+  {
+   "tag": "draw:PARTY",
+   "text": "111"
+  },
+  {
+   "tag": "draw:PARTY",
+   "text": "113,005"
+  },
+  {
+   "tag": "draw:PARTY",
+   "text": "114"
+  },
+  {
+   "tag": "draw:PARTY",
+   "text": "12,820"
+  },
+  {
+   "tag": "draw:PARTY",
+   "text": "124"
+  },
+  {
+   "tag": "draw:PARTY",
+   "text": "126"
+  },
+  {
+   "tag": "draw:PARTY",
+   "text": "13,428"
+  },
+  {
+   "tag": "draw:PARTY",
+   "text": "135.31"
+  },
+  {
+   "tag": "draw:PARTY",
+   "text": "137"
+  },
+  {
+   "tag": "draw:PARTY",
+   "text": "137.43"
+  },
+  {
+   "tag": "draw:PARTY",
+   "text": "138,822.4"
+  },
+  {
+   "tag": "draw:PARTY",
+   "text": "141.66"
+  },
+  {
+   "tag": "draw:PARTY",
+   "text": "145,419.9"
+  },
+  {
+   "tag": "draw:PARTY",
+   "text": "15,591.3"
+  },
+  {
+   "tag": "draw:PARTY",
+   "text": "15,822"
+  },
+  {
+   "tag": "draw:PARTY",
+   "text": "150%"
+  },
+  {
+   "tag": "draw:PARTY",
+   "text": "160"
+  },
+  {
+   "tag": "draw:PARTY",
+   "text": "162.8"
+  },
+  {
+   "tag": "draw:PARTY",
+   "text": "172"
+  },
+  {
+   "tag": "draw:PARTY",
+   "text": "173"
+  },
+  {
+   "tag": "draw:PARTY",
+   "text": "174"
+  },
+  {
+   "tag": "draw:PARTY",
+   "text": "184%"
+  },
+  {
+   "tag": "draw:PARTY",
+   "text": "19%"
+  },
+  {
+   "tag": "draw:PARTY",
+   "text": "198%"
+  },
+  {
+   "tag": "draw:PARTY",
+   "text": "199%"
+  },
+  {
+   "tag": "draw:PARTY",
+   "text": "1m"
+  },
+  {
+   "tag": "draw:PARTY",
+   "text": "2"
+  },
+  {
+   "tag": "draw:PARTY",
+   "text": "2,003,744.2"
+  },
+  {
+   "tag": "draw:PARTY",
+   "text": "2,247.2"
+  },
+  {
+   "tag": "draw:PARTY",
+   "text": "2,297,254.4"
+  },
+  {
+   "tag": "draw:PARTY",
+   "text": "2,433"
+  },
+  {
+   "tag": "draw:PARTY",
+   "text": "2.013s"
+  },
+  {
+   "tag": "draw:PARTY",
+   "text": "2.11"
+  },
+  {
+   "tag": "draw:PARTY",
+   "text": "202"
+  },
+  {
+   "tag": "draw:PARTY",
+   "text": "21"
+  },
+  {
+   "tag": "draw:PARTY",
+   "text": "212"
+  },
+  {
+   "tag": "draw:PARTY",
+   "text": "215"
+  },
+  {
+   "tag": "draw:PARTY",
+   "text": "22"
+  },
+  {
+   "tag": "draw:PARTY",
+   "text": "22,744"
+  },
+  {
+   "tag": "draw:PARTY",
+   "text": "227.4"
+  },
+  {
+   "tag": "draw:PARTY",
+   "text": "239.5"
+  },
+  {
+   "tag": "draw:PARTY",
+   "text": "24,976.5"
+  },
+  {
+   "tag": "draw:PARTY",
+   "text": "243.3"
+  },
+  {
+   "tag": "draw:PARTY",
+   "text": "25"
+  },
+  {
+   "tag": "draw:PARTY",
+   "text": "25%"
+  },
+  {
+   "tag": "draw:PARTY",
+   "text": "28%"
+  },
+  {
+   "tag": "draw:PARTY",
+   "text": "293,510.2"
+  },
+  {
+   "tag": "draw:PARTY",
+   "text": "3,367"
+  },
+  {
+   "tag": "draw:PARTY",
+   "text": "3,563"
+  },
+  {
+   "tag": "draw:PARTY",
+   "text": "3,616"
+  },
+  {
+   "tag": "draw:PARTY",
+   "text": "3,785"
+  },
+  {
+   "tag": "draw:PARTY",
+   "text": "32,132"
+  },
+  {
+   "tag": "draw:PARTY",
+   "text": "32,681.6"
+  },
+  {
+   "tag": "draw:PARTY",
+   "text": "33%"
+  },
+  {
+   "tag": "draw:PARTY",
+   "text": "33,322"
+  },
+  {
+   "tag": "draw:PARTY",
+   "text": "35,988"
+  },
+  {
+   "tag": "draw:PARTY",
+   "text": "38%"
+  },
+  {
+   "tag": "draw:PARTY",
+   "text": "38.1"
+  },
+  {
+   "tag": "draw:PARTY",
+   "text": "38.3"
+  },
+  {
+   "tag": "draw:PARTY",
+   "text": "39.74"
+  },
+  {
+   "tag": "draw:PARTY",
+   "text": "4,025"
+  },
+  {
+   "tag": "draw:PARTY",
+   "text": "40%"
+  },
+  {
+   "tag": "draw:PARTY",
+   "text": "402.5"
+  },
+  {
+   "tag": "draw:PARTY",
+   "text": "41%"
+  },
+  {
+   "tag": "draw:PARTY",
+   "text": "43%"
+  },
+  {
+   "tag": "draw:PARTY",
+   "text": "447,993.9"
+  },
+  {
+   "tag": "draw:PARTY",
+   "text": "46.7"
+  },
+  {
+   "tag": "draw:PARTY",
+   "text": "47.2"
+  },
+  {
+   "tag": "draw:PARTY",
+   "text": "48%"
+  },
+  {
+   "tag": "draw:PARTY",
+   "text": "5,332"
+  },
+  {
+   "tag": "draw:PARTY",
+   "text": "5,434"
+  },
+  {
+   "tag": "draw:PARTY",
+   "text": "5,880"
+  },
+  {
+   "tag": "draw:PARTY",
+   "text": "51%"
+  },
+  {
+   "tag": "draw:PARTY",
+   "text": "517,092.1"
+  },
+  {
+   "tag": "draw:PARTY",
+   "text": "53,448.3"
+  },
+  {
+   "tag": "draw:PARTY",
+   "text": "533.2"
+  },
+  {
+   "tag": "draw:PARTY",
+   "text": "54%"
+  },
+  {
+   "tag": "draw:PARTY",
+   "text": "56,159"
+  },
+  {
+   "tag": "draw:PARTY",
+   "text": "58%"
+  },
+  {
+   "tag": "draw:PARTY",
+   "text": "588"
+  },
+  {
+   "tag": "draw:PARTY",
+   "text": "60%"
+  },
+  {
+   "tag": "draw:PARTY",
+   "text": "64"
+  },
+  {
+   "tag": "draw:PARTY",
+   "text": "65"
+  },
+  {
+   "tag": "draw:PARTY",
+   "text": "67"
+  },
+  {
+   "tag": "draw:PARTY",
+   "text": "67.3"
+  },
+  {
+   "tag": "draw:PARTY",
+   "text": "68,779.7"
+  },
+  {
+   "tag": "draw:PARTY",
+   "text": "69,098.2"
+  },
+  {
+   "tag": "draw:PARTY",
+   "text": "70"
+  },
+  {
+   "tag": "draw:PARTY",
+   "text": "71.3"
+  },
+  {
+   "tag": "draw:PARTY",
+   "text": "72%"
+  },
+  {
+   "tag": "draw:PARTY",
+   "text": "72.3"
+  },
+  {
+   "tag": "draw:PARTY",
+   "text": "73%"
+  },
+  {
+   "tag": "draw:PARTY",
+   "text": "75% (+106%)"
+  },
+  {
+   "tag": "draw:PARTY",
+   "text": "75% (+14%)"
+  },
+  {
+   "tag": "draw:PARTY",
+   "text": "75% (+16%)"
+  },
+  {
+   "tag": "draw:PARTY",
+   "text": "75% (+173%)"
+  },
+  {
+   "tag": "draw:PARTY",
+   "text": "75% (+36%)"
+  },
+  {
+   "tag": "draw:PARTY",
+   "text": "75% (+56%)"
+  },
+  {
+   "tag": "draw:PARTY",
+   "text": "75% (+91%)"
+  },
+  {
+   "tag": "draw:PARTY",
+   "text": "75.7"
+  },
+  {
+   "tag": "draw:PARTY",
+   "text": "76% (+45%)"
+  },
+  {
+   "tag": "draw:PARTY",
+   "text": "76% (+65%)"
+  },
+  {
+   "tag": "draw:PARTY",
+   "text": "76% (+79%)"
+  },
+  {
+   "tag": "draw:PARTY",
+   "text": "77"
+  },
+  {
+   "tag": "draw:PARTY",
+   "text": "78% (+68%)"
+  },
+  {
+   "tag": "draw:PARTY",
+   "text": "78% (+76%)"
+  },
+  {
+   "tag": "draw:PARTY",
+   "text": "78% (+93%)"
+  },
+  {
+   "tag": "draw:PARTY",
+   "text": "8,052"
+  },
+  {
+   "tag": "draw:PARTY",
+   "text": "80"
+  },
+  {
+   "tag": "draw:PARTY",
+   "text": "803"
+  },
+  {
+   "tag": "draw:PARTY",
+   "text": "81%"
+  },
+  {
+   "tag": "draw:PARTY",
+   "text": "84"
+  },
+  {
+   "tag": "draw:PARTY",
+   "text": "864"
+  },
+  {
+   "tag": "draw:PARTY",
+   "text": "871"
+  },
+  {
+   "tag": "draw:PARTY",
+   "text": "882,152"
+  },
+  {
+   "tag": "draw:PARTY",
+   "text": "9,983"
+  },
+  {
+   "tag": "draw:PARTY",
+   "text": "96%"
+  },
+  {
+   "tag": "draw:PARTY",
+   "text": "995,157"
+  },
+  {
+   "tag": "draw:SKILLS",
+   "text": "0"
+  },
+  {
+   "tag": "draw:SKILLS",
+   "text": "1"
+  },
+  {
+   "tag": "draw:SKILLS",
+   "text": "10"
+  },
+  {
+   "tag": "draw:SKILLS",
+   "text": "20"
+  },
+  {
+   "tag": "draw:SKILLS",
+   "text": "21"
+  },
+  {
+   "tag": "draw:SKILLS",
+   "text": "23"
+  },
+  {
+   "tag": "draw:SKILLS",
+   "text": "4"
+  },
+  {
+   "tag": "draw:SKILLS",
+   "text": "5"
+  },
+  {
+   "tag": "draw:SKILLS",
+   "text": "81"
+  },
+  {
+   "tag": "draw:SKILLS",
+   "text": "90"
+  },
+  {
+   "tag": "draw:SKILLS",
+   "text": "Holy Relic - Main Links"
+  },
+  {
+   "tag": "draw:SKILLS",
+   "text": ""
+  },
+  {
+   "tag": "draw:SKILLS",
+   "text": "+25%"
+  },
+  {
+   "tag": "draw:SKILLS",
+   "text": "+30%"
+  },
+  {
+   "tag": "draw:SKILLS",
+   "text": "0.198s"
+  },
+  {
+   "tag": "draw:SKILLS",
+   "text": "0.46"
+  },
+  {
+   "tag": "draw:SKILLS",
+   "text": "0.5"
+  },
+  {
+   "tag": "draw:SKILLS",
+   "text": "1%"
+  },
+  {
+   "tag": "draw:SKILLS",
+   "text": "1,047,662.8"
+  },
+  {
+   "tag": "draw:SKILLS",
+   "text": "1,193,082.7"
+  },
+  {
+   "tag": "draw:SKILLS",
+   "text": "1,950.6"
+  },
+  {
+   "tag": "draw:SKILLS",
+   "text": "10,209"
+  },
+  {
+   "tag": "draw:SKILLS",
+   "text": "10,299"
+  },
+  {
+   "tag": "draw:SKILLS",
+   "text": "10,443"
+  },
+  {
+   "tag": "draw:SKILLS",
+   "text": "100"
+  },
+  {
+   "tag": "draw:SKILLS",
+   "text": "100 / 122   8 / 8"
+  },
+  {
+   "tag": "draw:SKILLS",
+   "text": "102%"
+  },
+  {
+   "tag": "draw:SKILLS",
+   "text": "109 / 122   8 / 8"
+  },
+  {
+   "tag": "draw:SKILLS",
+   "text": "11,393.5"
+  },
+  {
+   "tag": "draw:SKILLS",
+   "text": "110%"
+  },
+  {
+   "tag": "draw:SKILLS",
+   "text": "111"
+  },
+  {
+   "tag": "draw:SKILLS",
+   "text": "113,005"
+  },
+  {
+   "tag": "draw:SKILLS",
+   "text": "114"
+  },
+  {
+   "tag": "draw:SKILLS",
+   "text": "12,820"
+  },
+  {
+   "tag": "draw:SKILLS",
+   "text": "124"
+  },
+  {
+   "tag": "draw:SKILLS",
+   "text": "126"
+  },
+  {
+   "tag": "draw:SKILLS",
+   "text": "13,428"
+  },
+  {
+   "tag": "draw:SKILLS",
+   "text": "135.31"
+  },
+  {
+   "tag": "draw:SKILLS",
+   "text": "137"
+  },
+  {
+   "tag": "draw:SKILLS",
+   "text": "137.43"
+  },
+  {
+   "tag": "draw:SKILLS",
+   "text": "138,822.4"
+  },
+  {
+   "tag": "draw:SKILLS",
+   "text": "141.66"
+  },
+  {
+   "tag": "draw:SKILLS",
+   "text": "145,419.9"
+  },
+  {
+   "tag": "draw:SKILLS",
+   "text": "15,591.3"
+  },
+  {
+   "tag": "draw:SKILLS",
+   "text": "15,822"
+  },
+  {
+   "tag": "draw:SKILLS",
+   "text": "150%"
+  },
+  {
+   "tag": "draw:SKILLS",
+   "text": "160"
+  },
+  {
+   "tag": "draw:SKILLS",
+   "text": "162.8"
+  },
+  {
+   "tag": "draw:SKILLS",
+   "text": "172"
+  },
+  {
+   "tag": "draw:SKILLS",
+   "text": "173"
+  },
+  {
+   "tag": "draw:SKILLS",
+   "text": "174"
+  },
+  {
+   "tag": "draw:SKILLS",
+   "text": "184%"
+  },
+  {
+   "tag": "draw:SKILLS",
+   "text": "19%"
+  },
+  {
+   "tag": "draw:SKILLS",
+   "text": "198%"
+  },
+  {
+   "tag": "draw:SKILLS",
+   "text": "199%"
+  },
+  {
+   "tag": "draw:SKILLS",
+   "text": "1m"
+  },
+  {
+   "tag": "draw:SKILLS",
+   "text": "2"
+  },
+  {
+   "tag": "draw:SKILLS",
+   "text": "2,003,744.2"
+  },
+  {
+   "tag": "draw:SKILLS",
+   "text": "2,247.2"
+  },
+  {
+   "tag": "draw:SKILLS",
+   "text": "2,297,254.4"
+  },
+  {
+   "tag": "draw:SKILLS",
+   "text": "2,433"
+  },
+  {
+   "tag": "draw:SKILLS",
+   "text": "2.013s"
+  },
+  {
+   "tag": "draw:SKILLS",
+   "text": "2.11"
+  },
+  {
+   "tag": "draw:SKILLS",
+   "text": "202"
+  },
+  {
+   "tag": "draw:SKILLS",
+   "text": "21"
+  },
+  {
+   "tag": "draw:SKILLS",
+   "text": "212"
+  },
+  {
+   "tag": "draw:SKILLS",
+   "text": "215"
+  },
+  {
+   "tag": "draw:SKILLS",
+   "text": "22"
+  },
+  {
+   "tag": "draw:SKILLS",
+   "text": "22,744"
+  },
+  {
+   "tag": "draw:SKILLS",
+   "text": "227.4"
+  },
+  {
+   "tag": "draw:SKILLS",
+   "text": "239.5"
+  },
+  {
+   "tag": "draw:SKILLS",
+   "text": "24,976.5"
+  },
+  {
+   "tag": "draw:SKILLS",
+   "text": "243.3"
+  },
+  {
+   "tag": "draw:SKILLS",
+   "text": "25"
+  },
+  {
+   "tag": "draw:SKILLS",
+   "text": "25%"
+  },
+  {
+   "tag": "draw:SKILLS",
+   "text": "28%"
+  },
+  {
+   "tag": "draw:SKILLS",
+   "text": "293,510.2"
+  },
+  {
+   "tag": "draw:SKILLS",
+   "text": "3,367"
+  },
+  {
+   "tag": "draw:SKILLS",
+   "text": "3,563"
+  },
+  {
+   "tag": "draw:SKILLS",
+   "text": "3,616"
+  },
+  {
+   "tag": "draw:SKILLS",
+   "text": "3,785"
+  },
+  {
+   "tag": "draw:SKILLS",
+   "text": "32,132"
+  },
+  {
+   "tag": "draw:SKILLS",
+   "text": "32,681.6"
+  },
+  {
+   "tag": "draw:SKILLS",
+   "text": "33%"
+  },
+  {
+   "tag": "draw:SKILLS",
+   "text": "33,322"
+  },
+  {
+   "tag": "draw:SKILLS",
+   "text": "35,988"
+  },
+  {
+   "tag": "draw:SKILLS",
+   "text": "38%"
+  },
+  {
+   "tag": "draw:SKILLS",
+   "text": "38.1"
+  },
+  {
+   "tag": "draw:SKILLS",
+   "text": "38.3"
+  },
+  {
+   "tag": "draw:SKILLS",
+   "text": "39.74"
+  },
+  {
+   "tag": "draw:SKILLS",
+   "text": "4,025"
+  },
+  {
+   "tag": "draw:SKILLS",
+   "text": "40%"
+  },
+  {
+   "tag": "draw:SKILLS",
+   "text": "402.5"
+  },
+  {
+   "tag": "draw:SKILLS",
+   "text": "41%"
+  },
+  {
+   "tag": "draw:SKILLS",
+   "text": "43%"
+  },
+  {
+   "tag": "draw:SKILLS",
+   "text": "447,993.9"
+  },
+  {
+   "tag": "draw:SKILLS",
+   "text": "46.7"
+  },
+  {
+   "tag": "draw:SKILLS",
+   "text": "47.2"
+  },
+  {
+   "tag": "draw:SKILLS",
+   "text": "48%"
+  },
+  {
+   "tag": "draw:SKILLS",
+   "text": "5,332"
+  },
+  {
+   "tag": "draw:SKILLS",
+   "text": "5,434"
+  },
+  {
+   "tag": "draw:SKILLS",
+   "text": "5,880"
+  },
+  {
+   "tag": "draw:SKILLS",
+   "text": "51%"
+  },
+  {
+   "tag": "draw:SKILLS",
+   "text": "517,092.1"
+  },
+  {
+   "tag": "draw:SKILLS",
+   "text": "53,448.3"
+  },
+  {
+   "tag": "draw:SKILLS",
+   "text": "533.2"
+  },
+  {
+   "tag": "draw:SKILLS",
+   "text": "54%"
+  },
+  {
+   "tag": "draw:SKILLS",
+   "text": "56,159"
+  },
+  {
+   "tag": "draw:SKILLS",
+   "text": "58%"
+  },
+  {
+   "tag": "draw:SKILLS",
+   "text": "588"
+  },
+  {
+   "tag": "draw:SKILLS",
+   "text": "60%"
+  },
+  {
+   "tag": "draw:SKILLS",
+   "text": "64"
+  },
+  {
+   "tag": "draw:SKILLS",
+   "text": "65"
+  },
+  {
+   "tag": "draw:SKILLS",
+   "text": "67"
+  },
+  {
+   "tag": "draw:SKILLS",
+   "text": "67.3"
+  },
+  {
+   "tag": "draw:SKILLS",
+   "text": "68,779.7"
+  },
+  {
+   "tag": "draw:SKILLS",
+   "text": "69,098.2"
+  },
+  {
+   "tag": "draw:SKILLS",
+   "text": "70"
+  },
+  {
+   "tag": "draw:SKILLS",
+   "text": "71.3"
+  },
+  {
+   "tag": "draw:SKILLS",
+   "text": "72%"
+  },
+  {
+   "tag": "draw:SKILLS",
+   "text": "72.3"
+  },
+  {
+   "tag": "draw:SKILLS",
+   "text": "73%"
+  },
+  {
+   "tag": "draw:SKILLS",
+   "text": "75% (+106%)"
+  },
+  {
+   "tag": "draw:SKILLS",
+   "text": "75% (+14%)"
+  },
+  {
+   "tag": "draw:SKILLS",
+   "text": "75% (+16%)"
+  },
+  {
+   "tag": "draw:SKILLS",
+   "text": "75% (+173%)"
+  },
+  {
+   "tag": "draw:SKILLS",
+   "text": "75% (+36%)"
+  },
+  {
+   "tag": "draw:SKILLS",
+   "text": "75% (+56%)"
+  },
+  {
+   "tag": "draw:SKILLS",
+   "text": "75% (+91%)"
+  },
+  {
+   "tag": "draw:SKILLS",
+   "text": "75.7"
+  },
+  {
+   "tag": "draw:SKILLS",
+   "text": "76% (+45%)"
+  },
+  {
+   "tag": "draw:SKILLS",
+   "text": "76% (+65%)"
+  },
+  {
+   "tag": "draw:SKILLS",
+   "text": "76% (+79%)"
+  },
+  {
+   "tag": "draw:SKILLS",
+   "text": "77"
+  },
+  {
+   "tag": "draw:SKILLS",
+   "text": "78% (+68%)"
+  },
+  {
+   "tag": "draw:SKILLS",
+   "text": "78% (+76%)"
+  },
+  {
+   "tag": "draw:SKILLS",
+   "text": "78% (+93%)"
+  },
+  {
+   "tag": "draw:SKILLS",
+   "text": "8,052"
+  },
+  {
+   "tag": "draw:SKILLS",
+   "text": "80"
+  },
+  {
+   "tag": "draw:SKILLS",
+   "text": "803"
+  },
+  {
+   "tag": "draw:SKILLS",
+   "text": "81%"
+  },
+  {
+   "tag": "draw:SKILLS",
+   "text": "84"
+  },
+  {
+   "tag": "draw:SKILLS",
+   "text": "864"
+  },
+  {
+   "tag": "draw:SKILLS",
+   "text": "871"
+  },
+  {
+   "tag": "draw:SKILLS",
+   "text": "882,152"
+  },
+  {
+   "tag": "draw:SKILLS",
+   "text": "9,983"
+  },
+  {
+   "tag": "draw:SKILLS",
+   "text": "96%"
+  },
+  {
+   "tag": "draw:SKILLS",
+   "text": "995,157"
+  },
+  {
+   "tag": "draw:SKILLS",
+   "text": "stage1"
+  },
+  {
+   "tag": "draw:SKILLS",
+   "text": "stage2"
+  },
+  {
+   "tag": "draw:SKILLS",
+   "text": "stage3"
+  },
+  {
+   "tag": "draw:SKILLS",
+   "text": "stage4"
+  },
+  {
+   "tag": "draw:SKILLS",
+   "text": "미니언 테스트"
+  },
+  {
+   "tag": "draw:TREE",
+   "text": "3.29"
+  },
+  {
+   "tag": "draw:TREE",
+   "text": "81"
+  },
+  {
+   "tag": "draw:TREE",
+   "text": "90"
+  },
+  {
+   "tag": "draw:TREE",
+   "text": "Holy Relic - Main Links"
+  },
+  {
+   "tag": "draw:TREE",
+   "text": "[3.29] 1"
+  },
+  {
+   "tag": "draw:TREE",
+   "text": "+25%"
+  },
+  {
+   "tag": "draw:TREE",
+   "text": "+30%"
+  },
+  {
+   "tag": "draw:TREE",
+   "text": "0.198s"
+  },
+  {
+   "tag": "draw:TREE",
+   "text": "0.46"
+  },
+  {
+   "tag": "draw:TREE",
+   "text": "0.5"
+  },
+  {
+   "tag": "draw:TREE",
+   "text": "1%"
+  },
+  {
+   "tag": "draw:TREE",
+   "text": "1,047,662.8"
+  },
+  {
+   "tag": "draw:TREE",
+   "text": "1,193,082.7"
+  },
+  {
+   "tag": "draw:TREE",
+   "text": "1,950.6"
+  },
+  {
+   "tag": "draw:TREE",
+   "text": "10,209"
+  },
+  {
+   "tag": "draw:TREE",
+   "text": "10,299"
+  },
+  {
+   "tag": "draw:TREE",
+   "text": "10,443"
+  },
+  {
+   "tag": "draw:TREE",
+   "text": "100"
+  },
+  {
+   "tag": "draw:TREE",
+   "text": "100 / 122   8 / 8"
+  },
+  {
+   "tag": "draw:TREE",
+   "text": "102%"
+  },
+  {
+   "tag": "draw:TREE",
+   "text": "109 / 122   8 / 8"
+  },
+  {
+   "tag": "draw:TREE",
+   "text": "11,393.5"
+  },
+  {
+   "tag": "draw:TREE",
+   "text": "110%"
+  },
+  {
+   "tag": "draw:TREE",
+   "text": "111"
+  },
+  {
+   "tag": "draw:TREE",
+   "text": "113,005"
+  },
+  {
+   "tag": "draw:TREE",
+   "text": "114"
+  },
+  {
+   "tag": "draw:TREE",
+   "text": "12,820"
+  },
+  {
+   "tag": "draw:TREE",
+   "text": "124"
+  },
+  {
+   "tag": "draw:TREE",
+   "text": "126"
+  },
+  {
+   "tag": "draw:TREE",
+   "text": "13,428"
+  },
+  {
+   "tag": "draw:TREE",
+   "text": "135.31"
+  },
+  {
+   "tag": "draw:TREE",
+   "text": "137"
+  },
+  {
+   "tag": "draw:TREE",
+   "text": "137.43"
+  },
+  {
+   "tag": "draw:TREE",
+   "text": "138,822.4"
+  },
+  {
+   "tag": "draw:TREE",
+   "text": "141.66"
+  },
+  {
+   "tag": "draw:TREE",
+   "text": "145,419.9"
+  },
+  {
+   "tag": "draw:TREE",
+   "text": "15,591.3"
+  },
+  {
+   "tag": "draw:TREE",
+   "text": "15,822"
+  },
+  {
+   "tag": "draw:TREE",
+   "text": "150%"
+  },
+  {
+   "tag": "draw:TREE",
+   "text": "160"
+  },
+  {
+   "tag": "draw:TREE",
+   "text": "162.8"
+  },
+  {
+   "tag": "draw:TREE",
+   "text": "172"
+  },
+  {
+   "tag": "draw:TREE",
+   "text": "173"
+  },
+  {
+   "tag": "draw:TREE",
+   "text": "174"
+  },
+  {
+   "tag": "draw:TREE",
+   "text": "184%"
+  },
+  {
+   "tag": "draw:TREE",
+   "text": "19%"
+  },
+  {
+   "tag": "draw:TREE",
+   "text": "198%"
+  },
+  {
+   "tag": "draw:TREE",
+   "text": "199%"
+  },
+  {
+   "tag": "draw:TREE",
+   "text": "1m"
+  },
+  {
+   "tag": "draw:TREE",
+   "text": "2"
+  },
+  {
+   "tag": "draw:TREE",
+   "text": "2,003,744.2"
+  },
+  {
+   "tag": "draw:TREE",
+   "text": "2,247.2"
+  },
+  {
+   "tag": "draw:TREE",
+   "text": "2,297,254.4"
+  },
+  {
+   "tag": "draw:TREE",
+   "text": "2,433"
+  },
+  {
+   "tag": "draw:TREE",
+   "text": "2.013s"
+  },
+  {
+   "tag": "draw:TREE",
+   "text": "2.11"
+  },
+  {
+   "tag": "draw:TREE",
+   "text": "202"
+  },
+  {
+   "tag": "draw:TREE",
+   "text": "21"
+  },
+  {
+   "tag": "draw:TREE",
+   "text": "212"
+  },
+  {
+   "tag": "draw:TREE",
+   "text": "215"
+  },
+  {
+   "tag": "draw:TREE",
+   "text": "22"
+  },
+  {
+   "tag": "draw:TREE",
+   "text": "22,744"
+  },
+  {
+   "tag": "draw:TREE",
+   "text": "227.4"
+  },
+  {
+   "tag": "draw:TREE",
+   "text": "239.5"
+  },
+  {
+   "tag": "draw:TREE",
+   "text": "24,976.5"
+  },
+  {
+   "tag": "draw:TREE",
+   "text": "243.3"
+  },
+  {
+   "tag": "draw:TREE",
+   "text": "25"
+  },
+  {
+   "tag": "draw:TREE",
+   "text": "25%"
+  },
+  {
+   "tag": "draw:TREE",
+   "text": "28%"
+  },
+  {
+   "tag": "draw:TREE",
+   "text": "293,510.2"
+  },
+  {
+   "tag": "draw:TREE",
+   "text": "3,367"
+  },
+  {
+   "tag": "draw:TREE",
+   "text": "3,563"
+  },
+  {
+   "tag": "draw:TREE",
+   "text": "3,616"
+  },
+  {
+   "tag": "draw:TREE",
+   "text": "3,785"
+  },
+  {
+   "tag": "draw:TREE",
+   "text": "32,132"
+  },
+  {
+   "tag": "draw:TREE",
+   "text": "32,681.6"
+  },
+  {
+   "tag": "draw:TREE",
+   "text": "33%"
+  },
+  {
+   "tag": "draw:TREE",
+   "text": "33,322"
+  },
+  {
+   "tag": "draw:TREE",
+   "text": "35,988"
+  },
+  {
+   "tag": "draw:TREE",
+   "text": "38%"
+  },
+  {
+   "tag": "draw:TREE",
+   "text": "38.1"
+  },
+  {
+   "tag": "draw:TREE",
+   "text": "38.3"
+  },
+  {
+   "tag": "draw:TREE",
+   "text": "39.74"
+  },
+  {
+   "tag": "draw:TREE",
+   "text": "4,025"
+  },
+  {
+   "tag": "draw:TREE",
+   "text": "40%"
+  },
+  {
+   "tag": "draw:TREE",
+   "text": "402.5"
+  },
+  {
+   "tag": "draw:TREE",
+   "text": "41%"
+  },
+  {
+   "tag": "draw:TREE",
+   "text": "43%"
+  },
+  {
+   "tag": "draw:TREE",
+   "text": "447,993.9"
+  },
+  {
+   "tag": "draw:TREE",
+   "text": "46.7"
+  },
+  {
+   "tag": "draw:TREE",
+   "text": "47.2"
+  },
+  {
+   "tag": "draw:TREE",
+   "text": "48%"
+  },
+  {
+   "tag": "draw:TREE",
+   "text": "5,332"
+  },
+  {
+   "tag": "draw:TREE",
+   "text": "5,434"
+  },
+  {
+   "tag": "draw:TREE",
+   "text": "5,880"
+  },
+  {
+   "tag": "draw:TREE",
+   "text": "51%"
+  },
+  {
+   "tag": "draw:TREE",
+   "text": "517,092.1"
+  },
+  {
+   "tag": "draw:TREE",
+   "text": "53,448.3"
+  },
+  {
+   "tag": "draw:TREE",
+   "text": "533.2"
+  },
+  {
+   "tag": "draw:TREE",
+   "text": "54%"
+  },
+  {
+   "tag": "draw:TREE",
+   "text": "56,159"
+  },
+  {
+   "tag": "draw:TREE",
+   "text": "58%"
+  },
+  {
+   "tag": "draw:TREE",
+   "text": "588"
+  },
+  {
+   "tag": "draw:TREE",
+   "text": "60%"
+  },
+  {
+   "tag": "draw:TREE",
+   "text": "64"
+  },
+  {
+   "tag": "draw:TREE",
+   "text": "65"
+  },
+  {
+   "tag": "draw:TREE",
+   "text": "67"
+  },
+  {
+   "tag": "draw:TREE",
+   "text": "67.3"
+  },
+  {
+   "tag": "draw:TREE",
+   "text": "68,779.7"
+  },
+  {
+   "tag": "draw:TREE",
+   "text": "69,098.2"
+  },
+  {
+   "tag": "draw:TREE",
+   "text": "70"
+  },
+  {
+   "tag": "draw:TREE",
+   "text": "71.3"
+  },
+  {
+   "tag": "draw:TREE",
+   "text": "72%"
+  },
+  {
+   "tag": "draw:TREE",
+   "text": "72.3"
+  },
+  {
+   "tag": "draw:TREE",
+   "text": "73%"
+  },
+  {
+   "tag": "draw:TREE",
+   "text": "75% (+106%)"
+  },
+  {
+   "tag": "draw:TREE",
+   "text": "75% (+14%)"
+  },
+  {
+   "tag": "draw:TREE",
+   "text": "75% (+16%)"
+  },
+  {
+   "tag": "draw:TREE",
+   "text": "75% (+173%)"
+  },
+  {
+   "tag": "draw:TREE",
+   "text": "75% (+36%)"
+  },
+  {
+   "tag": "draw:TREE",
+   "text": "75% (+56%)"
+  },
+  {
+   "tag": "draw:TREE",
+   "text": "75% (+91%)"
+  },
+  {
+   "tag": "draw:TREE",
+   "text": "75.7"
+  },
+  {
+   "tag": "draw:TREE",
+   "text": "76% (+45%)"
+  },
+  {
+   "tag": "draw:TREE",
+   "text": "76% (+65%)"
+  },
+  {
+   "tag": "draw:TREE",
+   "text": "76% (+79%)"
+  },
+  {
+   "tag": "draw:TREE",
+   "text": "77"
+  },
+  {
+   "tag": "draw:TREE",
+   "text": "78% (+68%)"
+  },
+  {
+   "tag": "draw:TREE",
+   "text": "78% (+76%)"
+  },
+  {
+   "tag": "draw:TREE",
+   "text": "78% (+93%)"
+  },
+  {
+   "tag": "draw:TREE",
+   "text": "8,052"
+  },
+  {
+   "tag": "draw:TREE",
+   "text": "80"
+  },
+  {
+   "tag": "draw:TREE",
+   "text": "803"
+  },
+  {
+   "tag": "draw:TREE",
+   "text": "81%"
+  },
+  {
+   "tag": "draw:TREE",
+   "text": "84"
+  },
+  {
+   "tag": "draw:TREE",
+   "text": "864"
+  },
+  {
+   "tag": "draw:TREE",
+   "text": "871"
+  },
+  {
+   "tag": "draw:TREE",
+   "text": "882,152"
+  },
+  {
+   "tag": "draw:TREE",
+   "text": "9,983"
+  },
+  {
+   "tag": "draw:TREE",
+   "text": "96%"
+  },
+  {
+   "tag": "draw:TREE",
+   "text": "995,157"
   },
   {
    "tag": "dropdown",
@@ -731,6 +6708,10 @@
   },
   {
    "tag": "dropdown",
+   "text": "Holy Relic - Main Links"
+  },
+  {
+   "tag": "dropdown",
    "text": "Incursion"
   },
   {
@@ -862,6 +6843,10 @@
    "text": "stage4"
   },
   {
+   "tag": "dropdown",
+   "text": "미니언 테스트"
+  },
+  {
    "tag": "gem",
    "text": "Swiftness for 1.5 seconds"
   },
@@ -879,6 +6864,10 @@
   },
   {
    "tag": "gem",
+   "text": "Golems grant 31 to 46 additional Physical Damage for Non-Golem Minions"
+  },
+  {
+   "tag": "gem",
    "text": "When you reach 5 Momentum, lose all Momentum and gain"
   },
   {
@@ -888,50 +6877,6 @@
   {
    "tag": "gem",
    "text": "Gain Arcane Surge after Spending a total of 400 Mana on"
-  },
-  {
-   "tag": "item",
-   "text": "(replacing Mark of Submission, Unset Ring)"
-  },
-  {
-   "tag": "item",
-   "text": "(replacing Doom Loop, Iolite Ring)"
-  },
-  {
-   "tag": "item",
-   "text": "Activating this flask will give you:"
-  },
-  {
-   "tag": "item",
-   "text": "Charges generated: 1.00 per second"
-  },
-  {
-   "tag": "item",
-   "text": "-41 Strength Required"
-  },
-  {
-   "tag": "item",
-   "text": "Armour: 2094"
-  },
-  {
-   "tag": "item",
-   "text": "Armour: 2294"
-  },
-  {
-   "tag": "item",
-   "text": "Armour: 2343"
-  },
-  {
-   "tag": "item",
-   "text": "Armour: 2393"
-  },
-  {
-   "tag": "item",
-   "text": "Armour: 283"
-  },
-  {
-   "tag": "item",
-   "text": "Armour: 491"
   },
   {
    "tag": "item",
@@ -1048,38 +6993,6 @@
   {
    "tag": "node",
    "text": "Can support Strength threshold jewels"
-  },
-  {
-   "tag": "node",
-   "text": "+0.1m AoE Radius"
-  },
-  {
-   "tag": "node",
-   "text": "+0.2m AoE Radius"
-  },
-  {
-   "tag": "node",
-   "text": "+0.4% Effective Crit Chance"
-  },
-  {
-   "tag": "node",
-   "text": "+0.99% Effective Crit Chance"
-  },
-  {
-   "tag": "node",
-   "text": "+345.5 Life Leech/On Hit Rate"
-  },
-  {
-   "tag": "node",
-   "text": "+564.6 Life Leech/On Hit Rate"
-  },
-  {
-   "tag": "node",
-   "text": "+712.6 Life Leech/On Hit Rate"
-  },
-  {
-   "tag": "node",
-   "text": "+723.2 Life Leech/On Hit Rate"
   },
   {
    "tag": "node",
@@ -1508,14 +7421,6 @@
   {
    "tag": "node",
    "text": "of your Link Skill Buffs on your Mercenary (Not supported in PoB yet)"
-  },
-  {
-   "tag": "node",
-   "text": "Death Offering"
-  },
-  {
-   "tag": "node",
-   "text": "Precursor's Release"
   },
   {
    "tag": "node",

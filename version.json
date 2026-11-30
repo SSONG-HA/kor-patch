@@ -1,15 +1,15 @@
 {
-  "version": "2.0.4",
+  "version": "2.0.5",
   "season": "3.30",
-  "pob": "2.68.1",
+  "pob": "2.69.0",
   "games": {
     "poe1": {
-      "version": "2.0.4",
+      "version": "2.0.5",
       "season": "3.30",
-      "pob": "2.68.1"
+      "pob": "2.69.0"
     },
     "poe2": {
-      "version": "2.0.4",
+      "version": "2.0.5",
       "season": "0.5",
       "pob": "0.23.1"
     }

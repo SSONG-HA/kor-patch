@@ -50,7 +50,7 @@ do
 end
 
 local KR = {
-	version = "2.0.4",
+	version = "2.0.5",
 	enabled = true,
 	stats = { draw = 0, korean = 0, miss = 0 },
 }
@@ -94,8 +94,9 @@ local ok, err = pcall(function()
 		return text:sub(1, i - 1), text:sub(i)
 	end
 
-
 	--- 문자열을 색상 코드와 글자 조각으로 나눕니다.
+	-- (소켓 그룹 목록 행처럼 "이름^xRRGGBB (Active)^xRRGGBB (FullDPS) ^7색" 처럼
+	--  색상 코드가 중간중간에 붙은 줄을 조각별로 번역하기 위해 씁니다)
 	local function colorSegments(s)
 		local out, buf, i, n = {}, {}, 1, #s
 		local function flush()
@@ -125,12 +126,45 @@ local ok, err = pcall(function()
 		return out
 	end
 
+	--- 색상 코드와 홈 색 구분자("-") 만으로 이루어진 구간인지 확인합니다.
+	-- (소켓 그룹 목록 오른쪽의 "^x7070FFB^7-^x70FF70G" 같은 홈 색 표시)
+	local function isColorRun(s)
+		local i, n = 1, #s
+		local hasGem = false
+		while i <= n do
+			local j = draw.readEscape(s, i, n)
+			if j then
+				i = j
+			else
+				local c = s:sub(i, i)
+				if c == "-" or c == " " then
+					i = i + 1
+				elseif c:find("[RGBW]") then
+					hasGem = true
+					i = i + 1
+				else
+					return false
+				end
+			end
+		end
+		return hasGem
+	end
+
 	-- 소켓 그룹 목록 행에 붙는 꼬리표 (PoB: SkillListControl:GetRowValue)
 	local ROW_SUFFIX = {
 		[" (Active)"] = " (활성)",
 		[" (Disabled)"] = " (비활성)",
 		[" (Forced Active)"] = " (강제 활성)",
 		[" (FullDPS)"] = " (전체 DPS)",
+		[" (Current)"] = " (현재)",
+	}
+	-- 긴 꼬리표부터 찾아야 " (Forced Active)" 가 " (Active)" 로 잘리지 않습니다
+	local ROW_SUFFIX_ORDER = { " (Forced Active)", " (Disabled)", " (FullDPS)", " (Current)", " (Active)" }
+
+	-- 스탯 값 옆 괄호 표시 (Modules/BuildDisplayStats.lua 의 suffix)
+	local PLAYER_TAG = {
+		Guard = "수호",
+		Immune = "면역",
 	}
 
 	local translate
@@ -144,19 +178,78 @@ local ok, err = pcall(function()
 		return t, ""
 	end
 
+	--- 이름 하나를 번역합니다. 소켓 수 표시("6L ", "3S ")가 앞에 붙어 있어도 떼고 조회합니다.
+	-- (사용자 PoB 는 소켓 그룹 이름 앞에 "6L Holy Relic - Main Links" 처럼 홈 수를 붙여 그립니다)
+	local function translateName(s)
+		local r = translate(s)
+		if r then return r end
+		local count, rest = s:match("^(%d+%s*[LS])%s+(.+)$")
+		if count and rest ~= "" then
+			r = translate(rest)
+			if r then return count .. " " .. r end
+		end
+		-- 사용자가 적은 소켓 그룹 이름이라도 "신성한 유물 - 메인 링크" 처럼
+		-- 아는 말로 이루어져 있으면 조각별로 번역합니다.
+		for _, sep in ipairs({ " - ", ", " }) do
+			if s:find(sep, 1, true) then
+				local parts, hit = {}, false
+				local pos = 1
+				local okAll = true
+				while true do
+					local i = s:find(sep, pos, true)
+					local piece = s:sub(pos, (i and i - 1) or #s)
+					local t = translate(piece)
+					if t then hit = true; parts[#parts + 1] = t
+					else parts[#parts + 1] = piece end
+					if not i then break end
+					pos = i + #sep
+				end
+				if hit and okAll then return table.concat(parts, sep) end
+			end
+		end
+		return nil
+	end
+
+	--- 꼬리표(" (Active)", " (FullDPS)")를 모두 번역합니다 -> (본문, 번역된 꼬리표)
+	local function takeRowSuffixes(t)
+		local suffix = ""
+		local changed = false
+		while true do
+			local head, suf = t:match("^(.-)( %([%a][%w%s]*%))$")
+			if not (head and ROW_SUFFIX[suf]) then break end
+			suffix = ROW_SUFFIX[suf] .. suffix
+			t = head
+			changed = true
+		end
+		return t, suffix, changed
+	end
+
 	--- 이름 목록 + 꼬리표("A, B (Active)")를 번역합니다. 조각이 모두 사전에 있을 때만.
 	local function translateLabel(t)
-		local head, suf = t:match("^(.-)( %([%a][%w%s]*%))$")
-		if head and ROW_SUFFIX[suf] then
-			if head == "" then return ROW_SUFFIX[suf] end
+		local head, suffix, changed = takeRowSuffixes(t)
+		if changed then
+			if head == "" then return suffix end
 			local body, code = stripTailCode(head)
-			local r = translate(body)
-			if r then return r .. code .. ROW_SUFFIX[suf] end
+			local r = translateName(body)
+			if r then return r .. code .. suffix end
 			return nil
 		end
 		local body, code = stripTailCode(t)
-		local r = translate(body)
+		local r = translateName(body)
 		if r then return r .. code end
+		return nil
+	end
+
+	--- 한 줄을 번역합니다. 앞 색상 코드는 떼고 조회하고, 번역되면 색상 코드를 되붙입니다.
+	-- (여러 줄 라벨의 "^7Usage Tips:" 처럼 색상 코드가 줄마다 붙는 경우를 잡습니다)
+	local function translateLine(line)
+		local r = translate(line)
+		if r then return r end
+		local prefix, body = splitPrefix(line)
+		if prefix ~= "" then
+			local inner = translate(body)
+			if inner then return prefix .. inner end
+		end
 		return nil
 	end
 
@@ -167,7 +260,7 @@ local ok, err = pcall(function()
 			while true do
 				local i = text:find("\n", pos, true)
 				local line = text:sub(pos, (i and i - 1) or #text)
-				local r = translate(line)
+				local r = translateLine(line)
 				if r then hit = true; parts[#parts + 1] = r else parts[#parts + 1] = line end
 				if not i then break end
 				pos = i + 1
@@ -193,6 +286,14 @@ local ok, err = pcall(function()
 		if category then return "분류: " .. category end
 		local t = exact[text]
 		if t then return t end
+		-- 앞에 공백이 붙은 이름 (" Leap Slam", 스킬 이름 줄)
+		local lead = text:match("^%s+(.+)$")
+		if lead then
+			t = exact[lead]
+			if t then return " " .. t end
+			local r2 = translate(lead)
+			if r2 then return " " .. r2 end
+		end
 		-- PoB 데이터에는 끝에 공백이 붙은 이름이 있다 ("Mana ", "Shattered Piercing ")
 		local trimmed = text:gsub("%s+$", "")
 		if trimmed ~= text then
@@ -205,7 +306,7 @@ local ok, err = pcall(function()
 			if #nums == 0 then return tpl end
 			return fill(tpl, nums)
 		end
-		-- "스킬A, 스킬B" · 젬 태그 줄("Attack, Projectile") 형태:
+		-- "스킬A, 스킬B" · 젬 태그 줄("Lightning, Spell, AoE") 형태:
 		-- 조각이 모두 번역되면 이어붙임. (조각 앞에 붙은 색상 코드는 떼고 조회한다)
 		if text:find(", ", 1, true) then
 			local parts, allHit = {}, true
@@ -253,7 +354,6 @@ local ok, err = pcall(function()
 				return table.concat(parts, " / ")
 			end
 		end
-
 		-- "Sockets: W=W=W" 형태: 홈 색 표시는 그대로 두고 머리말만 번역
 		local socks = text:match("^Sockets: ([BGRWA= ]+)$")
 		if socks then return "홈: " .. socks end
@@ -283,19 +383,40 @@ local ok, err = pcall(function()
 		end
 
 		-- 소켓 그룹 목록의 한 줄: "이름목록 <색>(Active)<색>(FullDPS) ^7<홈 색 표시>"
+		-- 왼쪽 목록에는 젬 이름이 영어 그대로 남아 있었습니다 (v2.0.3 제보).
+		-- 꼬리의 홈 색 표시는 색상 코드와 [RGBW-] 만으로 이루어진 구간입니다.
 		do
-			local core, run = text:match("^(.*) (%^7%^x%x%x%x%x%x%x[RGBW].*)$")
-			if core and run:gsub("%^7%-?%^x%x%x%x%x%x%x[RGBW]", "") == "" then
-				local parts, hit = {}, false
-				for _, seg in ipairs(colorSegments(core)) do
-					if seg.code then
-						parts[#parts + 1] = seg.code
-					else
-						local r = translateLabel(seg.text)
-						if r then hit = true; parts[#parts + 1] = r else parts[#parts + 1] = seg.text end
+			local pos = 1
+			while true do
+				local i = text:find(" ^7", pos, true)
+				if not i then break end
+				local tail = text:sub(i + 3)
+				if tail:find("[RGBW]") and isColorRun(tail) then
+					local core = text:sub(1, i - 1)
+					local parts, hit = {}, false
+					for _, seg in ipairs(colorSegments(core)) do
+						if seg.code then
+							parts[#parts + 1] = seg.code
+						else
+							local r = translateLabel(seg.text)
+							if r then
+								hit = true
+								parts[#parts + 1] = r
+							else
+								-- 사용자 지정 라벨처럼 사전에 없는 이름이어도 꼬리표는 번역합니다
+								local s2, suf, changed = takeRowSuffixes(seg.text)
+								if changed then
+									hit = true
+									parts[#parts + 1] = s2 .. suf
+								else
+									parts[#parts + 1] = seg.text
+								end
+							end
+						end
 					end
+					if hit then return table.concat(parts) .. " ^7" .. tail end
 				end
-				if hit then return table.concat(parts) .. " " .. run end
+				pos = i + 1
 			end
 		end
 
@@ -308,20 +429,72 @@ local ok, err = pcall(function()
 			end
 		end
 
-		-- 목록 이름 + 꼬리표가 색상 코드와 함께 붙은 줄 (홈 색 표시가 없는 줄)
+		-- 목록 이름 + 꼬리표가 붙은 줄 (홈 색 표시가 없는 줄)
 		do
-			for suf, ko in pairs(ROW_SUFFIX) do
+			for _, suf in ipairs(ROW_SUFFIX_ORDER) do
 				if #text > #suf and text:sub(-#suf) == suf then
-					local h = translateLabel(text:sub(1, #text - #suf))
-					if h then return h .. ko end
+					local h, suffix, changed = takeRowSuffixes(text)
+					if changed then
+						local hp, hb = splitPrefix(h)
+						local body, code = stripTailCode(hb)
+						local r = (body ~= "" and translateName(body)) or nil
+						if r then return hp .. r .. code .. suffix end
+						-- 이름은 사전에 없어도 꼬리표는 번역합니다 (사용자 지정 라벨)
+						if h ~= "" then return h .. suffix end
+					end
 				end
 			end
 		end
 
-		-- "스킬이름 B-G-R" 형태: 앞쪽 이름만 번역
+		-- 사이드바 스탯 줄: 라벨 뒤에 콜론이 붙은 형태("Average Damage:", "Minion:")
+		-- PoB 는 labelColor..label..":" 로 그리므로 콜론까지 한 문자열입니다.
+		do
+			local body = text:match("^(.-):$")
+			if body and body ~= "" and not body:find("[%^\n]") then
+				local r = translateName(body)
+				if r then return r .. ":" end
+			end
+		end
+
+		-- 주 스킬 안내줄: "Summon Holy Relic's attack Trigger", "X's Trigger", "X Trigger"
+		do
+			local name = text:match("^(.-)'s attack Trigger$")
+			if name then
+				local t = translate(name)
+				if t then return t .. "의 공격 트리거" end
+			else
+				name = text:match("^(.-)'s Trigger$")
+				if name then
+					local t = translate(name)
+					if t then return t .. "의 트리거" end
+				end
+			end
+			local head3 = text:match("^(.-) Trigger$")
+			if head3 and head3 ~= "" then
+				local t = translate(head3)
+				if t then return t .. " 트리거" end
+			end
+		end
+
+		-- 소켓 수 표시가 붙은 이름: "6L Holy Relic - Main Links", "3S Trigger Weapon"
+		do
+			local count, rest = text:match("^(%d+%s*[LS])%s+(.+)$")
+			if count then
+				local r = translateName(rest)
+				if r then return count .. " " .. r end
+			end
+		end
+
+		-- 상단 빌드 이름 줄: "Current build:  이름"
+		do
+			local rest = text:match("^Current build:%s*(.*)$")
+			if rest then return "현재 빌드: " .. rest end
+		end
+
+		-- "스킬이름 B-G-R" 형태: 앞쪽 이름만 번역 (소켓 수 표시가 붙어 있어도)
 		local head2, cols = text:match("^(.-) ([BGRW%-]+)$")
 		if head2 and cols then
-			local hh = exact[head2]
+			local hh = translateName(head2)
 			if hh then return hh .. " " .. cols end
 		end
 		-- "이름 (태그) ..." 형태: 앞쪽 이름만 번역
@@ -329,6 +502,40 @@ local ok, err = pcall(function()
 		if head and rest then
 			local hh = exact[head]
 			if hh then return hh .. " (" .. rest end
+		end
+
+		-- 계산 탭의 숫자 범위: "110,510 to 165,753"
+		do
+			local a, b = text:match("^(%d[%d,%.]*) to (%d[%d,%.]*)$")
+			if a and b then return a .. " ~ " .. b end
+		end
+
+		-- 스탯 값 뒤 괄호 꼬리표: "39,664 (Guard)" · "12,345 (Immune)"
+		do
+			local body, tag = text:match("^(.*)%s%((%a+)%)$")
+			if body and PLAYER_TAG[tag] then
+				local b = translate(body)
+				return (b or body) .. " (" .. PLAYER_TAG[tag] .. ")"
+			end
+		end
+
+		-- 스킬 이름 + 부위: "Carrion Golem: Combo Attack" · "Holy Relic: Nova"
+		do
+			local name, part = text:match("^(.-): (.+)$")
+			if name and part then
+				local n2, p2 = translate(name), translate(part)
+				if n2 and p2 then return n2 .. ": " .. p2 end
+				if n2 then return n2 .. (": ") .. part end
+			end
+		end
+
+		-- 아이템 교체 안내: "(replacing Doom Loop, Iolite Ring)"
+		do
+			local body = text:match("^%(replacing (.+)%)$")
+			if body then
+				local a = translate(body)
+				return "(교체: " .. (a or body) .. ")"
+			end
 		end
 		return nil
 	end
@@ -355,6 +562,9 @@ local ok, err = pcall(function()
 				-- ("^x6F9A98      Attack"). 공백을 하나로 줄여 다시 찾는다.
 				local compact = plain:gsub("%s+", " "):gsub("^ ", ""):gsub(" $", "")
 				if compact ~= plain then res = translate(compact) end
+			end
+			if res and prefix == "" and body then
+				-- 문자열 중간 색상은 색상 정보 없이 번역문만 사용
 			end
 		end
 		if res then
@@ -464,15 +674,82 @@ local ok, err = pcall(function()
 		end
 	end
 
+	--- 버튼 글자가 버튼 폭을 넘으면 글자를 줄여 그립니다.
+	-- 한글 라벨은 영문보다 넓어서 PoB 가 잡아 둔 버튼 폭을 넘기 쉽습니다
+	-- (예: "Save As" -> "다른 이름으로 저장" 이 옆 버튼을 침범).
+	-- 버튼 종류(상단 바·탭·각 탭의 버튼)를 가리지 않고 한 곳에서 처리합니다.
+	local function installButtonFit()
+		local okClass, classOrErr = pcall(function()
+			-- PoB 2.x: Classes/Common.lua 의 공용 클래스 표에 등록됩니다.
+			local c = _G.common and _G.common.classes and _G.common.classes["ButtonControl"]
+			if c then return c end
+			if type(_G.getClass) == "function" then return _G.getClass("ButtonControl") end
+			error("no ButtonControl class")
+		end)
+		if not okClass or type(classOrErr) ~= "table" or type(classOrErr.Draw) ~= "function" then
+			return false
+		end
+		local ButtonClass = classOrErr
+		if ButtonClass.__krFit then return true end
+		ButtonClass.__krFit = true
+		local origDraw = ButtonClass.Draw
+		local widthCache = {}
+		local function widthOf(text, height)
+			local key = height .. "\1" .. text
+			local w = widthCache[key]
+			if not w then
+				w = draw.width(text, height, "VAR", origDrawStringWidth)
+				widthCache[key] = w
+			end
+			return w
+		end
+		ButtonClass.Draw = function(self, viewPort)
+			local okLabel, label = pcall(function() return self:GetProperty("label") end)
+			local baseOver = self.overSizeText
+			local text
+			if okLabel and type(label) == "string" and #label > 0
+				and label ~= "+" and label ~= "-" and label ~= "x" then
+				text = translateEx(label) or label
+			end
+			if text and hasHangul(text) then
+				local okSize, w, h = pcall(function()
+					local cw, ch = self:GetSize()
+					return cw, ch
+				end)
+				if okSize and type(w) == "number" and type(h) == "number" and w > 0 and h > 6 then
+					local need = widthOf(text, h - 4)
+					if need > w - 4 then
+						local extra = 0
+						for _ = 1, 6 do
+							extra = extra + 1
+							local size = h - 4 - extra * 2
+							if size < 8 then break end
+							if widthOf(text, size) <= w - 4 then break end
+						end
+						self.overSizeText = (baseOver or 0) - extra
+					end
+				end
+			end
+			local ret = origDraw(self, viewPort)
+			self.overSizeText = baseOver
+			return ret
+		end
+		KR.buttonFit = true
+		return true
+	end
+
 	local baseDraw = DrawString
 	function DrawString(x, y, align, height, fontName, text)
 		if not KR.keyHooked then installKeyHook() end
+		if not KR.buttonFit then pcall(installButtonFit) end
 		return baseDraw(x, y, align, height, fontName, text)
 	end
 	KR.draw = baseDraw
 
 	font.init()
 	installKeyHook()
+	pcall(installButtonFit)
+	KR.installButtonFit = installButtonFit
 	KR.ready = true
 	local nExact, nTpl = 0, 0
 	for _ in pairs(exact) do nExact = nExact + 1 end

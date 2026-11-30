@@ -12,5 +12,16 @@
  "Soul Gain Prevention: 8 sec": "영혼 획득 방지: %1초",
  "Limited to Level 30": "레벨 %1 제한",
  "Active Skill #1:": "활성 스킬 %1:",
- "Active Skill #1's Main Minion Skill:": "활성 스킬 %1의 주 소환수 스킬:"
+ "Active Skill #1's Main Minion Skill:": "활성 스킬 %1의 주 소환수 스킬:",
+ "1 Warnings": "경고 %1개",
+ "Charges generated: 1.00 per second": "충전 생성: 초당 %1",
+ "Armour: 2094": "방어도: %1",
+ "+0.033s Skill Cooldown": "+%1초 스킬 재사용 대기시간",
+ "+0.1m AoE Radius": "+%1m 효과 범위 반경",
+ "# of Nearby Non-Golem Minions:": "주변 비골렘 소환수 수:",
+ "1 Mirage Archer active skill found": "환영 궁수 활성 스킬 %1개 발견",
+ "1 total DoT": "%1 총 지속 피해",
+ "1 Average Damage": "%1 평균 피해",
+ "100% of Cold and Lightning Damage from Hits taken as Fire Damage": "피격 시 냉기 및 번개 피해의 %1%를 화염 피해로 받음",
+ "Cursed enemies have -32% to Chaos Resistance": "저주받은 적의 카오스 저항 -%1%"
 }

@@ -41,6 +41,25 @@ local function rec(text, tag)
   seen[key] = true
   out[#out+1] = { tag = tag, text = text, hit = kr and true or false }
 end
+-- 실제 화면에 그려지는 모든 문자열을 가로챕니다 (DrawString 에 들어간 그대로)
+local drawRec, drawSeen = {}, {}
+local origDrawString = DrawString
+local currentMode = "screen"
+local function hookDraw()
+  DrawString = function(x, y, align, height, fontName, text)
+    if type(text) == "number" then text = tostring(text) end
+    if type(text) == "string" and #text > 0 then
+      local kr = KR.translate and KR.translate(text)
+      local key = currentMode .. "\1" .. text
+      if not drawSeen[key] then
+        drawSeen[key] = true
+        drawRec[#drawRec+1] = { tag = "draw:" .. currentMode, text = text, hit = kr and true or false }
+      end
+    end
+    return origDrawString(x, y, align, height, fontName, text)
+  end
+end
+hookDraw()
 local function scan(t, tag)
   if not t then return end
   for _, l in ipairs(t.lines or {}) do if l.text then rec(l.text, tag) end end
@@ -50,9 +69,18 @@ local build = build
 local tt = new("Tooltip"):Tooltip()
 for _, mode in ipairs({"ITEMS","SKILLS","TREE","CALCS","CONFIG","PARTY","COMPARE","NOTES"}) do
   build.viewMode = mode
+  currentMode = mode
   runCallback("OnFrame")
   for _, tip in ipairs(tooltips or {}) do scan(tip, "screen") end
 end
+-- 사이드바 스탯 목록도 화면에 그려지는 문자열이라 함께 모읍니다
+for _, it in ipairs(build.controls.statBox.list or {}) do
+  if type(it) == "table" then
+    if type(it[1]) == "string" then rec(it[1], "draw:stats") end
+    if type(it.lhsString) == "string" then rec(it.lhsString, "draw:stats") end
+  end
+end
+for _, item in ipairs(drawRec) do out[#out+1] = item end
 for _, node in pairs(build.spec.tree.nodes) do
   tt:Clear()
   pcall(function() build.treeTab.viewer:AddNodeTooltip(tt, node, build) end)
@@ -199,12 +227,26 @@ def main() -> int:
 
     total = sum(tags.values())
     hit_total = sum(hits.values())
+    # 영문 단어가 들어 있는 문자열만 번역 대상으로 본 실제 번역률
+    # ("173" · "75% (+173%)" 같은 숫자 전용 문자열은 번역할 것이 없다)
+    word_rows = [r for r in rows if re.search(r"[A-Za-z]{2,}", COLOR_RE.sub("", r["text"]))]
+    word_hit = [r for r in word_rows if r["hit"]]
+    word_tags = collections.Counter(r["tag"] for r in word_rows)
+    word_hits = collections.Counter(r["tag"] for r in word_hit)
+    word_by_area = {}
+    for tag, n in word_tags.most_common():
+        word_by_area[tag] = {"total": n, "hit": word_hits[tag],
+                             "rate": round(100.0 * word_hits[tag] / n, 1)}
     report = {
         "builds": [os.path.basename(b) for b in builds],
         "strings": total,
         "hit": hit_total,
         "miss": total - hit_total,
         "rate": round(100.0 * hit_total / max(1, total), 1),
+        "word_strings": len(word_rows),
+        "word_hit": len(word_hit),
+        "word_rate": round(100.0 * len(word_hit) / max(1, len(word_rows)), 1),
+        "word_by_area": word_by_area,
         "by_area": by_area,
         "reasons": dict(reasons),
         "top_missing": [{"tag": t, "text": s} for (t, s), _ in top.most_common(60)],
@@ -219,6 +261,10 @@ def main() -> int:
     for tag, v in by_area.items():
         print("  %-14s %5d/%5d (%5.1f%%)" % (tag, v["hit"], v["total"], v["rate"]))
     print("  전체           %5d/%5d (%5.1f%%)" % (hit_total, total, report["rate"]))
+    print("\n[영문이 든 문자열 기준 번역률]")
+    for tag, v in word_by_area.items():
+        print("  %-14s %5d/%5d (%5.1f%%)" % (tag, v["hit"], v["total"], v["rate"]))
+    print("  전체           %5d/%5d (%5.1f%%)" % (len(word_hit), len(word_rows), report["word_rate"]))
     print("\n[미번역 사유]")
     for why, n in reasons.most_common():
         print("  %-26s %4d" % (why, n))
