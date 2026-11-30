@@ -1,32 +1,32 @@
 {
- "strings": 3128,
- "hit": 1669,
- "miss": 1459,
- "rate": 53.4,
+ "strings": 3138,
+ "hit": 1671,
+ "miss": 1467,
+ "rate": 53.3,
  "by_area": {
   "gem": {
-   "total": 1882,
-   "hit": 717,
-   "miss": 1165,
-   "rate": 38.1
+   "total": 1894,
+   "hit": 726,
+   "miss": 1168,
+   "rate": 38.3
   },
   "screen": {
-   "total": 591,
+   "total": 592,
    "hit": 358,
-   "miss": 233,
-   "rate": 60.6
+   "miss": 234,
+   "rate": 60.5
   },
   "dropdown": {
    "total": 265,
-   "hit": 241,
-   "miss": 24,
-   "rate": 90.9
+   "hit": 236,
+   "miss": 29,
+   "rate": 89.1
   },
   "item": {
-   "total": 181,
-   "hit": 173,
+   "total": 178,
+   "hit": 170,
    "miss": 8,
-   "rate": 95.6
+   "rate": 95.5
   },
   "config": {
    "total": 109,
@@ -42,16 +42,16 @@
   },
   "skill": {
    "total": 18,
-   "hit": 17,
-   "miss": 1,
-   "rate": 94.4
+   "hit": 18,
+   "miss": 0,
+   "rate": 100.0
   }
  },
  "reasons": {
-  "기타 문구": 998,
-  "PoB 미지원 꼬리표": 238,
-  "능력치 비교 줄(라벨 사전 밖)": 80,
-  "숫자·기호만 있는 줄": 143
+  "기타 문구": 991,
+  "능력치 비교 줄(라벨 사전 밖)": 86,
+  "PoB 미지원 꼬리표": 246,
+  "숫자·기호만 있는 줄": 144
  },
  "top_missing": [
   {
@@ -63,12 +63,12 @@
    "text": "Triggers all Socketed Spells and loses all Energy on reaching maximum Energy (Not supported in PoB yet)"
   },
   {
-   "tag": "screen",
-   "text": "1"
+   "tag": "gem",
+   "text": "Maximum 4 Stages"
   },
   {
    "tag": "screen",
-   "text": "59"
+   "text": "108"
   },
   {
    "tag": "screen",
@@ -77,6 +77,10 @@
   {
    "tag": "screen",
    "text": "121"
+  },
+  {
+   "tag": "screen",
+   "text": "1"
   },
   {
    "tag": "screen",
@@ -136,87 +140,211 @@
   },
   {
    "tag": "gem",
-   "text": "Supports Warcries, Triggering Corrupted Cry to inflict Corrupted Blood on enemies in their area of effect."
+   "text": "Load your Bow with a volley of enchanted arrows and fire them in a circle as you spin forward, firing directly at targets if possible. Consumes Frenzy Charges to cause the arrows to deal more damage and Chain to other targets. Each target can only be Hit once."
   },
   {
    "tag": "gem",
-   "text": "Supported Skills Trigger Corrupted Cry for each enemy in range"
+   "text": "+0.4 seconds to Total Attack Time"
   },
   {
    "tag": "gem",
-   "text": "Corrupted Cry"
+   "text": "Fires 25 Arrows"
   },
   {
    "tag": "gem",
-   "text": "Covers the target in Corrupted Blood which damages them."
+   "text": "Chains once per Frenzy Charge Consumed"
   },
   {
    "tag": "gem",
-   "text": "Corrupted Blood deals 286.9 Physical damage per second"
+   "text": "30% more Damage per Frenzy Charge Consumed"
   },
   {
    "tag": "gem",
-   "text": "Corrupted Blood duration is 5 seconds"
+   "text": "100% more Damage if a Frenzy Charge was Consumed"
   },
   {
    "tag": "gem",
-   "text": "Supports any skill that Hits enemies. Nearby enemies are marked when they are Primed for Electrocution, and hitting a marked enemy with a supported skill will Electrocute them."
+   "text": "Call down a Shocking bolt of Lightning to strike enemies in a small area."
   },
   {
    "tag": "gem",
-   "text": "Supported Skills Electrocute Primed enemies on Hit (Not supported in PoB yet)"
+   "text": "Deals 30 to 565 Lightning Damage"
   },
   {
    "tag": "gem",
-   "text": "Supports Cold skills, granting them an additional level. Does not support skills which do not have levels."
+   "text": "Impact radius is 0.8 metres"
   },
   {
    "tag": "gem",
-   "text": "+1 to Level of Supported Cold Skills"
+   "text": "Supports any skill that Hits enemies, giving it a chance to also Shock nearby enemies when you Shock an enemy."
   },
   {
    "tag": "gem",
-   "text": "Raise spikes of bone from the earth in front of you, damaging enemies. The bones of Corpses and dead Reviving Minions in the area are ripped out and reassembled into short-lived Bone Construct Minions that fight for you. Larger Corpses create more than one Bone Construct."
+   "text": "Shocking Hits from supported Skills have a 50% chance to also Shock enemies in a 2.5 metre radius (Not supported in PoB yet)"
   },
   {
    "tag": "gem",
-   "text": "Deals 117 to 176 Physical Damage"
+   "text": "Supports any skill that Hits enemies, making it more likely to Ignite."
   },
   {
    "tag": "gem",
-   "text": "Limit 20 Bone Constructs"
+   "text": "Supported Skills have 100% more Flammability Magnitude"
   },
   {
    "tag": "gem",
-   "text": "Cone length is 6 metres"
+   "text": "Supports any skill that Hits enemies, causing inflicted Ignites to deal more damage but its Hits to deal less damage."
   },
   {
    "tag": "gem",
-   "text": "Bone Construct duration is 15 seconds"
+   "text": "Supported Skills deal 30% less Damage with Hits"
   },
   {
    "tag": "gem",
-   "text": "Reviving Minions can only create"
+   "text": "100% more Magnitude of Ignite inflicted with Supported Skills"
   },
   {
    "tag": "gem",
-   "text": "one Bone Construct per death"
+   "text": "Supports Skills which create Reviving Persistent Minions. When those Minions die, you Recoup a percentage of your maximum Mana."
   },
   {
    "tag": "gem",
-   "text": "Supports Physical skills, granting them an additional level. Does not support skills which do not have levels."
+   "text": "Recoup 8% of your maximum Mana when a Persistent Reviving Minion created by Supported Skill dies (Not supported in PoB yet)"
   },
   {
    "tag": "gem",
-   "text": "+1 to Level of Supported Physical Skills"
+   "text": "Supports Attacks you use or Trigger yourself, causing them to cost Runic Ward to use but deal additional Physical and Cold damage based on their Runic Ward cost, in addition to causing Physical damage to Contribute to Freeze buildup. Cannot Support Channelling Skills, Sustained Skills, or Skills without a cost."
   },
   {
    "tag": "gem",
-   "text": "Launch a fiery Projectile towards a target. The Projectile explodes on impact, damaging foes in a small area."
+   "text": "Physical Damage from Hits also Contributes to Freeze Buildup"
   },
   {
    "tag": "gem",
-   "text": "Deals 290 to 435 Fire Damage"
+   "text": "Supported Skills cost an additional 20% of"
+  },
+  {
+   "tag": "gem",
+   "text": "maximum Runic Ward (Not supported in PoB yet)"
+  },
+  {
+   "tag": "gem",
+   "text": "Supported Skills deal added Cold damage equal"
+  },
+  {
+   "tag": "gem",
+   "text": "to 15% of Runic Ward cost (Not supported in PoB yet)"
+  },
+  {
+   "tag": "gem",
+   "text": "Supported Skills deal added Physical damage equal"
+  },
+  {
+   "tag": "gem",
+   "text": "The gem warmed his palm. \"Our fear of this"
+  },
+  {
+   "tag": "gem",
+   "text": "power cost many lives. No longer!\" With his own"
+  },
+  {
+   "tag": "gem",
+   "text": "hands, Olroth sealed that expedition's demise."
+  },
+  {
+   "tag": "gem",
+   "text": "Supports skills that can Empower a specific number of other skills, causing them to apply to more skill uses."
+  },
+  {
+   "tag": "gem",
+   "text": "Supported Skills Gain 100% of Life and Mana Cost as Extra Runic Ward Cost (Not supported in PoB yet)"
+  },
+  {
+   "tag": "gem",
+   "text": "Supported Skills Empower 2 additional Skill uses (Not supported in PoB yet)"
+  },
+  {
+   "tag": "gem",
+   "text": "The Empty-Eyed Fiend emerged from darkness."
+  },
+  {
+   "tag": "gem",
+   "text": "Olroth raised his sword, gem in its pommel."
+  },
+  {
+   "tag": "gem",
+   "text": "The Fiend smiled. Olroth swung."
+  },
+  {
+   "tag": "gem",
+   "text": "Its head rolled, sockets ablaze with delight."
+  },
+  {
+   "tag": "gem",
+   "text": "While active, gains Energy when you Critically Hit enemies and triggers socketed Spells on reaching maximum Energy."
+  },
+  {
+   "tag": "gem",
+   "text": "Gains 1 Energy per Power of enemies you"
+  },
+  {
+   "tag": "gem",
+   "text": "Critically Hit with Skills, modified by the percentage of the enemy's Ailment Threshold the Critical Hit will deal (Not supported in PoB yet)"
+  },
+  {
+   "tag": "gem",
+   "text": "57% increased Energy gained (Not supported in PoB yet)"
+  },
+  {
+   "tag": "gem",
+   "text": "Has 10 maximum Energy per 0.1 seconds of base cast time of Socketed Spells (Not supported in PoB yet)"
+  },
+  {
+   "tag": "gem",
+   "text": "Socketed Skills deal 20% less Damage (Not supported in PoB yet)"
+  },
+  {
+   "tag": "gem",
+   "text": "Supports any skill that Hits enemies, causing inflicted Ignites to deal more damage but the skill to gain a Runic Ward cost."
+  },
+  {
+   "tag": "gem",
+   "text": "Supported Skills Gain 25% of Life and Mana Cost as Extra Runic Ward Cost (Not supported in PoB yet)"
+  },
+  {
+   "tag": "gem",
+   "text": "50% more Magnitude of Ignite inflicted with Supported Skills (Not supported in PoB yet)"
+  },
+  {
+   "tag": "gem",
+   "text": "Cost: 81 Ward"
+  },
+  {
+   "tag": "gem",
+   "text": "Spend Runic Ward to create a number of Hazardous Runes in a cone in front of you, which arm after a time. After arming, these Runes will activate when enemies step on them, exploding to deal Attack damage that is not based on your Weapon's damage and apply Electrocution buildup."
+  },
+  {
+   "tag": "gem",
+   "text": "Runes emerge within a 8.5 metre length cone"
+  },
+  {
+   "tag": "gem",
+   "text": "Rune duration is 10 seconds"
+  },
+  {
+   "tag": "gem",
+   "text": "Runes arm after 0.4 seconds (Not supported in PoB yet)"
+  },
+  {
+   "tag": "gem",
+   "text": "Limit 20 active Runes (Not supported in PoB yet)"
+  },
+  {
+   "tag": "gem",
+   "text": "Runes detonate 0.3 seconds after activation (Not supported in PoB yet)"
+  },
+  {
+   "tag": "gem",
+   "text": "Creates 10 Runes (Not supported in PoB yet)"
   },
   {
    "tag": "gem",
@@ -224,155 +352,27 @@
   },
   {
    "tag": "gem",
-   "text": "Explosion radius is 0.7 metres"
+   "text": "Attack Damage: 204%"
   },
   {
    "tag": "gem",
-   "text": "Fires an arrow that embeds where it lands for a short duration. At the end of the duration, the arrow explodes in spectral flame, turning it to ashes and damaging enemies, with a high chance to Ignite. Igniting any enemy with the Explosion also applies Ignite to enemies within range."
+   "text": "16 to 304 base Lightning Damage"
   },
   {
    "tag": "gem",
-   "text": "Arrow"
+   "text": "Lightning damage from this skill Contributes to"
   },
   {
    "tag": "gem",
-   "text": "Arrow duration is 1.5 seconds"
+   "text": "Electrocution Buildup"
   },
   {
    "tag": "gem",
-   "text": "Attack Damage: 374%"
+   "text": "50% more Electrocution buildup from Hits with this skill"
   },
   {
    "tag": "gem",
-   "text": "Inflicts 200% more Flammability Magnitude"
-  },
-  {
-   "tag": "gem",
-   "text": "Ignites inflicted by this Skill Spread to other"
-  },
-  {
-   "tag": "gem",
-   "text": "enemies that stay within 1.8 metres for 1 second (Not supported in PoB yet)"
-  },
-  {
-   "tag": "gem",
-   "text": "Explosion radius is 2.4 metres"
-  },
-  {
-   "tag": "gem",
-   "text": "Create a fiery Orb that periodically releases fiery pulses. Enemies that are very close to the Orb are Ignited. Flameblast can target a Solar Orb to be centred on the Orb instead of your location."
-  },
-  {
-   "tag": "gem",
-   "text": "Pulse"
-  },
-  {
-   "tag": "gem",
-   "text": "Deals 181 to 271 Fire Damage"
-  },
-  {
-   "tag": "gem",
-   "text": "Pulses every 1.4 seconds"
-  },
-  {
-   "tag": "gem",
-   "text": "Explosion radius is 2.5 metres"
-  },
-  {
-   "tag": "gem",
-   "text": "Orb duration is 10 seconds"
-  },
-  {
-   "tag": "gem",
-   "text": "Limit 1 Solar Orb (Not supported in PoB yet)"
-  },
-  {
-   "tag": "gem",
-   "text": "Ignite radius is 1 metre"
-  },
-  {
-   "tag": "gem",
-   "text": "Ignites as though dealing 468 to 701 Fire damage"
-  },
-  {
-   "tag": "gem",
-   "text": "Smash to Smithereens"
-  },
-  {
-   "tag": "gem",
-   "text": "Requires: Any Martial Weapon, Unarmed"
-  },
-  {
-   "tag": "gem",
-   "text": "Blows strong enough to Heavy Stun an enemy reverberate in an area around the enemy and heavily Break Armour."
-  },
-  {
-   "tag": "gem",
-   "text": "Has no Sockets (Not supported in PoB yet)"
-  },
-  {
-   "tag": "gem",
-   "text": "Break Armour equal to 200% of Fire Damage dealt"
-  },
-  {
-   "tag": "gem",
-   "text": "Triggers when you Heavy Stun an enemy (Not supported in PoB yet)"
-  },
-  {
-   "tag": "gem",
-   "text": "Impact radius is 1.6 metres"
-  },
-  {
-   "tag": "gem",
-   "text": "While active, picking up Remnants Triggers a deadly explosion, dealing damage at the location of the Remnant based on the type of Remnant picked up."
-  },
-  {
-   "tag": "gem",
-   "text": "Trigger Transmutation Explosion on picking up a Remnant"
-  },
-  {
-   "tag": "gem",
-   "text": "Transmutation Explosion"
-  },
-  {
-   "tag": "gem",
-   "text": "Cost: 30 Ward"
-  },
-  {
-   "tag": "gem",
-   "text": "Cooldown Time: 0.50 sec (5 uses)"
-  },
-  {
-   "tag": "gem",
-   "text": "Deals 149 to 223 Physical Damage"
-  },
-  {
-   "tag": "gem",
-   "text": "Explosion radius is 1.8 metres"
-  },
-  {
-   "tag": "gem",
-   "text": "Deals 103 to 155 Cold Damage"
-  },
-  {
-   "tag": "gem",
-   "text": "Deals 116 to 174 Fire Damage"
-  },
-  {
-   "tag": "gem",
-   "text": "Deals 16 to 295 Lightning Damage"
-  },
-  {
-   "tag": "gem",
-   "text": "Deals 139 to 259 Chaos Damage"
-  },
-  {
-   "tag": "gem",
-   "text": "Cost: 108 Ward"
-  },
-  {
-   "tag": "gem",
-   "text": "Requires: Any non-Talisman Martial Weapon"
+   "text": "Rune explosion radius is 1.4 metres"
   }
  ]
 }

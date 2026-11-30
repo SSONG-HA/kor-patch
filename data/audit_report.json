@@ -157,6 +157,14 @@
   },
   {
    "tag": "node",
+   "text": "Trigger Level 20 Raise Spiders on Kill"
+  },
+  {
+   "tag": "node",
+   "text": "(Raise two spectral spiders from each nearby corpse that will attack your enemies with Viper Strike. Each raised spider grants you increased Attack Speed and increased Damage with Poison. Enemies will not engage the spiders directly, and they are immune to damage)"
+  },
+  {
+   "tag": "node",
    "text": "(Increases and Reductions to Maximum Mana also apply to Damage at 30% of their value)"
   },
   {
@@ -182,14 +190,6 @@
   {
    "tag": "node",
    "text": "also apply to Spell Damage at 30% of their value)"
-  },
-  {
-   "tag": "node",
-   "text": "Grants Summon Greater Harbinger of Directions Skill"
-  },
-  {
-   "tag": "node",
-   "text": "(Summons an immortal Harbinger minion. The minion will cast a random buff on you that grants one or all of the following: Fire 2 additional Projectiles, Chain 2 additional times, Projectiles Pierce 2 additional targets, or Projectiles Fork then Fork an additional time)"
   },
   {
    "tag": "node",
@@ -225,6 +225,14 @@
   },
   {
    "tag": "node",
+   "text": "Each Summoned Phantasm grants you Phantasmal Might"
+  },
+  {
+   "tag": "node",
+   "text": "(Phantasmal Might grants Added Spell Physical Damage based on the level of the Phantasm. Multiple instances of Phantasmal Might stack)"
+  },
+  {
+   "tag": "node",
    "text": "Bleeding you inflict deals Damage 5% faster"
   },
   {
@@ -238,6 +246,22 @@
   {
    "tag": "node",
    "text": "You gain Onslaught for 20 seconds on using a Vaal Skill (Not supported in PoB yet)"
+  },
+  {
+   "tag": "node",
+   "text": "Damaging Ailments deal damage 10% faster"
+  },
+  {
+   "tag": "node",
+   "text": "10% chance to Blind nearby Enemies when you use an Elemental Skill (Not supported in PoB yet)"
+  },
+  {
+   "tag": "node",
+   "text": "Nearby Enemies are Blinded"
+  },
+  {
+   "tag": "node",
+   "text": "(Being Blinded causes 20% less Accuracy Rating and Evasion Rating)"
   },
   {
    "tag": "node",
@@ -265,15 +289,15 @@
   },
   {
    "tag": "node",
-   "text": "Damaging Ailments deal damage 10% faster"
-  },
-  {
-   "tag": "node",
    "text": "+0.1m AoE Radius"
   },
   {
    "tag": "node",
-   "text": "Nearby Allies count as having Fortification equal to yours"
+   "text": "Grants Summon Greater Harbinger of Directions Skill"
+  },
+  {
+   "tag": "node",
+   "text": "(Summons an immortal Harbinger minion. The minion will cast a random buff on you that grants one or all of the following: Fire 2 additional Projectiles, Chain 2 additional times, Projectiles Pierce 2 additional targets, or Projectiles Fork then Fork an additional time)"
   },
   {
    "tag": "node",
@@ -281,31 +305,7 @@
   },
   {
    "tag": "node",
-   "text": "10% chance to Blind nearby Enemies when you use an Elemental Skill (Not supported in PoB yet)"
-  },
-  {
-   "tag": "node",
    "text": "Can support Dexterity threshold jewels"
-  },
-  {
-   "tag": "node",
-   "text": "Trigger Level 20 Raise Spiders on Kill"
-  },
-  {
-   "tag": "node",
-   "text": "(Raise two spectral spiders from each nearby corpse that will attack your enemies with Viper Strike. Each raised spider grants you increased Attack Speed and increased Damage with Poison. Enemies will not engage the spiders directly, and they are immune to damage)"
-  },
-  {
-   "tag": "node",
-   "text": "25% chance to Intimidate nearby Enemies for 4 seconds on Melee Kill (Not supported in PoB yet)"
-  },
-  {
-   "tag": "node",
-   "text": "Totems Hinder Enemies near them when Summoned (Not supported in PoB yet)"
-  },
-  {
-   "tag": "node",
-   "text": "(Increases and Reductions to Maximum Life also apply to Attack Damage at 30% of their value)"
   }
  ],
  "missing": [
