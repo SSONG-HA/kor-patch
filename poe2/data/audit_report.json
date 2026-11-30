@@ -1,20 +1,20 @@
 {
- "strings": 3138,
- "hit": 1671,
- "miss": 1467,
- "rate": 53.3,
+ "strings": 3050,
+ "hit": 1694,
+ "miss": 1356,
+ "rate": 55.5,
  "by_area": {
   "gem": {
-   "total": 1894,
-   "hit": 726,
-   "miss": 1168,
-   "rate": 38.3
+   "total": 1800,
+   "hit": 717,
+   "miss": 1083,
+   "rate": 39.8
   },
   "screen": {
-   "total": 592,
-   "hit": 358,
-   "miss": 234,
-   "rate": 60.5
+   "total": 593,
+   "hit": 384,
+   "miss": 209,
+   "rate": 64.8
   },
   "dropdown": {
    "total": 265,
@@ -23,16 +23,16 @@
    "rate": 89.1
   },
   "item": {
-   "total": 178,
-   "hit": 170,
+   "total": 183,
+   "hit": 175,
    "miss": 8,
-   "rate": 95.5
+   "rate": 95.6
   },
   "config": {
    "total": 109,
-   "hit": 82,
-   "miss": 27,
-   "rate": 75.2
+   "hit": 83,
+   "miss": 26,
+   "rate": 76.1
   },
   "node": {
    "total": 82,
@@ -48,10 +48,10 @@
   }
  },
  "reasons": {
-  "기타 문구": 991,
-  "능력치 비교 줄(라벨 사전 밖)": 86,
-  "PoB 미지원 꼬리표": 246,
-  "숫자·기호만 있는 줄": 144
+  "기타 문구": 894,
+  "PoB 미지원 꼬리표": 238,
+  "능력치 비교 줄(라벨 사전 밖)": 79,
+  "숫자·기호만 있는 줄": 145
  },
  "top_missing": [
   {
@@ -60,15 +60,19 @@
   },
   {
    "tag": "gem",
-   "text": "Triggers all Socketed Spells and loses all Energy on reaching maximum Energy (Not supported in PoB yet)"
+   "text": "Level of Minions is based on Level of Triggering Skill"
   },
   {
    "tag": "gem",
-   "text": "Maximum 4 Stages"
+   "text": "50% more damage with Hits for Shockwaves originating"
   },
   {
    "tag": "screen",
-   "text": "108"
+   "text": "1"
+  },
+  {
+   "tag": "screen",
+   "text": "63"
   },
   {
    "tag": "screen",
@@ -76,11 +80,7 @@
   },
   {
    "tag": "screen",
-   "text": "121"
-  },
-  {
-   "tag": "screen",
-   "text": "1"
+   "text": "67"
   },
   {
    "tag": "screen",
@@ -140,159 +140,23 @@
   },
   {
    "tag": "gem",
-   "text": "Load your Bow with a volley of enchanted arrows and fire them in a circle as you spin forward, firing directly at targets if possible. Consumes Frenzy Charges to cause the arrows to deal more damage and Chain to other targets. Each target can only be Hit once."
+   "text": "Cast on Melee Stun"
   },
   {
    "tag": "gem",
-   "text": "+0.4 seconds to Total Attack Time"
+   "text": "While active, gains Energy when you Stun enemies with Melee Attacks and triggers socketed spells on reaching maximum Energy."
   },
   {
    "tag": "gem",
-   "text": "Fires 25 Arrows"
+   "text": "Gains 1000 Energy per enemy Power when you Heavy Stun an enemy with a Melee Hit (Not supported in PoB yet)"
   },
   {
    "tag": "gem",
-   "text": "Chains once per Frenzy Charge Consumed"
+   "text": "Gains 200 Energy per enemy Power when you Stun an enemy with a Melee Hit (Not supported in PoB yet)"
   },
   {
    "tag": "gem",
-   "text": "30% more Damage per Frenzy Charge Consumed"
-  },
-  {
-   "tag": "gem",
-   "text": "100% more Damage if a Frenzy Charge was Consumed"
-  },
-  {
-   "tag": "gem",
-   "text": "Call down a Shocking bolt of Lightning to strike enemies in a small area."
-  },
-  {
-   "tag": "gem",
-   "text": "Deals 30 to 565 Lightning Damage"
-  },
-  {
-   "tag": "gem",
-   "text": "Impact radius is 0.8 metres"
-  },
-  {
-   "tag": "gem",
-   "text": "Supports any skill that Hits enemies, giving it a chance to also Shock nearby enemies when you Shock an enemy."
-  },
-  {
-   "tag": "gem",
-   "text": "Shocking Hits from supported Skills have a 50% chance to also Shock enemies in a 2.5 metre radius (Not supported in PoB yet)"
-  },
-  {
-   "tag": "gem",
-   "text": "Supports any skill that Hits enemies, making it more likely to Ignite."
-  },
-  {
-   "tag": "gem",
-   "text": "Supported Skills have 100% more Flammability Magnitude"
-  },
-  {
-   "tag": "gem",
-   "text": "Supports any skill that Hits enemies, causing inflicted Ignites to deal more damage but its Hits to deal less damage."
-  },
-  {
-   "tag": "gem",
-   "text": "Supported Skills deal 30% less Damage with Hits"
-  },
-  {
-   "tag": "gem",
-   "text": "100% more Magnitude of Ignite inflicted with Supported Skills"
-  },
-  {
-   "tag": "gem",
-   "text": "Supports Skills which create Reviving Persistent Minions. When those Minions die, you Recoup a percentage of your maximum Mana."
-  },
-  {
-   "tag": "gem",
-   "text": "Recoup 8% of your maximum Mana when a Persistent Reviving Minion created by Supported Skill dies (Not supported in PoB yet)"
-  },
-  {
-   "tag": "gem",
-   "text": "Supports Attacks you use or Trigger yourself, causing them to cost Runic Ward to use but deal additional Physical and Cold damage based on their Runic Ward cost, in addition to causing Physical damage to Contribute to Freeze buildup. Cannot Support Channelling Skills, Sustained Skills, or Skills without a cost."
-  },
-  {
-   "tag": "gem",
-   "text": "Physical Damage from Hits also Contributes to Freeze Buildup"
-  },
-  {
-   "tag": "gem",
-   "text": "Supported Skills cost an additional 20% of"
-  },
-  {
-   "tag": "gem",
-   "text": "maximum Runic Ward (Not supported in PoB yet)"
-  },
-  {
-   "tag": "gem",
-   "text": "Supported Skills deal added Cold damage equal"
-  },
-  {
-   "tag": "gem",
-   "text": "to 15% of Runic Ward cost (Not supported in PoB yet)"
-  },
-  {
-   "tag": "gem",
-   "text": "Supported Skills deal added Physical damage equal"
-  },
-  {
-   "tag": "gem",
-   "text": "The gem warmed his palm. \"Our fear of this"
-  },
-  {
-   "tag": "gem",
-   "text": "power cost many lives. No longer!\" With his own"
-  },
-  {
-   "tag": "gem",
-   "text": "hands, Olroth sealed that expedition's demise."
-  },
-  {
-   "tag": "gem",
-   "text": "Supports skills that can Empower a specific number of other skills, causing them to apply to more skill uses."
-  },
-  {
-   "tag": "gem",
-   "text": "Supported Skills Gain 100% of Life and Mana Cost as Extra Runic Ward Cost (Not supported in PoB yet)"
-  },
-  {
-   "tag": "gem",
-   "text": "Supported Skills Empower 2 additional Skill uses (Not supported in PoB yet)"
-  },
-  {
-   "tag": "gem",
-   "text": "The Empty-Eyed Fiend emerged from darkness."
-  },
-  {
-   "tag": "gem",
-   "text": "Olroth raised his sword, gem in its pommel."
-  },
-  {
-   "tag": "gem",
-   "text": "The Fiend smiled. Olroth swung."
-  },
-  {
-   "tag": "gem",
-   "text": "Its head rolled, sockets ablaze with delight."
-  },
-  {
-   "tag": "gem",
-   "text": "While active, gains Energy when you Critically Hit enemies and triggers socketed Spells on reaching maximum Energy."
-  },
-  {
-   "tag": "gem",
-   "text": "Gains 1 Energy per Power of enemies you"
-  },
-  {
-   "tag": "gem",
-   "text": "Critically Hit with Skills, modified by the percentage of the enemy's Ailment Threshold the Critical Hit will deal (Not supported in PoB yet)"
-  },
-  {
-   "tag": "gem",
-   "text": "57% increased Energy gained (Not supported in PoB yet)"
+   "text": "Triggers all Socketed Spells and loses all Energy on reaching maximum Energy (Not supported in PoB yet)"
   },
   {
    "tag": "gem",
@@ -300,79 +164,215 @@
   },
   {
    "tag": "gem",
-   "text": "Socketed Skills deal 20% less Damage (Not supported in PoB yet)"
+   "text": "Supports Warcries, causing them to spend Rage to bypass their usual Cooldown."
   },
   {
    "tag": "gem",
-   "text": "Supports any skill that Hits enemies, causing inflicted Ignites to deal more damage but the skill to gain a Runic Ward cost."
+   "text": "Supported Warcries spend 15 Rage to bypass their Cooldown, instead of an Endurance Charge (Not supported in PoB yet)"
   },
   {
    "tag": "gem",
-   "text": "Supported Skills Gain 25% of Life and Mana Cost as Extra Runic Ward Cost (Not supported in PoB yet)"
+   "text": "Conjure a wave of ice in all directions, Knocking Back enemies based on how close they are to you. Casting Ice Nova targeting near a Frostbolt Projectile will cause it to originate from the Frostbolt instead of you. Consumes a Cold Infusion if possible to leave a patch of Chilled Ground."
   },
   {
    "tag": "gem",
-   "text": "50% more Magnitude of Ignite inflicted with Supported Skills (Not supported in PoB yet)"
+   "text": "Deals 131 to 196 Cold Damage"
   },
   {
    "tag": "gem",
-   "text": "Cost: 81 Ward"
+   "text": "157% more Magnitude of Chill inflicted"
   },
   {
    "tag": "gem",
-   "text": "Spend Runic Ward to create a number of Hazardous Runes in a cone in front of you, which arm after a time. After arming, these Runes will activate when enemies step on them, exploding to deal Attack damage that is not based on your Weapon's damage and apply Electrocution buildup."
+   "text": "157% more Freeze Buildup"
   },
   {
    "tag": "gem",
-   "text": "Runes emerge within a 8.5 metre length cone"
+   "text": "Knocks Back Enemies"
   },
   {
    "tag": "gem",
-   "text": "Rune duration is 10 seconds"
+   "text": "Nova radius is 3.2 metres"
   },
   {
    "tag": "gem",
-   "text": "Runes arm after 0.4 seconds (Not supported in PoB yet)"
+   "text": "Cold-Infused"
   },
   {
    "tag": "gem",
-   "text": "Limit 20 active Runes (Not supported in PoB yet)"
+   "text": "Deals 448 to 672 Cold Damage"
   },
   {
    "tag": "gem",
-   "text": "Runes detonate 0.3 seconds after activation (Not supported in PoB yet)"
+   "text": "Fire a bolt from your crossbow."
   },
   {
    "tag": "gem",
-   "text": "Creates 10 Runes (Not supported in PoB yet)"
+   "text": "Basic Bolt"
   },
   {
    "tag": "gem",
-   "text": "Explosion"
+   "text": "Clear your active Bolt and reload any ammunition."
   },
   {
    "tag": "gem",
-   "text": "Attack Damage: 204%"
+   "text": "+7 Bolts loaded per clip"
   },
   {
    "tag": "gem",
-   "text": "16 to 304 base Lightning Damage"
+   "text": "Drink the blood of your enemies to restore your Life. While active, enemies you kill have a chance to spawn a Life Remnant, and Hitting a target spawns a Life Remnant every few seconds. Picking up a Life Remnant grants you Life which can Overflow maximum Life."
   },
   {
    "tag": "gem",
-   "text": "Lightning damage from this skill Contributes to"
+   "text": "Remnants last for 8 seconds (Not supported in PoB yet)"
   },
   {
    "tag": "gem",
-   "text": "Electrocution Buildup"
+   "text": "25% chance to spawn a Remnant on killing an enemy (Not supported in PoB yet)"
   },
   {
    "tag": "gem",
-   "text": "50% more Electrocution buildup from Hits with this skill"
+   "text": "Spawn a Remnant on Hitting a target, no more than once every 3 seconds (Not supported in PoB yet)"
   },
   {
    "tag": "gem",
-   "text": "Rune explosion radius is 1.4 metres"
+   "text": "Each Remnant grants 410 Life"
+  },
+  {
+   "tag": "gem",
+   "text": "Requires: Talisman"
+  },
+  {
+   "tag": "gem",
+   "text": "Shapeshift into a burning monstrosity and leap through the air to crash down upon the earth, Slamming twice and creating Molten Fissures. Consumes Rage to create additional Molten Fissures."
+  },
+  {
+   "tag": "gem",
+   "text": "+0.55 seconds to Total Attack Time, plus up to"
+  },
+  {
+   "tag": "gem",
+   "text": "+0.3 seconds based on distance travelled (Not supported in PoB yet)"
+  },
+  {
+   "tag": "gem",
+   "text": "Impact radius is 2 metres"
+  },
+  {
+   "tag": "gem",
+   "text": "Consumes 10 Rage on Landing to create 1 additional Fissure (Not supported in PoB yet)"
+  },
+  {
+   "tag": "gem",
+   "text": "Fissures"
+  },
+  {
+   "tag": "gem",
+   "text": "Fissures branch 2 times (Not supported in PoB yet)"
+  },
+  {
+   "tag": "gem",
+   "text": "Fissure duration is 8 seconds"
+  },
+  {
+   "tag": "gem",
+   "text": "Limit 8 Fissures (Not supported in PoB yet)"
+  },
+  {
+   "tag": "gem",
+   "text": "Requires: Unarmed"
+  },
+  {
+   "tag": "gem",
+   "text": "Consume charges from your Mana Flask to throw a flask that explodes, dealing Physical Attack damage in an area. The thrown flask Consumes Poison on Hit to cause an acidic burst. This damage is not based on your unarmed damage, so this is not considered an Unarmed Attack"
+  },
+  {
+   "tag": "gem",
+   "text": "196 to 294 base Physical Damage"
+  },
+  {
+   "tag": "gem",
+   "text": "Consumes 5 Charges from your Mana Flask (Not supported in PoB yet)"
+  },
+  {
+   "tag": "gem",
+   "text": "Explosion radius is 1.8 metres"
+  },
+  {
+   "tag": "gem",
+   "text": "Cannot Poison"
+  },
+  {
+   "tag": "gem",
+   "text": "Acidic Burst"
+  },
+  {
+   "tag": "gem",
+   "text": "Burst radius is 1.5 metres"
+  },
+  {
+   "tag": "gem",
+   "text": "Enemies lose Life equal to 150% of the expected remaining Damage of the Consumed Poison (Not supported in PoB yet)"
+  },
+  {
+   "tag": "gem",
+   "text": "30% more Area of Effect per Poison affecting the Enemy"
+  },
+  {
+   "tag": "gem",
+   "text": "Channel to Recharge Energy Shield and allow that Recharge to Overflow. Channelling ends when you take damage or your Energy Shield is fully Overflowed."
+  },
+  {
+   "tag": "gem",
+   "text": "100% more Energy Shield Recharge Rate (Not supported in PoB yet)"
+  },
+  {
+   "tag": "gem",
+   "text": "Supports Projectile Skills, making them fire extra Projectiles in a circle, at the cost of Damage and gaining a cooldown. Does not Support Skills which rain down Projectiles from above. Cannot Support Skills which already have a cooldown."
+  },
+  {
+   "tag": "gem",
+   "text": "Supported Skills fire 6 additional Projectiles"
+  },
+  {
+   "tag": "gem",
+   "text": "Supported Skills fire Projectiles in a circle (Not supported in PoB yet)"
+  },
+  {
+   "tag": "gem",
+   "text": "Supported Skills deal 50% less Damage"
+  },
+  {
+   "tag": "gem",
+   "text": "Supports Skills which create Minions which Strike, causing those Minions' Strikes to have Melee Splash."
+  },
+  {
+   "tag": "gem",
+   "text": "Supported Minions' Strikes have Melee Splash (Not supported in PoB yet)"
+  },
+  {
+   "tag": "gem",
+   "text": "Requires: Any Martial Weapon"
+  },
+  {
+   "tag": "gem",
+   "text": "Build Glory by dealing Chaos damage to enemies. When you have maximum Glory, you can entreat the Dreamer to inhabit you, briefly becoming his Archon."
+  },
+  {
+   "tag": "gem",
+   "text": "Requires 100 Glory to use (Not supported in PoB yet)"
+  },
+  {
+   "tag": "gem",
+   "text": "Generates 100% of Monster Power as Glory for this Skill on dealing Chaos Hit damage to an enemy or inflicting a Chaos damage over time Debuff on an enemy (Not supported in PoB yet)"
+  },
+  {
+   "tag": "gem",
+   "text": "Grants 20% more Physical and Chaos damage (Not supported in PoB yet)"
+  },
+  {
+   "tag": "gem",
+   "text": "Grants 25% chance to Wither enemies for 4 seconds on Hit (Not supported in PoB yet)"
   }
  ]
 }

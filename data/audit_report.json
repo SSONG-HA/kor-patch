@@ -7,11 +7,11 @@
   "미니언-테스트.xml"
  ],
  "strings": 16597,
- "hit": 14850,
- "miss": 1747,
+ "hit": 14854,
+ "miss": 1743,
  "rate": 89.5,
  "word_strings": 15126,
- "word_hit": 14848,
+ "word_hit": 14852,
  "word_rate": 98.2,
  "word_by_area": {
   "node": {
@@ -21,13 +21,13 @@
   },
   "item": {
    "total": 871,
-   "hit": 845,
-   "rate": 97.0
+   "hit": 847,
+   "rate": 97.2
   },
   "gem": {
    "total": 432,
-   "hit": 424,
-   "rate": 98.1
+   "hit": 426,
+   "rate": 98.6
   },
   "mastery-popup": {
    "total": 352,
@@ -109,9 +109,9 @@
   },
   "item": {
    "total": 871,
-   "hit": 845,
-   "miss": 26,
-   "rate": 97.0
+   "hit": 847,
+   "miss": 24,
+   "rate": 97.2
   },
   "draw:CALCS": {
    "total": 726,
@@ -121,9 +121,9 @@
   },
   "gem": {
    "total": 432,
-   "hit": 424,
-   "miss": 8,
-   "rate": 98.1
+   "hit": 426,
+   "miss": 6,
+   "rate": 98.6
   },
   "draw:CONFIG": {
    "total": 400,
@@ -205,9 +205,9 @@
   }
  },
  "reasons": {
-  "기타 문구": 214,
+  "기타 문구": 211,
   "숫자·기호만 있는 줄": 1469,
-  "능력치 비교 줄(라벨 사전 밖)": 33,
+  "능력치 비교 줄(라벨 사전 밖)": 32,
   "PoB 미지원 속성 꼬리표": 13,
   "힌트 문구(게임 데이터에만 있음)": 18
  },
@@ -299,10 +299,6 @@
   {
    "tag": "draw:ITEMS",
    "text": "stage1"
-  },
-  {
-   "tag": "draw:ITEMS",
-   "text": "100 / 122   8 / 8"
   },
   {
    "tag": "draw:ITEMS",
@@ -451,6 +447,10 @@
   {
    "tag": "draw:ITEMS",
    "text": "+25%"
+  },
+  {
+   "tag": "draw:ITEMS",
+   "text": "100 / 122   8 / 8"
   }
  ],
  "missing": [
@@ -6856,14 +6856,6 @@
   },
   {
    "tag": "gem",
-   "text": "Cursed enemies have -32% to Chaos Resistance"
-  },
-  {
-   "tag": "gem",
-   "text": "Cursed enemies have -33% to Chaos Resistance"
-  },
-  {
-   "tag": "gem",
    "text": "Golems grant 31 to 46 additional Physical Damage for Non-Golem Minions"
   },
   {
@@ -6881,14 +6873,6 @@
   {
    "tag": "item",
    "text": "Warstaff"
-  },
-  {
-   "tag": "item",
-   "text": "100% of Cold and Lightning Damage from Hits taken as Fire Damage"
-  },
-  {
-   "tag": "item",
-   "text": "Curse Enemies with Socketed Hex Curse Gem on Hit"
   },
   {
    "tag": "item",
