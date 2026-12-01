@@ -3,91 +3,91 @@
 {
 "bases": 27,
 "class": "Claws",
-"mods": 1038,
+"mods": 1009,
 "uniques": 21
 },
 {
 "bases": 13,
 "class": "Daggers",
-"mods": 1055,
+"mods": 1017,
 "uniques": 7
 },
 {
 "bases": 27,
 "class": "Wands",
-"mods": 1342,
+"mods": 1306,
 "uniques": 26
 },
 {
 "bases": 31,
 "class": "One_Hand_Swords",
-"mods": 1005,
+"mods": 983,
 "uniques": 32
 },
 {
 "bases": 27,
 "class": "One_Hand_Axes",
-"mods": 1001,
+"mods": 973,
 "uniques": 10
 },
 {
 "bases": 27,
 "class": "One_Hand_Maces",
-"mods": 958,
+"mods": 926,
 "uniques": 13
 },
 {
 "bases": 28,
 "class": "Sceptres",
-"mods": 1353,
+"mods": 1308,
 "uniques": 27
 },
 {
 "bases": 17,
 "class": "Rune_Daggers",
-"mods": 1301,
+"mods": 1260,
 "uniques": 15
 },
 {
 "bases": 25,
 "class": "Thrusting_One_Hand_Swords",
-"mods": 1001,
+"mods": 962,
 "uniques": 8
 },
 {
 "bases": 28,
 "class": "Bows",
-"mods": 942,
+"mods": 914,
 "uniques": 31
 },
 {
 "bases": 15,
 "class": "Staves",
-"mods": 1428,
+"mods": 1392,
 "uniques": 18
 },
 {
 "bases": 24,
 "class": "Two_Hand_Swords",
-"mods": 1028,
+"mods": 1002,
 "uniques": 20
 },
 {
 "bases": 24,
 "class": "Two_Hand_Axes",
-"mods": 1012,
+"mods": 977,
 "uniques": 20
 },
 {
 "bases": 24,
 "class": "Two_Hand_Maces",
-"mods": 951,
+"mods": 939,
 "uniques": 16
 },
 {
 "bases": 11,
 "class": "Warstaves",
-"mods": 1179,
+"mods": 1144,
 "uniques": 23
 },
 {
@@ -99,19 +99,19 @@
 {
 "bases": 88,
 "class": "Amulets",
-"mods": 1643,
+"mods": 1553,
 "uniques": 86
 },
 {
 "bases": 40,
 "class": "Rings",
-"mods": 964,
+"mods": 914,
 "uniques": 113
 },
 {
 "bases": 12,
 "class": "Belts",
-"mods": 743,
+"mods": 708,
 "uniques": 62
 },
 {
@@ -123,289 +123,295 @@
 {
 "bases": 15,
 "class": "Gloves_str",
-"mods": 1903,
+"mods": 1761,
 "uniques": 0
 },
 {
 "bases": 15,
 "class": "Gloves_dex",
-"mods": 1885,
+"mods": 1752,
 "uniques": 0
 },
 {
 "bases": 15,
 "class": "Gloves_int",
-"mods": 1906,
+"mods": 1772,
 "uniques": 0
 },
 {
 "bases": 10,
 "class": "Gloves_str_dex",
-"mods": 1913,
+"mods": 1768,
 "uniques": 0
 },
 {
 "bases": 11,
 "class": "Gloves_str_int",
-"mods": 1932,
+"mods": 1800,
 "uniques": 0
 },
 {
 "bases": 10,
 "class": "Gloves_dex_int",
-"mods": 1904,
+"mods": 1789,
 "uniques": 0
 },
 {
 "bases": 15,
 "class": "Boots_str",
-"mods": 1618,
+"mods": 1501,
 "uniques": 0
 },
 {
 "bases": 14,
 "class": "Boots_dex",
-"mods": 1587,
+"mods": 1511,
 "uniques": 0
 },
 {
 "bases": 14,
 "class": "Boots_int",
-"mods": 1617,
+"mods": 1524,
 "uniques": 0
 },
 {
 "bases": 11,
 "class": "Boots_str_dex",
-"mods": 1635,
+"mods": 1506,
 "uniques": 0
 },
 {
 "bases": 10,
 "class": "Boots_str_int",
-"mods": 1647,
+"mods": 1545,
 "uniques": 0
 },
 {
 "bases": 12,
 "class": "Boots_dex_int",
-"mods": 1652,
+"mods": 1540,
 "uniques": 0
 },
 {
 "bases": 21,
 "class": "Body_Armours_str",
-"mods": 1760,
+"mods": 1669,
 "uniques": 0
 },
 {
 "bases": 20,
 "class": "Body_Armours_dex",
-"mods": 1758,
+"mods": 1662,
 "uniques": 0
 },
 {
 "bases": 20,
 "class": "Body_Armours_int",
-"mods": 1773,
+"mods": 1686,
 "uniques": 0
 },
 {
 "bases": 20,
 "class": "Body_Armours_str_dex",
-"mods": 1780,
+"mods": 1699,
 "uniques": 0
 },
 {
 "bases": 20,
 "class": "Body_Armours_str_int",
-"mods": 1796,
+"mods": 1717,
 "uniques": 0
 },
 {
 "bases": 20,
 "class": "Body_Armours_dex_int",
-"mods": 1778,
+"mods": 1707,
 "uniques": 0
 },
 {
 "bases": 3,
 "class": "Body_Armours_str_dex_int",
-"mods": 1847,
+"mods": 1741,
 "uniques": 0
 },
 {
 "bases": 14,
 "class": "Helmets_str",
-"mods": 1727,
+"mods": 1642,
 "uniques": 0
 },
 {
 "bases": 13,
 "class": "Helmets_dex",
-"mods": 1724,
+"mods": 1649,
 "uniques": 0
 },
 {
 "bases": 14,
 "class": "Helmets_int",
-"mods": 1726,
+"mods": 1646,
 "uniques": 0
 },
 {
 "bases": 16,
 "class": "Helmets_str_dex",
-"mods": 1753,
+"mods": 1668,
 "uniques": 0
 },
 {
 "bases": 17,
 "class": "Helmets_str_int",
-"mods": 1756,
+"mods": 1671,
 "uniques": 0
 },
 {
 "bases": 17,
 "class": "Helmets_dex_int",
-"mods": 1760,
+"mods": 1676,
 "uniques": 0
 },
 {
 "bases": 15,
 "class": "Quivers",
-"mods": 698,
+"mods": 672,
 "uniques": 21
 },
 {
 "bases": 19,
 "class": "Shields_str",
-"mods": 905,
+"mods": 854,
 "uniques": 0
 },
 {
 "bases": 18,
 "class": "Shields_dex",
-"mods": 904,
+"mods": 861,
 "uniques": 0
 },
 {
 "bases": 18,
 "class": "Shields_int",
-"mods": 962,
+"mods": 904,
 "uniques": 0
 },
 {
 "bases": 13,
 "class": "Shields_str_dex",
-"mods": 934,
+"mods": 894,
 "uniques": 0
 },
 {
 "bases": 13,
 "class": "Shields_str_int",
-"mods": 963,
+"mods": 903,
 "uniques": 0
 },
 {
 "bases": 13,
 "class": "Shields_dex_int",
-"mods": 934,
+"mods": 904,
 "uniques": 0
 },
 {
 "bases": 1,
 "class": "Crimson_Jewel",
-"mods": 303,
-"uniques": 58
-},
-{
-"bases": 1,
-"class": "Viridian_Jewel",
 "mods": 311,
 "uniques": 58
 },
 {
 "bases": 1,
+"class": "Viridian_Jewel",
+"mods": 318,
+"uniques": 58
+},
+{
+"bases": 1,
 "class": "Cobalt_Jewel",
-"mods": 305,
+"mods": 311,
 "uniques": 55
 },
 {
 "bases": 1,
 "class": "Prismatic_Jewel",
-"mods": 315,
+"mods": 322,
 "uniques": 7
 },
 {
 "bases": 1,
 "class": "Murderous_Eye_Jewel",
-"mods": 513,
+"mods": 512,
 "uniques": 2
 },
 {
 "bases": 1,
 "class": "Searching_Eye_Jewel",
-"mods": 414,
+"mods": 416,
 "uniques": 2
 },
 {
 "bases": 1,
 "class": "Hypnotic_Eye_Jewel",
-"mods": 451,
+"mods": 444,
 "uniques": 2
 },
 {
 "bases": 1,
 "class": "Ghastly_Eye_Jewel",
-"mods": 367,
+"mods": 364,
 "uniques": 2
 },
 {
 "bases": 1,
+"class": "Assembled_Eye_Jewel",
+"mods": 721,
+"uniques": 1
+},
+{
+"bases": 1,
 "class": "Timeless_Jewel",
-"mods": 315,
+"mods": 292,
 "uniques": 6
 },
 {
 "bases": 12,
 "class": "Life_Flasks",
-"mods": 107,
+"mods": 101,
 "uniques": 1
 },
 {
 "bases": 12,
 "class": "Mana_Flasks",
-"mods": 89,
+"mods": 85,
 "uniques": 5
 },
 {
 "bases": 18,
 "class": "Utility_Flasks",
-"mods": 139,
+"mods": 105,
 "uniques": 32
 },
 {
 "bases": 10,
 "class": "Tinctures",
-"mods": 66,
+"mods": 59,
 "uniques": 5
 },
 {
 "bases": 1,
 "class": "Small_Cluster_Jewel",
-"mods": 284,
+"mods": 262,
 "uniques": 8
 },
 {
 "bases": 1,
 "class": "Medium_Cluster_Jewel",
-"mods": 250,
+"mods": 231,
 "uniques": 1
 },
 {
 "bases": 1,
 "class": "Large_Cluster_Jewel",
-"mods": 250,
+"mods": 232,
 "uniques": 1
 }
 ],
@@ -690,6 +696,7 @@
 "Hand_of_Thought_and_Motion",
 "Hand_of_Wisdom_and_Action",
 "Haunting_Memories",
+"Hazardous_Research",
 "Headhunter",
 "Healthy_Mind",
 "Heartbound_Loop",
@@ -943,6 +950,7 @@
 "Rigwalds_Curse",
 "Rigwalds_Quills",
 "Rigwalds_Savagery",
+"Ring_of_Blades",
 "Rive",
 "Rolling_Flames",
 "Romiras_Banquet",

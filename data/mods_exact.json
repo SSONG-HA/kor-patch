@@ -91,10 +91,6 @@
 "kr": "쌍수 장착 시 주문 피해 막기 확률 %1%",
 "n": 1
 },
-"#%ChancetoBlockSpellDamagewhileholdingaShield": {
-"kr": "방패를 들고 있는 동안 주문 피해 막기 확률 %1%",
-"n": 1
-},
 "#%ChancetoBlockSpellDamagewhileinOffHand": {
 "kr": "보조 장비로 장착 시 주문 피해 막기 확률 %1%",
 "n": 1
@@ -129,10 +125,6 @@
 },
 "#%GlobalchancetoBlindEnemiesonhit": {
 "kr": "명중 시 %1%의 일반 확률로 적 실명 유발",
-"n": 1
-},
-"#%additionalElementalResistancesduringEffect": {
-"kr": "효과를 받는 동안 추가 원소 저항 %1%",
 "n": 1
 },
 "#%additionalPhysicalDamageReduction": {
@@ -299,6 +291,10 @@
 "kr": "%1%의 확률로 출혈 긴급회피",
 "n": 1
 },
+"#%chancetoAvoidBlind": {
+"kr": "%1%의 확률로 실명 긴급회피",
+"n": 1
+},
 "#%chancetoAvoidColdDamagefromHits": {
 "kr": "피격 시 %1% 확률로 냉기 피해 긴급회피",
 "n": 1
@@ -318,6 +314,10 @@
 "#%chancetoAvoidElementalAilments#%chancetoAvoidbeingStunned": {
 "kr": "%1%의 확률로 원소 상태 이상 긴급회피%2%의 확률로 기절 긴급회피",
 "n": 2
+},
+"#%chancetoAvoidElementalAilmentswhileyouhaveElusive": {
+"kr": "도피 상태에서 %1%의 확률로 원소 상태 이상 긴급회피",
+"n": 1
 },
 "#%chancetoAvoidFireDamagefromHits": {
 "kr": "피격 시 %1% 확률로 화염 피해 긴급회피",
@@ -677,6 +677,10 @@
 },
 "#%chancetodealDoubleDamagewhileyouhaveatleast#Strength": {
 "kr": "힘이 200 이상일 때 %1%의 확률로 2배의 피해를 줌",
+"n": 1
+},
+"#%chancetodealDoubleDamagewithAttacksifAttackTimeislongerthan#second": {
+"kr": "공격 시간이 1초보다 긴 경우 공격 시 %1%의 확률로 2배의 피해를 줌",
 "n": 1
 },
 "#%chancetodealTripleDamage": {
@@ -1099,6 +1103,10 @@
 "kr": "효과를 받는 동안 방어도 %1% 증가",
 "n": 1
 },
+"#%increasedArmourfromEquippedBootsandGloves": {
+"kr": "장착한 장화 및 장갑이 제공하는 방어도 %1% 증가",
+"n": 1
+},
 "#%increasedArmourfromEquippedHelmetandGloves": {
 "kr": "장착한 투구 및 장갑이 제공하는 방어도 %1% 증가",
 "n": 1
@@ -1223,6 +1231,10 @@
 "kr": "민첩 25당 공격 속도 %1% 증가",
 "n": 1
 },
+"#%increasedAttackSpeedperEnemyinCloseRange": {
+"kr": "근거리에 있는 적 하나당 공격 속도 %1% 증가",
+"n": 1
+},
 "#%increasedAttackSpeedpersocketedSearchingEyeJewel": {
 "kr": "장착한 탐색하는 눈 주얼 하나당 공격 속도 %1% 증가",
 "n": 1
@@ -1302,10 +1314,6 @@
 "#%increasedAttackandCastSpeed": {
 "kr": "공격 및 시전 속도 %1% 증가",
 "n": 1
-},
-"#%increasedAttackandCastSpeed#%chancetogainOnslaughtfor#secondsonKill": {
-"kr": "공격 및 시전 속도 %1% 증가처치 시 %2%의 확률로 4초 동안 맹공 획득",
-"n": 2
 },
 "#%increasedAttackandCastSpeedduringOnslaught": {
 "kr": "맹공 상태일 때 공격 및 시전 속도 %1% 증가",
@@ -1517,6 +1525,10 @@
 },
 "#%increasedCharacterSize": {
 "kr": "캐릭터 크기 %1% 증가",
+"n": 1
+},
+"#%increasedChargeDuration": {
+"kr": "충전 지속시간 %1% 증가",
 "n": 1
 },
 "#%increasedChargeRecovery": {
@@ -1947,6 +1959,10 @@
 "kr": "클로 사용 시 피해 %1% 증가",
 "n": 1
 },
+"#%increasedDamagewithClawsagainstEnemiesthatareonLowLife": {
+"kr": "낮은 생명력 상태의 적에 대한 클로 피해 %1% 증가",
+"n": 1
+},
 "#%increasedDamagewithClawswhileonLowLife": {
 "kr": "낮은 생명력 상태일 때 클로 사용 시 피해 %1% 증가",
 "n": 1
@@ -2019,10 +2035,6 @@
 "kr": "영혼 획득 방지 도중 비-바알 스킬로 주는 피해 %1% 증가",
 "n": 1
 },
-"#%increasedDamagewithOneHandedWeapons": {
-"kr": "한손 무기 피해 %1% 증가",
-"n": 1
-},
 "#%increasedDamagewithPoison": {
 "kr": "중독 피해 %1% 증가",
 "n": 1
@@ -2070,10 +2082,6 @@
 "#%increasedDexterity": {
 "kr": "민첩 %1% 증가",
 "n": 1
-},
-"#%increasedDexterity#%increasedIntelligence": {
-"kr": "민첩 %1% 증가지능 %2% 증가",
-"n": 2
 },
 "#%increasedDuration": {
 "kr": "지속시간 %1% 증가",
@@ -2145,6 +2153,10 @@
 },
 "#%increasedEffectofConsecratedGroundyoucreate": {
 "kr": "자신이 생성한 신성화 지대의 효과 %1% 증가",
+"n": 1
+},
+"#%increasedEffectofCruelty": {
+"kr": "잔혹 효과 %1% 증가",
 "n": 1
 },
 "#%increasedEffectofCursesonyou": {
@@ -2363,6 +2375,10 @@
 "kr": "효과를 받는 동안 회피 %1% 증가",
 "n": 1
 },
+"#%increasedEvasionRatingfromEquippedBodyArmour": {
+"kr": "갑옷이 제공하는 회피 %1% 증가",
+"n": 1
+},
 "#%increasedEvasionRatingfromEquippedHelmetandBoots": {
 "kr": "장착한 투구 및 장화가 제공하는 회피 %1% 증가",
 "n": 1
@@ -2434,10 +2450,6 @@
 "#%increasedFireDamageAdds#to#FireDamagetoSpells": {
 "kr": "화염 피해 %1% 증가주문 시전 시 화염 피해 %2~%3 추가",
 "n": 3
-},
-"#%increasedFireDamageper#Strength": {
-"kr": "힘 20당 화염 피해 %1% 증가",
-"n": 1
 },
 "#%increasedFireDamagetaken": {
 "kr": "받는 화염 피해 %1% 증가",
@@ -2881,6 +2893,10 @@
 },
 "#%increasedMinionDuration": {
 "kr": "소환수 지속시간 %1% 증가",
+"n": 1
+},
+"#%increasedMirageArcherDuration": {
+"kr": "신기루 궁수 지속시간 %1% 증가",
 "n": 1
 },
 "#%increasedMovementSpeed": {
@@ -3433,6 +3449,10 @@
 },
 "#%increasedTrapandMineThrowingSpeed": {
 "kr": "덫과 지뢰 투척 속도 %1% 증가",
+"n": 1
+},
+"#%increasedUnarmedAttackSpeedwithMeleeSkills": {
+"kr": "근접 스킬의 비무장 공격 속도 %1% 증가",
 "n": 1
 },
 "#%increasedUnveiledModifiermagnitudes": {
@@ -4107,6 +4127,10 @@
 "kr": "효과를 받는 동안 플레이어에게 적용되는 저주 효과 %1% 감소",
 "n": 1
 },
+"#%reducedEffectofCursesonyouwhileonConsecratedGround": {
+"kr": "신성화 지대에 있는 동안 플레이어에게 적용되는 저주 효과 %1% 감소",
+"n": 1
+},
 "#%reducedEffectofFreezeonyou": {
 "kr": "플레이어에게 적용되는 동결 효과 %1% 감소",
 "n": 1
@@ -4515,10 +4539,6 @@
 "kr": "냉기 저항 %1%피격 시 %2% 확률로 냉기 피해 긴급회피",
 "n": 2
 },
-"#%toColdResistance#%increasedDamagewithHitsagainstChilledEnemies": {
-"kr": "냉기 저항 %1%냉각된 적 명중 시 피해 %2% 증가",
-"n": 2
-},
 "#%toColdResistance#%ofColdDamageLeechedasLife": {
 "kr": "냉기 저항 %1%냉기 피해의 %2%를 생명력으로 흡수",
 "n": 2
@@ -4585,6 +4605,10 @@
 },
 "#%toCriticalStrikeMultiplierifyou'vegainedaPowerChargeRecently": {
 "kr": "최근 4초 이내 권능 충전을 획득한 경우 치명타 피해 배율 %1%",
+"n": 1
+},
+"#%toCriticalStrikeMultiplierifyouhaven'tdealtaCriticalStrikeRecently": {
+"kr": "최근 4초 이내 치명타를 명중시키지 않은 경우 치명타 피해 배율 %1%",
 "n": 1
 },
 "#%toCriticalStrikeMultiplierper#%ChancetoBlockAttackDamage": {
@@ -4821,6 +4845,10 @@
 },
 "#%toOffHandCriticalStrikeChanceper#MaximumEnergyShieldonShield": {
 "kr": "방패의 에너지 보호막 최대치 10당 보조 장비 치명타 확률 %1%",
+"n": 1
+},
+"#%toOffHandCriticalStrikeChancewhileDualWielding": {
+"kr": "쌍수 사용 시 보조 장비 치명타 확률 %1%",
 "n": 1
 },
 "#%toOffHandCriticalStrikeMultiplierper#MaximumEnergyShieldonShield": {
@@ -5659,16 +5687,8 @@
 "kr": "모든 %2 젬 레벨 +%1",
 "n": 2
 },
-"#toLevelofallChaosSkillGems": {
-"kr": "모든 카오스 스킬 젬 레벨 %1",
-"n": 1
-},
 "#toLevelofallChaosSpellSkillGems": {
 "kr": "모든 카오스 주문 스킬 젬 레벨 %1",
-"n": 1
-},
-"#toLevelofallColdSkillGems": {
-"kr": "모든 냉기 스킬 젬 레벨 %1",
 "n": 1
 },
 "#toLevelofallColdSpellSkillGems": {
@@ -5681,10 +5701,6 @@
 },
 "#toLevelofallElementalSupportGemsifthestarsarealigned": {
 "kr": "별들이 정렬하면 모든 원소 보조 젬 레벨 %1",
-"n": 1
-},
-"#toLevelofallFireSkillGems": {
-"kr": "모든 화염 스킬 젬 레벨 %1",
 "n": 1
 },
 "#toLevelofallFireSpellSkillGems": {
@@ -5705,10 +5721,6 @@
 },
 "#toLevelofallMovementSkillGems": {
 "kr": "모든 이동 스킬 젬 레벨 %1",
-"n": 1
-},
-"#toLevelofallPhysicalSkillGems": {
-"kr": "모든 물리 스킬 젬 레벨 %1",
 "n": 1
 },
 "#toLevelofallPhysicalSpellSkillGems": {
@@ -6691,6 +6703,10 @@
 "kr": "투사체 발사 공격이 강철 조각 최대 %1개 추가 소모",
 "n": 1
 },
+"AttackswithAxesorSwordsgrant#RageonHit": {
+"kr": "도끼나 검 공격 명중 시 격노 %1 획득",
+"n": 1
+},
 "AttackswiththisWeaponPenetrate#%ChaosResistance": {
 "kr": "이 무기로 공격 시 %1%의 카오스 저항 관통",
 "n": 1
@@ -6769,6 +6785,10 @@
 },
 "BowAttacksfire#additionalArrowsifyouhaven'tCastDashrecently": {
 "kr": "최근 4초 이내 질주를 시전하지 않은 경우 활 공격 시 화살 %1개 추가 발사",
+"n": 1
+},
+"BrandRecallhas#%increasedCooldownRecoveryRate": {
+"kr": "낙인 소환의 재사용 대기시간 회복 속도 %1% 증가",
 "n": 1
 },
 "BrandSkillshave#%increasedDuration": {
@@ -6855,12 +6875,20 @@
 "kr": "비-발동형 스킬로 화살 발사 시 공허 충전을 소모하여 %1레벨 공허 사격 발동",
 "n": 1
 },
+"Convocationhas#%increasedCooldownRecoveryRate": {
+"kr": "소집의 재사용 대기시간 회복 속도 %1% 증가",
+"n": 1
+},
 "CoverFullLifeEnemiesinAshfor#secondsonMeleeWeaponHit": {
 "kr": "근접 무기로 생명력이 최대인 적 명중 시 해당 적을 %1초 동안 재로 뒤덮음",
 "n": 1
 },
 "CriticalStrikeChanceis#%forHitswiththisWeapon": {
 "kr": "이 무기로 적 명중 시 치명타 확률 %1%",
+"n": 1
+},
+"CriticalStrikeswithBowshavea#%chancetoPoisontheEnemy": {
+"kr": "활로 치명타 시 %1%의 확률로 적 중독 유발",
 "n": 1
 },
 "CullingStrike#%increasedAreaofEffectifyou'vedealtaCullingStrikeRecently": {
@@ -6979,10 +7007,6 @@
 "kr": "이동 중 %1초 동안 지속되는 허약의 지대 생성",
 "n": 1
 },
-"DropsBurningGroundwhilemoving,dealing#FireDamagepersecondfor#seconds": {
-"kr": "이동 중 용암 지대를 생성하여 %2초 동안 1초마다 %1의 화염 피해를 줌",
-"n": 2
-},
 "DropsSappedGroundwhilemoving,lasting#seconds": {
 "kr": "이동 중 %1초 동안 지속되는 활력 감소의 지대 생성",
 "n": 1
@@ -6998,10 +7022,6 @@
 "DuringEffect,DamagePenetrates#%ResistanceofeachElementforwhichyourUncappedElementalResistanceishighest": {
 "kr": "효과를 받는 동안, 피해가 자신의 비 제한 원소 저항 중 가장 높은 원소 저항의 %1%만큼 관통",
 "n": 1
-},
-"EachProjectilecreatedbyAttacksyoumakewithaMeleeWeaponhasbetween#%moreand#%lessProjectileSpeedatrandom": {
-"kr": "플레이어의 근접 무기 공격으로 생성된 각 투사체의 투사체 속도가%1% 증폭된 수치와 %2% 감폭된 수치 사이에서 무작위로 결정",
-"n": 2
 },
 "EachRagealsogrants#%toDamageoverTimeMultiplierforBleedingwhilewieldinganAxe": {
 "kr": "도끼 장착 시 격노 하나당 추가로 출혈 지속 피해 배율 %1%",
@@ -7027,8 +7047,16 @@
 "kr": "인내의 함성의 재사용 대기시간 회복 속도 %1% 증가",
 "n": 1
 },
+"EnemiesBlindedbyyouhave#%reducedCriticalStrikeChance": {
+"kr": "플레이어가 실명시킨 적의 치명타 확률 %1% 감소",
+"n": 1
+},
 "EnemiesCursedbyyoutake#%increasedDamageif#%ofCurseDurationexpired": {
 "kr": "플레이어가 저주한 적의 저주 지속시간이 75% 경과하면 해당 적이 받는 피해 %1% 증가",
+"n": 1
+},
+"EnemiesHinderedbyyouhave#%reducedLifeRegenerationrate": {
+"kr": "플레이어가 이동 방해한 적의 생명력 재생 속도 %1% 감소",
 "n": 1
 },
 "EnemiesIgnitedbyyouduringEffecttake#%increasedDamage": {
@@ -7037,6 +7065,10 @@
 },
 "EnemiesIgnitedbyyouhave#%ofPhysicalDamagetheydealconvertedtoFire": {
 "kr": "자신이 점화한 적이 주는 물리 피해의 %1%를 화염 피해로 전환",
+"n": 1
+},
+"EnemiesIntimidatedbyyouhave#%increaseddurationofstunsagainstthem": {
+"kr": "플레이어가 위협한 적의 기절 지속시간 %1% 증가",
 "n": 1
 },
 "EnemiesKilledbyZombies'HitsExplode,dealing#%oftheirLifeasFireDamage": {
@@ -7057,6 +7089,10 @@
 },
 "EnemiesTauntedbyyourWarcriestake#%increasedDamage": {
 "kr": "함성으로 도발한 적이 받는 피해 %1% 증가",
+"n": 1
+},
+"EnemiesWitheredbyyouhave#%toallResistances": {
+"kr": "플레이어가 위축시킨 적의 모든 저항 %1%",
 "n": 1
 },
 "Enemieshave#%reducedEvasionifyouhaveHitthemRecently": {
@@ -7161,6 +7197,10 @@
 },
 "ExertedAttacksdeal#%increasedDamage": {
 "kr": "전력 공격이 주는 피해 %1% 증가",
+"n": 1
+},
+"FinalRepeatofSpellshas#%increasedAreaofEffect": {
+"kr": "주문 마지막 반복의 효과 범위 %1% 증가",
 "n": 1
 },
 "Flasksappliedtoyouhave#%increasedEffect": {
@@ -7485,6 +7525,14 @@
 },
 "Gain#Remembrancewhenyouspendatotalof#EnergyShieldwithnoShaperMemorySummoned": {
 "kr": "쉐이퍼의 기억을 소환하지 않고 에너지 보호막을 총 %1 소모하면추모 1 획득",
+"n": 1
+},
+"GainAddedSpellDamageequalto#%ofDamageofEquippedDaggerIftwoDaggersareEquipped,eachcontributes#%asmuchAddedDamage": {
+"kr": "장착한 단검 피해의 %1%와 동일한 추가 주문 피해 획득단검 2개를 장착할 경우, 각 단검 피해의 60%가 추가 피해에 더해짐",
+"n": 1
+},
+"GainAddedSpellDamageequalto#%ofDamageofEquippedWandIftwoWandsareEquipped,eachcontributeshalfasmuchAddedDamage": {
+"kr": "장착한 마법봉 피해의 %1%와 동일한 추가 주문 피해 획득마법봉 2개를 장착할 경우, 각 마법봉 피해의 절반이 추가 피해에 더해짐",
 "n": 1
 },
 "GainAdrenalinefor#secondsonKill": {
@@ -8027,6 +8075,14 @@
 "kr": "소환수가 물리 피해의 %1%를 냉기 피해로 전환",
 "n": 1
 },
+"Minionsconvert#%ofPhysicalDamagetoFireDamage": {
+"kr": "소환수가 물리 피해의 %1%를 화염 피해로 전환",
+"n": 1
+},
+"Minionsconvert#%ofPhysicalDamagetoLightningDamage": {
+"kr": "소환수가 물리 피해의 %1%를 번개 피해로 전환",
+"n": 1
+},
 "MinionscreatedRecentlyhave#%increasedCriticalHitChance": {
 "kr": "최근 4초 이내 생성된 소환수의 치명타 명중 확률 %1% 증가",
 "n": 1
@@ -8041,10 +8097,6 @@
 },
 "Minionsdeal#%increasedDamageifyou'veHitRecently": {
 "kr": "최근 4초 이내 적 명중 시 소환수가 주는 피해 %1% 증가",
-"n": 1
-},
-"Minionsdeal#%increasedDamageifyou'veusedaMinionSkillRecently": {
-"kr": "최근 4초 이내 소환수 스킬을 사용한 경우 소환수 피해 %1% 증가",
 "n": 1
 },
 "Minionsdeal#%increasedDamageper#Dexterity": {
@@ -8163,10 +8215,6 @@
 "kr": "소환수의 최대 생명력 %1% 증가",
 "n": 1
 },
-"Minionshave#%increasedmaximumLife#tomaximumnumberofRaisedZombies#tomaximumnumberofSkeletons": {
-"kr": "소환수의 최대 생명력 %1% 증가소환 가능한 좀비 최대치 %2해골 최대치 %3",
-"n": 3
-},
 "Minionshave#%increasedmaximumLifeMinionsRegenerate#%ofLifepersecond": {
 "kr": "소환수의 최대 생명력 %1% 증가소환수가 1초마다 생명력의 %2% 재생",
 "n": 2
@@ -8236,10 +8284,6 @@
 "n": 1
 },
 "Non-ChannellingSkillshave#toTotalManaCost": {
-"kr": "비-집중 유지 스킬의 총 마나 소모 %1",
-"n": 1
-},
-"Non-ChannellingSkillshave(#-#toTotalManaCost": {
 "kr": "비-집중 유지 스킬의 총 마나 소모 %1",
 "n": 1
 },
@@ -8583,6 +8627,10 @@
 "kr": "막아낼 시 최대 마나의 %1% 회복",
 "n": 1
 },
+"Recover#LifewhenyouBlock": {
+"kr": "막아낼 시 생명력 %1 회복",
+"n": 1
+},
 "Recover#LifewhenyouIgniteanEnemy": {
 "kr": "점화한 적 하나당 생명력 %1 회복",
 "n": 1
@@ -8625,6 +8673,10 @@
 },
 "Regenerate#%ofEnergyShieldpersecondwhileShocked": {
 "kr": "감전 상태일 때 1초마다 에너지 보호막의 %1% 재생",
+"n": 1
+},
+"Regenerate#%ofLifeperSecondifyou'veDetonatedaMineRecently": {
+"kr": "최근 4초 이내에 지뢰를 폭발시켰을 경우 1초마다 생명력의 %1% 재생",
 "n": 1
 },
 "Regenerate#%ofLifepersecond": {
@@ -8823,12 +8875,12 @@
 "kr": "최근 4초 이내 이동 스킬을 사용한 경우 투사체 %1개 추가 발사",
 "n": 1
 },
-"Skillshave#%toCriticalStrikeChanceforeachWarcryExertingthem": {
-"kr": "스킬을 전력 공격으로 만드는 함성 하나당 스킬의 치명타 확률 %1%",
-"n": 1
-},
 "SkillssupportedbyUnleashhave#tomaximumnumberofSeals": {
 "kr": "촉발 보조 젬 효과가 적용되는 스킬이 가지는 최대 봉인 수 %1",
+"n": 1
+},
+"SkillsthatSummonaTotemhave#%chancetoSummontwoTotemsinsteadofone": {
+"kr": "토템 1개를 소환하는 스킬이 %1%의 확률로 1개가 아닌 2개를 소환",
 "n": 1
 },
 "SkillsthatleaveLingeringBladeshave#toMaximumLingeringBlades": {
@@ -9073,6 +9125,10 @@
 },
 "TempestShieldhas#%increasedBuffEffect": {
 "kr": "폭풍의 방패의 버프 효과 %1% 증가",
+"n": 1
+},
+"Thefirst#ManaBurnappliedtoyouhavenoeffect": {
+"kr": "자신에게 적용되는 첫 %1개의 마나 연소의 효과가 적용되지 않음",
 "n": 1
 },
 "ThisJewel'sSockethas#%increasedeffectperAllocatedPassiveSkillbetweenitandyourClass'startinglocation": {
@@ -10987,6 +11043,14 @@
 "kr": "타락한 아이템 %1개 장착: 자신에게 적용된 카오스 피해에 비례하여 생명력 흡수 회복",
 "n": 1
 },
+"With#IntelligenceinRadius,#%ofGlacialCascadePhysicalDamageConvertedtoColdDamage": {
+"kr": "반경 내 지능이 40 이상이면 빙하 폭포 물리 피해의 %1%를냉기 피해로 전환",
+"n": 1
+},
+"With#IntelligenceinRadius,GlacialCascadehas#additionalBursts": {
+"kr": "반경 내 지능이 40 이상이면 빙하 폭포가 %1회 추가 폭발",
+"n": 1
+},
 "With#NotablesAllocatedinRadius,WhenyouKillaRaremonster,yougain#ofitsModifiersfor#seconds": {
 "kr": "반경 내 주요 스킬 4개가 할당된 상태에서 희귀 몬스터 처치 시 20초 동안 해당 몬스터의 속성 중 %1개 획득",
 "n": 1
@@ -11099,6 +11163,14 @@
 "kr": "반경 내 지능이 40 이상이면 동결 파동이 투사체 %1개 추가 발사",
 "n": 1
 },
+"Withatleast#IntelligenceinRadius,FrostboltProjectilesgain#%increasedProjectileSpeedpersecond": {
+"kr": "반경 내 지능이 40 이상이면 서리 구체 투사체의 투사체 속도 1초마다 %1% 증가",
+"n": 1
+},
+"Withatleast#IntelligenceinRadius,Frostboltfires#additionalProjectiles": {
+"kr": "반경 내 지능이 40 이상이면 서리 구체가 투사체 %1개 추가 발사",
+"n": 1
+},
 "Withatleast#IntelligenceinRadius,RaisedSpectreshavea#%chancetogainSoulEaterfor#secondsonKill": {
 "kr": "반경 내 지능이 40 이상이면 처치 시 소환한 망령이 %1%의 확률로 20초 동안 영혼 포식자 획득",
 "n": 1
@@ -11153,14 +11225,6 @@
 },
 "Withatleast#StrengthinRadius,HitswithVigilantStrikeFortifyyouandAllieswithina#metrebaseradiusfor#seconds": {
 "kr": "반경 내 힘이 40 이상이면 경계 타격 명중 시 %1초 동안 자신과 기본 반경 10미터 내 동료들의 방어 상승",
-"n": 1
-},
-"Withatleast#StrengthinRadius,MoltenStrikeProjectilesChain#times": {
-"kr": "반경 내 힘이 40 이상이면 용암 타격의 투사체 연쇄 %1회",
-"n": 1
-},
-"Withatleast#StrengthinRadius,MoltenStrikefires#%lessProjectiles": {
-"kr": "반경 내 힘이 40 이상이면 용암 타격의 투사체 개수 %1% 감폭",
 "n": 1
 },
 "WitheredyouInflictexpires#%slower": {
@@ -11269,6 +11333,10 @@
 },
 "YourHitstreatLightningResistanceas#%higherthanactualvalue": {
 "kr": "플레이어가 명중 시 번개 저항을 실제 값보다 %1% 높게 취급",
+"n": 1
+},
+"YourLinkedtargetsdeal#%increasedDamage": {
+"kr": "연결된 대상이 주는 피해 %1% 증가",
 "n": 1
 },
 "YourMinionsspreadBurningGroundonDeath,dealing#%oftheirmaximumLifeasFireDamagepersecond": {
