@@ -91,12 +91,12 @@
 "kr": "쌍수 장착 시 주문 피해 막기 확률 %1%",
 "n": 1
 },
-"#%ChancetoBlockSpellDamagewhileinOffHand": {
-"kr": "보조 장비로 장착 시 주문 피해 막기 확률 %1%",
+"#%ChancetoBlockSpellDamagewhileholdingaShield": {
+"kr": "방패를 들고 있는 동안 주문 피해 막기 확률 %1%",
 "n": 1
 },
-"#%ChancetoBlockSpellDamagewhileonLowLife": {
-"kr": "낮은 생명력 상태일 때 주문 피해 막기 확률 %1%",
+"#%ChancetoBlockSpellDamagewhileinOffHand": {
+"kr": "보조 장비로 장착 시 주문 피해 막기 확률 %1%",
 "n": 1
 },
 "#%ChancetoBlockSpellDamagewhilewieldingaStaff": {
@@ -127,10 +127,6 @@
 "kr": "명중 시 %1%의 일반 확률로 적 실명 유발",
 "n": 1
 },
-"#%additionalPhysicalDamageReduction": {
-"kr": "받는 물리 피해 %1% 추가 감소",
-"n": 1
-},
 "#%additionalPhysicalDamageReductionCannotrollModifiersofNon-PhysicalDamageTypes": {
 "kr": "받는 물리 피해 %1% 추가 감소비-물리 피해 유형의 속성 부여 불가",
 "n": 1
@@ -151,10 +147,6 @@
 "kr": "이동 중 받는 물리 피해 %1% 추가 감소",
 "n": 1
 },
-"#%additionalPhysicalDamageReductionwhilestationary": {
-"kr": "정지 상태일 때 받는 물리 피해 %1% 추가 감소",
-"n": 1
-},
 "#%chanceforBleedinginflictedwiththisWeapontodeal#%moreDamage": {
 "kr": "이 무기로 유발한 출혈 피해 %1%의 확률로 100% 증폭",
 "n": 1
@@ -168,7 +160,7 @@
 "n": 1
 },
 "#%chanceforPoisonsinflictedwiththisWeapontodeal#%moreDamage": {
-"kr": "이 무기로 유발한 중독 피해 %1%의 확률로 100% 증폭",
+"kr": "이 무기로 유발한 중독 피해 %1%의 확률로 300% 증폭",
 "n": 1
 },
 "#%chanceforSlainmonsterstodropanadditionalScrollofWisdom": {
@@ -367,16 +359,8 @@
 "kr": "%1%의 확률로 중독 긴급회피",
 "n": 1
 },
-"#%chancetoAvoidbeingPoisoned#%chancetoAvoidBleeding": {
-"kr": "%1%의 확률로 중독 긴급회피%2%의 확률로 출혈 긴급회피",
-"n": 2
-},
 "#%chancetoAvoidbeingShocked": {
 "kr": "%1%의 확률로 감전 긴급회피",
-"n": 1
-},
-"#%chancetoAvoidbeingShockedduringEffect": {
-"kr": "효과를 받는 동안 %1%의 확률로 감전 긴급회피",
 "n": 1
 },
 "#%chancetoAvoidbeingShockedwhileChilled": {
@@ -439,20 +423,12 @@
 "kr": "공격 적중 회피 확률 %1%",
 "n": 1
 },
-"#%chancetoExtinguishEnemiesonHit": {
-"kr": "명중 시 %1%의 확률로 적 소진 유발",
-"n": 1
-},
 "#%chancetoFreeze": {
 "kr": "%1%의 확률로 동결 유발",
 "n": 1
 },
 "#%chancetoFreeze,ShockandIgnite": {
 "kr": "%1%의 확률로 동결, 감전 및 점화 유발",
-"n": 1
-},
-"#%chancetoFreeze,ShockandIgniteduringEffect": {
-"kr": "효과를 받는 동안 %1%의 확률로 동결, 감전 및 점화 유발",
 "n": 1
 },
 "#%chancetoFreezeFreezeEnemiesasthoughdealing#%moreDamage": {
@@ -474,10 +450,6 @@
 "#%chancetoIgnite": {
 "kr": "%1%의 확률로 점화 유발",
 "n": 1
-},
-"#%chancetoIgniteIgnitesyouinflictdealDamage#%Faster": {
-"kr": "%1%의 확률로 점화 유발플레이어가 유발한 점화가 피해 %2% 가속",
-"n": 2
 },
 "#%chancetoIgnitewheninMainHand": {
 "kr": "주 무기로 장착 시 %1%의 확률로 점화 유발",
@@ -695,21 +667,9 @@
 "kr": "%1%의 확률로 기절 지속시간 2배",
 "n": 1
 },
-"#%chancetogainElusiveonCriticalStrike": {
-"kr": "치명타 명중 시 %1% 확률로 도피 획득",
-"n": 1
-},
-"#%chancetogainElusiveonCriticalStrike#%increasedElusiveEffect": {
-"kr": "치명타 명중 시 %1% 확률로 도피 획득도피 효과 %2% 증가",
-"n": 2
-},
 "#%chancetogainOnslaughtfor#secondsonKill": {
 "kr": "처치 시 %1%의 확률로 4초 동안 맹공 획득",
 "n": 1
-},
-"#%chancetogainOnslaughtfor#secondsonKill#%increasedAttack,CastandMovementSpeedwhileyouhaveOnslaught": {
-"kr": "처치 시 %1%의 확률로 4초 동안 맹공 획득맹공 상태일 때 공격, 시전 및 이동 속도 %2% 증가",
-"n": 2
 },
 "#%chancetogainOnslaughtwhenyouuseaFlask": {
 "kr": "플라스크 사용 시 %1%의 확률로 맹공 획득",
@@ -963,17 +923,9 @@
 "kr": "마법봉 사용 시 정확도 %1% 증가",
 "n": 1
 },
-"#%increasedActionSpeed": {
-"kr": "동작 속도 %1% 증가",
-"n": 1
-},
 "#%increasedAmountRecovered": {
 "kr": "회복량 %1% 증가",
 "n": 1
-},
-"#%increasedAmountRecovered#%reducedRecoveryrate": {
-"kr": "회복량 %1% 증가회복 속도 %2% 감소",
-"n": 2
 },
 "#%increasedAmountRecoveredManaRecoveryoccursinstantlyattheendofEffect": {
 "kr": "회복량 %1% 증가효과가 끝나면 마나 회복 즉시 발동",
@@ -993,10 +945,6 @@
 },
 "#%increasedAreaofEffect#%increasedAreaDamage": {
 "kr": "효과 범위 %1% 증가범위 피해 %2% 증가",
-"n": 2
-},
-"#%increasedAreaofEffectEnemiesyouKillhavea#%chancetoExplode,dealingatenthoftheirmaximumLifeasPhysicalDamage": {
-"kr": "효과 범위 %1% 증가자신이 처치한 적이 %2%의 확률로 폭발하여, 최대 생명력의 1/10을 물리 피해로 줌",
 "n": 2
 },
 "#%increasedAreaofEffectduringEffect": {
@@ -1031,17 +979,9 @@
 "kr": "광란 처치 25회당 효과 범위 %1% 증가",
 "n": 1
 },
-"#%increasedAreaofEffectper#Strength": {
-"kr": "힘 50당 효과 범위 %1% 증가",
-"n": 1
-},
 "#%increasedAreaofEffectperEnduranceCharge": {
 "kr": "인내 충전 하나당 효과 범위 %1% 증가",
 "n": 1
-},
-"#%increasedAreaofEffectperEnduranceChargeGain#EnduranceChargeseverysecondifyou'vebeenHitRecently": {
-"kr": "인내 충전 하나당 효과 범위 %1% 증가최근 4초 이내 피격된 경우 1초마다 인내 충전 %2개 획득",
-"n": 2
 },
 "#%increasedAreaofEffectperRedSocket": {
 "kr": "빨간 홈 하나당 효과 범위 %1% 증가",
@@ -1098,10 +1038,6 @@
 "#%increasedArmourandEvasion#tomaximumLife": {
 "kr": "방어도 및 회피 %1% 증가생명력 최대치 %2",
 "n": 2
-},
-"#%increasedArmourduringEffect": {
-"kr": "효과를 받는 동안 방어도 %1% 증가",
-"n": 1
 },
 "#%increasedArmourfromEquippedBootsandGloves": {
 "kr": "장착한 장화 및 장갑이 제공하는 방어도 %1% 증가",
@@ -1319,10 +1255,6 @@
 "kr": "맹공 상태일 때 공격 및 시전 속도 %1% 증가",
 "n": 1
 },
-"#%increasedAttackandCastSpeedforeachEnemywithin#metres,uptoamaximumof#%": {
-"kr": "6미터 내의 적 하나당 공격 및 시전 속도 %1%씩, 최대 30%까지 증가",
-"n": 1
-},
 "#%increasedAttackandCastSpeedifCorrupted": {
 "kr": "타락 시 공격 및 시전 속도 %1% 증가",
 "n": 1
@@ -1369,10 +1301,6 @@
 },
 "#%increasedBlindEffect": {
 "kr": "실명 효과 %1% 증가",
-"n": 1
-},
-"#%increasedBlockandStunRecoveryduringEffect": {
-"kr": "효과를 받는 동안 막기 및 기절 회복 %1% 증가",
 "n": 1
 },
 "#%increasedBrandAttachmentrange": {
@@ -1559,10 +1487,6 @@
 "kr": "적에게 적용되는 냉각 지속시간 %1% 증가",
 "n": 1
 },
-"#%increasedChillDurationonEnemiesYouhaveChillingConfluxfor#secondsevery#seconds": {
-"kr": "적에게 적용되는 냉각 지속시간 %1% 증가8초마다 3초 동안 냉각 융합 획득",
-"n": 1
-},
 "#%increasedClawPhysicalDamageper#DexterityAllocatedinRadius": {
 "kr": "반경 내 할당된 민첩 %1당 클로 물리 피해 1% 증가",
 "n": 1
@@ -1723,10 +1647,6 @@
 "kr": "지능 25당 치명타 확률 %1% 증가",
 "n": 1
 },
-"#%increasedCriticalStrikeChanceper#StrengthGainAccuracyRatingequaltoyourStrength": {
-"kr": "힘 10당 치명타 확률 %1% 증가힘과 동일한 정확도 획득",
-"n": 1
-},
 "#%increasedCriticalStrikeChancepersocketedHypnoticEyeJewel": {
 "kr": "장착한 최면 거는 눈 주얼 하나당 치명타 확률 %1% 증가",
 "n": 1
@@ -1754,10 +1674,6 @@
 "#%increasedCriticalStrikeChancewithLightningSkills": {
 "kr": "번개 스킬 치명타 확률 %1% 증가",
 "n": 1
-},
-"#%increasedCriticalStrikeChancewithMines#%toCriticalStrikeMultiplierwithMines": {
-"kr": "지뢰 사용 시 치명타 확률 %1% 증가지뢰 사용 시 치명타 피해 배율 %2%",
-"n": 2
 },
 "#%increasedCriticalStrikeChancewithOneHandedMeleeWeapons": {
 "kr": "한손 근접 무기 사용 시 치명타 확률 %1% 증가",
@@ -1797,10 +1713,6 @@
 },
 "#%increasedDamageforeachMagicItemEquipped": {
 "kr": "장착한 마법 아이템 1개당 피해 %1% 증가",
-"n": 1
-},
-"#%increasedDamageforeachTrapandMineyouhave": {
-"kr": "보유한 각각의 덫 및 지뢰 피해 %1% 증가",
 "n": 1
 },
 "#%increasedDamageifCorrupted": {
@@ -2035,6 +1947,10 @@
 "kr": "영혼 획득 방지 도중 비-바알 스킬로 주는 피해 %1% 증가",
 "n": 1
 },
+"#%increasedDamagewithOneHandedWeapons": {
+"kr": "한손 무기 피해 %1% 증가",
+"n": 1
+},
 "#%increasedDamagewithPoison": {
 "kr": "중독 피해 %1% 증가",
 "n": 1
@@ -2175,10 +2091,6 @@
 "kr": "번개 상태 이상 효과 %1% 증가",
 "n": 1
 },
-"#%increasedEffectofNon-CurseAurasfromyourSkillsonEnemies": {
-"kr": "적에게 적용되는 플레이어의 비-저주 오라 스킬 효과 %1% 증가",
-"n": 1
-},
 "#%increasedEffectofNon-DamagingAilments": {
 "kr": "비-피해 상태 이상 효과 %1% 증가",
 "n": 1
@@ -2207,10 +2119,6 @@
 "kr": "보조 대상 저주 효과 %1% 증가보조 대상 스킬의 저주 지속시간 %2% 감소",
 "n": 2
 },
-"#%increasedEffectofTailwindonyouYouhaveTailwindifyouhavedealtaCriticalStrikeRecently": {
-"kr": "플레이어에게 적용되는 순풍 효과 %1% 증가최근 4초 이내 치명타 명중 시 순풍 획득",
-"n": 1
-},
 "#%increasedEffectofnon-KeystonePassiveSkillsinRadius": {
 "kr": "반경 내 비-핵심노드 패시브 스킬 효과 %1% 증가",
 "n": 1
@@ -2221,10 +2129,6 @@
 },
 "#%increasedEffectoftheBuffgrantedbyyourChaosGolems": {
 "kr": "카오스 골렘의 버프 효과 %1% 증가",
-"n": 1
-},
-"#%increasedEffectoftheBuffgrantedbyyourFlameGolems": {
-"kr": "화염 골렘이 제공하는 버프 효과 %1% 증가",
 "n": 1
 },
 "#%increasedEffectoftheBuffgrantedbyyourIceGolems": {
@@ -2371,16 +2275,8 @@
 "kr": "회피 및 방어도 %1% 증가",
 "n": 1
 },
-"#%increasedEvasionRatingduringEffect": {
-"kr": "효과를 받는 동안 회피 %1% 증가",
-"n": 1
-},
 "#%increasedEvasionRatingfromEquippedBodyArmour": {
 "kr": "갑옷이 제공하는 회피 %1% 증가",
-"n": 1
-},
-"#%increasedEvasionRatingfromEquippedHelmetandBoots": {
-"kr": "장착한 투구 및 장화가 제공하는 회피 %1% 증가",
 "n": 1
 },
 "#%increasedEvasionRatingifyou'veCastDashrecently": {
@@ -2450,6 +2346,10 @@
 "#%increasedFireDamageAdds#to#FireDamagetoSpells": {
 "kr": "화염 피해 %1% 증가주문 시전 시 화염 피해 %2~%3 추가",
 "n": 3
+},
+"#%increasedFireDamageper#Strength": {
+"kr": "힘 20당 화염 피해 %1% 증가",
+"n": 1
 },
 "#%increasedFireDamagetaken": {
 "kr": "받는 화염 피해 %1% 증가",
@@ -2595,10 +2495,6 @@
 "kr": "일반 방어력 %1% 증가",
 "n": 1
 },
-"#%increasedGlobalDefencesiftherearenoDefenceModifiersonotherEquippedItems": {
-"kr": "장착 중인 다른 아이템에 방어력 속성이 부여되지 않은 경우 일반 방어력 %1% 증가",
-"n": 1
-},
 "#%increasedGlobalDefencesperEmptySocket": {
 "kr": "빈 홈 하나당 일반 방어력 %1% 증가",
 "n": 1
@@ -2638,10 +2534,6 @@
 "#%increasedIgniteDurationonEnemiesIgnitesyouinflictdealDamage#%Faster": {
 "kr": "적에게 적용되는 점화 지속시간 %1% 증가플레이어가 유발한 점화가 피해 %2% 가속",
 "n": 2
-},
-"#%increasedIgniteDurationonEnemiesYouhaveIgnitingConfluxfor#secondsevery#seconds": {
-"kr": "적에게 적용되는 점화 지속시간 %1% 증가8초마다 3초 동안 점화 융합 획득",
-"n": 1
 },
 "#%increasedImpaleEffect": {
 "kr": "꿰뚫기 효과 %1% 증가",
@@ -2811,10 +2703,6 @@
 "kr": "스킬의 마나 점유 효율 %1% 증가",
 "n": 1
 },
-"#%increasedManaReservationEfficiencyofSkillsSupportedbySpellslinger": {
-"kr": "주문투척 보조 효과가 적용되는 스킬의 마나 점유 효율 %1% 증가",
-"n": 1
-},
 "#%increasedManaReservationEfficiencyofSkillsthatthrowMines": {
 "kr": "지뢰 투척 스킬의 마나 점유 효율 %1% 증가",
 "n": 1
@@ -2923,10 +2811,6 @@
 "kr": "이동 속도 %1% 증가최근 4초 이내 피격되지 않은 경우 이동 속도 %2% 증가",
 "n": 2
 },
-"#%increasedMovementSpeedduringEffect": {
-"kr": "효과를 받는 동안 이동 속도 %1% 증가",
-"n": 1
-},
 "#%increasedMovementSpeedduringanyFlaskEffect": {
 "kr": "아무 플라스크나 효과를 받는 동안 이동 속도 %1% 증가",
 "n": 1
@@ -2970,10 +2854,6 @@
 "#%increasedMovementSpeedperFrenzyCharge": {
 "kr": "격분 충전 하나당 이동 속도 %1% 증가",
 "n": 1
-},
-"#%increasedMovementSpeedperFrenzyCharge#%chancetogainaFrenzyChargeonHit": {
-"kr": "격분 충전 하나당 이동 속도 %1% 증가명중 시 %2%의 확률로 격분 충전 획득",
-"n": 2
 },
 "#%increasedMovementSpeedwhenonFullLife": {
 "kr": "생명력이 최대일 때 이동 속도 %1% 증가",
@@ -3053,10 +2933,6 @@
 },
 "#%increasedPhysicalDamage#%toGlobalCriticalStrikeMultiplier": {
 "kr": "물리 피해 %1% 증가일반 치명타 피해 배율 %2%",
-"n": 2
-},
-"#%increasedPhysicalDamage#toAccuracyRating": {
-"kr": "물리 피해 %1% 증가정확도 %2",
 "n": 2
 },
 "#%increasedPhysicalDamageGain#%ofPhysicalDamageasExtraChaosDamage": {
@@ -3153,10 +3029,6 @@
 },
 "#%increasedPoisonDuration#%increasedDamagewithPoison": {
 "kr": "중독 지속시간 %1% 증가중독 피해 %2% 증가",
-"n": 2
-},
-"#%increasedPoisonDurationPoisonsyouinflictdealDamage#%Faster": {
-"kr": "중독 지속시간 %1% 증가플레이어가 유발한 중독이 피해 %2% 가속",
 "n": 2
 },
 "#%increasedPoisonDurationperPowerCharge": {
@@ -3383,14 +3255,6 @@
 "kr": "힘 %1% 증가",
 "n": 1
 },
-"#%increasedStrength#%increasedDexterity": {
-"kr": "힘 %1% 증가민첩 %2% 증가",
-"n": 2
-},
-"#%increasedStrength#%increasedIntelligence": {
-"kr": "힘 %1% 증가지능 %2% 증가",
-"n": 2
-},
 "#%increasedStrengthRequirement": {
 "kr": "힘 요구사항 %1% 증가",
 "n": 1
@@ -3471,10 +3335,6 @@
 "kr": "함성 버프 효과 %1% 증가",
 "n": 1
 },
-"#%increasedWarcryBuffEffectWarcrySkillshave#%increasedAreaofEffect": {
-"kr": "함성 버프 효과 %1% 증가함성 스킬의 효과 범위 %2% 증가",
-"n": 2
-},
 "#%increasedWarcryCooldownRecoveryRate": {
 "kr": "함성 재사용 대기시간 회복 속도 %1% 증가",
 "n": 1
@@ -3490,10 +3350,6 @@
 "#%increasedeffect": {
 "kr": "효과 %1% 증가",
 "n": 1
-},
-"#%increasedeffect#%increasedManaBurnrate": {
-"kr": "효과 %1% 증가마나 연소 속도 %2% 증가",
-"n": 2
 },
 "#%increasedeffectGainsnoChargesduringEffect": {
 "kr": "효과 %1% 증가효과를 받는 동안 충전 획득 불가",
@@ -3567,10 +3423,6 @@
 "kr": "피해 %1% 감폭",
 "n": 1
 },
-"#%lessDamageTakenper#Dexterity": {
-"kr": "민첩 %1당 받는 피해 1% 감폭",
-"n": 1
-},
 "#%lessDamageTakenper#Intelligence": {
 "kr": "지능 %1당 받는 피해 1% 감폭",
 "n": 1
@@ -3597,10 +3449,6 @@
 },
 "#%lessDurationImmunitytoPoisonduringEffect": {
 "kr": "지속시간 %1% 감폭효과를 받는 동안 중독 면역",
-"n": 1
-},
-"#%lessDurationImmunitytoShockduringEffect": {
-"kr": "지속시간 %1% 감폭효과를 받는 동안 감전 면역",
 "n": 1
 },
 "#%lessDurationofIgnitesyouinflict": {
@@ -3665,10 +3513,6 @@
 },
 "#%moreRecoveryifusedwhileonLowLife": {
 "kr": "낮은 생명력 상태일 때 사용 시 회복 %1% 증폭",
-"n": 1
-},
-"#%ofArmourappliestoFire,ColdandLightningDamagetakenfromHitsifyouhaveBlockedRecently": {
-"kr": "최근 4초 이내에 막아낸 경우 피격 시 받는 화염, 냉기, 번개 피해에 방어도의 %1% 적용",
 "n": 1
 },
 "#%ofAttackDamageLeechedasLife": {
@@ -3761,10 +3605,6 @@
 },
 "#%ofDamagefromHitsistakenfromyourRaisedSpectres'Lifebeforeyou": {
 "kr": "피격 시 받는 피해의 %1%를 자신보다 자신의 망령이 먼저 받음",
-"n": 1
-},
-"#%ofDamageistakenfromManabeforeLife": {
-"kr": "받는 피해의 %1%를 생명력 대신 마나로 소모",
 "n": 1
 },
 "#%ofDamageistakenfromManabeforeLifeperPowerCharge": {
@@ -3951,10 +3791,6 @@
 "kr": "물리 피해의 %1%를 생명력 대신 마나로 소모",
 "n": 1
 },
-"#%ofPhysicalDamagetakenRecoupedasLife": {
-"kr": "받은 물리 피해의 %1%를 생명력으로 회생",
-"n": 1
-},
 "#%ofSpellDamageLeechedasEnergyShield": {
 "kr": "주문 피해의 %1%를 에너지 보호막으로 흡수",
 "n": 1
@@ -4095,10 +3931,6 @@
 "kr": "지속시간 %1% 감소",
 "n": 1
 },
-"#%reducedDuration#%increasedeffect": {
-"kr": "지속시간 %1% 감소효과 %2% 증가",
-"n": 2
-},
 "#%reducedDurationofAilmentsonEnemies": {
 "kr": "적에게 적용되는 상태 이상 지속시간 %1% 감소",
 "n": 1
@@ -4121,10 +3953,6 @@
 },
 "#%reducedEffectofCursesonyou": {
 "kr": "플레이어에게 적용되는 저주 효과 %1% 감소",
-"n": 1
-},
-"#%reducedEffectofCursesonyouduringEffect": {
-"kr": "효과를 받는 동안 플레이어에게 적용되는 저주 효과 %1% 감소",
 "n": 1
 },
 "#%reducedEffectofCursesonyouwhileonConsecratedGround": {
@@ -4209,10 +4037,6 @@
 },
 "#%reducedFireDamage": {
 "kr": "화염 피해 %1% 감소",
-"n": 1
-},
-"#%reducedFireDamagetaken": {
-"kr": "받는 화염 피해 %1% 감소",
 "n": 1
 },
 "#%reducedFireResistance": {
@@ -4487,10 +4311,6 @@
 "kr": "모든 저항 %1%",
 "n": 1
 },
-"#%toAnimatedGuardianElementalResistances": {
-"kr": "기동된 수호자 원소 저항 %1%",
-"n": 1
-},
 "#%toChaosDamageoverTimeMultiplier": {
 "kr": "지속 카오스 피해 배율 %1%",
 "n": 1
@@ -4565,10 +4385,6 @@
 },
 "#%toCriticalStrikeMultiplieragainstEnemiesthatareonFullLife": {
 "kr": "생명력이 최대인 적에 대한 치명타 피해 배율 %1%",
-"n": 1
-},
-"#%toCriticalStrikeMultiplierduringanyFlaskEffect": {
-"kr": "아무 플라스크나 효과를 받는 동안 치명타 피해 배율 %1%",
 "n": 1
 },
 "#%toCriticalStrikeMultiplierforAttackDamage": {
@@ -4731,14 +4547,6 @@
 "kr": "화염 저항 %1%",
 "n": 1
 },
-"#%toFireResistance#%chancetoAvoidFireDamagefromHits": {
-"kr": "화염 저항 %1%피격 시 %2% 확률로 화염 피해 긴급회피",
-"n": 2
-},
-"#%toFireResistance#%ofFireDamageLeechedasLife": {
-"kr": "화염 저항 %1%화염 피해의 %2%를 생명력으로 흡수",
-"n": 2
-},
 "#%toFireResistance#%ofPhysicalDamagefromHitstakenasFireDamage": {
 "kr": "화염 저항 %1%피격 시 물리 피해의 %2%를 화염 피해로 받음",
 "n": 2
@@ -4809,10 +4617,6 @@
 },
 "#%toLightningResistance#%chancetoAvoidLightningDamagefromHits": {
 "kr": "번개 저항 %1%피격 시 %2% 확률로 번개 피해 긴급회피",
-"n": 2
-},
-"#%toLightningResistance#%increasedCriticalStrikeChanceagainstShockedEnemies": {
-"kr": "번개 저항 %1%감전된 적에 대한 치명타 확률 %2% 증가",
 "n": 2
 },
 "#%toLightningResistance#%ofLightningDamageLeechedasLife": {
@@ -5145,10 +4949,6 @@
 },
 "#PhysicalDamagetakenonMinionDeath": {
 "kr": "소환수 사망 시 받는 물리 피해 %1",
-"n": 1
-},
-"#PrefixModifierscannotbechanged": {
-"kr": "접두어 속성 %1개 변경 불가",
 "n": 1
 },
 "#StrengthRequirement": {
@@ -5535,10 +5335,6 @@
 "kr": "장착된 효과 범위 젬 레벨 %1",
 "n": 1
 },
-"#toLevelofSocketedAoEGems#%increasedAreaofEffect": {
-"kr": "장착된 효과 범위 젬 레벨 %1효과 범위 %2% 증가",
-"n": 2
-},
 "#toLevelofSocketedAuraGems": {
 "kr": "장착된 오라 젬 레벨 %1",
 "n": 1
@@ -5589,10 +5385,6 @@
 },
 "#toLevelofSocketedGems": {
 "kr": "장착된 젬 레벨 %1",
-"n": 1
-},
-"#toLevelofSocketedGemswhilethereisasingleGemSocketedinthisItem": {
-"kr": "이 아이템에 젬이 하나만 장착되어 있는 동안 장착된 젬의 레벨 +%1",
 "n": 1
 },
 "#toLevelofSocketedGolemGems": {
@@ -5659,10 +5451,6 @@
 "kr": "장착된 힘 젬 레벨 %1",
 "n": 1
 },
-"#toLevelofSocketedStrengthGems#%increasedStrength": {
-"kr": "장착된 힘 젬 레벨 %1힘 %2% 증가",
-"n": 2
-},
 "#toLevelofSocketedSupportGems": {
 "kr": "장착된 보조 젬 레벨 %1",
 "n": 1
@@ -5707,10 +5495,6 @@
 "kr": "모든 화염 주문 스킬 젬 레벨 %1",
 "n": 1
 },
-"#toLevelofallLightningSkillGems": {
-"kr": "모든 번개 스킬 젬 레벨 %1",
-"n": 1
-},
 "#toLevelofallLightningSpellSkillGems": {
 "kr": "모든 번개 주문 스킬 젬 레벨 %1",
 "n": 1
@@ -5725,10 +5509,6 @@
 },
 "#toLevelofallPhysicalSpellSkillGems": {
 "kr": "모든 물리 주문 스킬 젬 레벨 %1",
-"n": 1
-},
-"#toLevelofallRaiseSpectreGems": {
-"kr": "모든 망령 소환 젬 레벨 %1",
 "n": 1
 },
 "#toLevelofallSkillGems": {
@@ -5747,17 +5527,9 @@
 "kr": "충전 최대치 %1",
 "n": 1
 },
-"#toMaximumChargesGainsnoChargesduringEffect": {
-"kr": "충전 최대치 %1효과를 받는 동안 충전 획득 불가",
-"n": 1
-},
 "#toMaximumEnduranceCharges": {
 "kr": "인내 충전 최대치 %1",
 "n": 1
-},
-"#toMaximumEnduranceCharges#%chancethatifyouwouldgainEnduranceCharges,youinsteadgainuptomaximumEnduranceCharges": {
-"kr": "인내 충전 최대치 %1인내 충전 획득 시 %2%의 확률로 인내 충전 최대치 획득",
-"n": 2
 },
 "#toMaximumEnergyShieldper#ArmouronEquippedShield": {
 "kr": "장착한 방패의 방어도 5당 에너지 보호막 최대치 %1",
@@ -5771,10 +5543,6 @@
 "kr": "격분 충전 최대치 %1",
 "n": 1
 },
-"#toMaximumFrenzyCharges#%chancethatifyouwouldgainFrenzyCharges,youinsteadgainuptoyourmaximumnumberofFrenzyCharges": {
-"kr": "격분 충전 최대치 %1격분 충전 획득 시 %2%의 확률로 격분 충전 최대치 획득",
-"n": 2
-},
 "#toMaximumLifeperRedSocket": {
 "kr": "빨간 홈 하나당 생명력 최대치 +%1",
 "n": 1
@@ -5786,10 +5554,6 @@
 "#toMaximumPowerCharges": {
 "kr": "권능 충전 최대치 %1",
 "n": 1
-},
-"#toMaximumPowerCharges#%chancethatifyouwouldgainPowerCharges,youinsteadgainuptoyourmaximumnumberofPowerCharges": {
-"kr": "권능 충전 최대치 %1권능 충전 획득 시%2%의 확률로 권능 충전 최대치 획득",
-"n": 2
 },
 "#toMaximumRage": {
 "kr": "격노 최대치 %1",
@@ -5847,14 +5611,6 @@
 "kr": "힘 및 지능 %1",
 "n": 1
 },
-"#toStrengthandIntelligence#%increasedCriticalStrikeChance": {
-"kr": "힘 및 지능 %1치명타 확률 %2% 증가",
-"n": 2
-},
-"#toTotalManaCostofSkills": {
-"kr": "스킬의 총 마나 소모 %1",
-"n": 1
-},
 "#toTotalManaCostofSkillsforeachCorruptedItemEquipped": {
 "kr": "장착한 타락 아이템 하나당 스킬의 총 마나 소모 %1",
 "n": 1
@@ -5879,10 +5635,6 @@
 "kr": "에너지 보호막 최대치 %1마나 최대치 %2",
 "n": 2
 },
-"#tomaximumEnergyShieldRegenerate#%ofEnergyShieldpersecond": {
-"kr": "에너지 보호막 최대치 %11초마다 에너지 보호막 %2% 재생",
-"n": 2
-},
 "#tomaximumFortification": {
 "kr": "방어 상승 최대치 %1",
 "n": 1
@@ -5903,25 +5655,9 @@
 "kr": "생명력 최대치 %1최대 생명력 %2% 증가",
 "n": 2
 },
-"#tomaximumLifeRegenerate#Manapersecond": {
-"kr": "생명력 최대치 %11초마다 마나 %2 재생",
-"n": 2
-},
 "#tomaximumMana": {
 "kr": "마나 최대치 %1",
 "n": 1
-},
-"#tomaximumMana#%increasedManaCostEfficiency": {
-"kr": "마나 최대치 %1마나 소모 효율 %2% 증가",
-"n": 2
-},
-"#tomaximumMana#%increasedManaReservationEfficiencyofSkills": {
-"kr": "마나 최대치 %1스킬의 마나 점유 효율 %2% 증가",
-"n": 2
-},
-"#tomaximumMana#%increasedmaximumMana": {
-"kr": "마나 최대치 %1최대 마나 %2% 증가",
-"n": 2
 },
 "#tomaximumMana#%ofDamagetakenRecoupedasMana": {
 "kr": "마나 최대치 %1받은 피해의 %2%를 마나로 회생",
@@ -5933,10 +5669,6 @@
 },
 "#tomaximumManaGain#ManaperEnemyHitwithAttacks": {
 "kr": "마나 최대치 %1공격으로 명중한 적 하나당 마나 %2 획득",
-"n": 2
-},
-"#tomaximumManaNon-ChannellingSkillshave(#-#toTotalManaCost": {
-"kr": "마나 최대치 %1비-집중 유지 스킬의 총 마나 소모 %2",
 "n": 2
 },
 "#tomaximumManaRegenerate#Manapersecond": {
@@ -5954,10 +5686,6 @@
 "#tomaximumnumberofRaisedZombies": {
 "kr": "소환 가능한 좀비 최대치 %1",
 "n": 1
-},
-"#tomaximumnumberofRaisedZombies#tomaximumnumberofSkeletons": {
-"kr": "소환 가능한 좀비 최대치 %1해골 최대치 %2",
-"n": 2
 },
 "#tomaximumnumberofSacredWisps#tonumberofSacredWispsSummoned": {
 "kr": "신성한 도깨비불의 최대 수 %1소환되는 신성한 도깨비불의 수 %2",
@@ -6269,10 +5997,6 @@
 },
 "Adds#FireDamageifyou'veBlockedRecently": {
 "kr": "최근 4초 이내 막아낸 경우 화염 피해 %1~%2 추가",
-"n": 2
-},
-"Adds#FireDamagetoAttacks": {
-"kr": "공격 시 화염 피해 %1~%2 추가",
 "n": 2
 },
 "Adds#FireDamagetoAttacksper#Strength": {
@@ -6623,10 +6347,6 @@
 "kr": "분노의 마나 점유 효율 %1% 증가",
 "n": 1
 },
-"ArrowsChain#times": {
-"kr": "화살 연쇄 %1회",
-"n": 1
-},
 "ArrowsPierce#additionalTargets": {
 "kr": "화살이 대상 %1개를 추가 관통",
 "n": 1
@@ -6771,10 +6491,6 @@
 "kr": "실명 상태가 아닌 최종 아틀라스 보스를 이 무기로 실명시키면속성을 1개 빼앗아 이 아이템에 부여함 (속성 %1개 남음)",
 "n": 1
 },
-"BoneOfferinghas#%increasedEffect": {
-"kr": "뼈 공물의 효과 %1% 증가",
-"n": 1
-},
 "BowAttacksSacrificearandomDamageableMiniontofire#additionalArrows": {
 "kr": "활 공격이 피해를 받는 무작위 소환수를 희생하여 추가 화살 %1개 발사",
 "n": 1
@@ -6825,10 +6541,6 @@
 },
 "CannotPoisonEnemieswithatleast#Poisonsonthem": {
 "kr": "중독이 %1중첩 이상인 적에게 중독 유발 불가",
-"n": 1
-},
-"ChannellingSkillshave#toTotalManaCost": {
-"kr": "집중 유지 스킬의 총 마나 소모 %1",
 "n": 1
 },
 "ChaosSkillshave#%increasedSkillEffectDuration": {
@@ -6889,10 +6601,6 @@
 },
 "CriticalStrikeswithBowshavea#%chancetoPoisontheEnemy": {
 "kr": "활로 치명타 시 %1%의 확률로 적 중독 유발",
-"n": 1
-},
-"CullingStrike#%increasedAreaofEffectifyou'vedealtaCullingStrikeRecently": {
-"kr": "마무리 타격최근 4초 이내 마무리 타격을 가한 경우 효과 범위 %1% 증가",
 "n": 1
 },
 "CurseSkillshave#%increasedCastSpeed": {
@@ -7007,9 +6715,9 @@
 "kr": "이동 중 %1초 동안 지속되는 허약의 지대 생성",
 "n": 1
 },
-"DropsSappedGroundwhilemoving,lasting#seconds": {
-"kr": "이동 중 %1초 동안 지속되는 활력 감소의 지대 생성",
-"n": 1
+"DropsBurningGroundwhilemoving,dealing#FireDamagepersecondfor#seconds": {
+"kr": "이동 중 용암 지대를 생성하여 %2초 동안 1초마다 %1의 화염 피해를 줌",
+"n": 2
 },
 "DropsScorchedGroundwhilemoving,lasting#seconds": {
 "kr": "이동 중 %1초 동안 지속되는 그을린 지대 생성",
@@ -7135,24 +6843,12 @@
 "kr": "6미터 내의 적의 번개 저항 %1%",
 "n": 1
 },
-"Enemieswithin#metrestake#%increasedElementalDamage": {
-"kr": "6미터 내의 적이 받는 원소 피해 %1% 증가",
-"n": 1
-},
 "Enemieswithin#metrestake#%increasedPhysicalDamage": {
 "kr": "6미터 내의 적이 받는 물리 피해 %1% 증가",
 "n": 1
 },
-"Enemieswithin#metrestake#%increasedPhysicalDamagepertwoFortificationonyou": {
-"kr": "플레이어에게 걸린 방어 상승 2당 6미터 내의 적이 받는 물리 피해 %1% 증가",
-"n": 1
-},
 "Enemieswithin#metrestake#%reducedPhysicalDamage": {
 "kr": "6미터 내의 적이 받는 물리 피해 %1% 감소",
-"n": 1
-},
-"Enemiesyou'veHitRecentlyhave#%reducedLifeRegenerationrate": {
-"kr": "최근 4초 이내 명중한 적의 생명력 재생 속도 %1% 감소",
 "n": 1
 },
 "EnemiesyouAttackReflect#PhysicalDamagetoyou": {
@@ -7183,10 +6879,6 @@
 "kr": "적에게 출혈을 유발하면 플라스크 충전량 %1% 증가",
 "n": 1
 },
-"EquippedMagicFlaskshave#%increasedeffectonyouifnoFlasksareAdjacenttothem": {
-"kr": "인접한 플라스크가 없는 경우 장착한 마법 플라스크가 플레이어에게 미치는 효과 %1% 증가",
-"n": 1
-},
 "Every#seconds,Regenerate#%ofLifeoveronesecond": {
 "kr": "4초마다 1초에 걸쳐 생명력의 %1% 재생",
 "n": 1
@@ -7213,10 +6905,6 @@
 },
 "Flasksappliedtoyouhave#%reducedEffect": {
 "kr": "자신에게 적용된 플라스크의 효과 %1% 감소",
-"n": 1
-},
-"Flasksgain#Chargesevery#seconds": {
-"kr": "3초마다 플라스크 %1 충전",
 "n": 1
 },
 "Flasksgain#Chargesevery#secondswhiletheyareinactive": {
@@ -7371,10 +7059,6 @@
 "kr": "물리 피해의 %1%를 추가 번개 피해로 획득",
 "n": 1
 },
-"Gain#%ofPhysicalDamageasExtraLightningDamage#%ofPhysicalDamageConvertedtoLightningDamage": {
-"kr": "물리 피해의 %1%를 추가 번개 피해로 획득물리 피해의 %2%를 번개 피해로 전환",
-"n": 2
-},
 "Gain#%ofPhysicalDamageasExtraLightningDamageifyou'veusedaTopazFlaskRecently": {
 "kr": "최근 4초 이내 토파즈 플라스크 충전을 소모한 경우물리 피해의 %1%를 추가 번개 피해로 획득",
 "n": 1
@@ -7393,10 +7077,6 @@
 },
 "Gain#EnduranceChargesevery#secondswhileStationary": {
 "kr": "정지 상태일 때 4초마다 %1 인내 충전 획득",
-"n": 1
-},
-"Gain#EnduranceChargeseverysecondifyou'vebeenHitRecently": {
-"kr": "최근 4초 이내 피격된 경우 1초마다 인내 충전 %1개 획득",
 "n": 1
 },
 "Gain#EnduranceChargesonuse": {
@@ -7495,10 +7175,6 @@
 "kr": "근접 무기로 명중한 적 하나당 마나 %1 획득",
 "n": 1
 },
-"Gain#ManaperEnemyHitwithSpells": {
-"kr": "주문으로 명중한 적 하나당 마나 %1 획득",
-"n": 1
-},
 "Gain#ManaperEnemyKilled": {
 "kr": "처치한 적 하나당 마나 %1 획득",
 "n": 1
@@ -7509,10 +7185,6 @@
 },
 "Gain#PowerChargesonuse": {
 "kr": "사용 시 권능 충전 %1개 획득",
-"n": 1
-},
-"Gain#RageonAttackHit": {
-"kr": "공격 명중 시 격노 %1 획득",
 "n": 1
 },
 "Gain#RageonMeleeHit": {
@@ -7555,16 +7227,8 @@
 "kr": "장착 중인 갑옷이 제공하는 방어도 및 회피의 %1%를 수호로 획득",
 "n": 1
 },
-"GainaFrenzyChargeevery#seconds": {
-"kr": "%1초마다 격분 충전 획득",
-"n": 1
-},
 "GainaPowerChargeevery#seconds": {
 "kr": "%1초마다 권능 충전 획득",
-"n": 1
-},
-"GainanEnduranceChargeevery#seconds": {
-"kr": "%1초마다 인내 충전 획득",
 "n": 1
 },
 "GainarandomShrineBufffor#secondswhenyouKillaRareorUniqueEnemy": {
@@ -7803,16 +7467,8 @@
 "kr": "플레이어가 유발한 점화가 피해 %1% 가속",
 "n": 1
 },
-"IgnitesyouinflictspreadtootherEnemieswithin#metres": {
-"kr": "플레이어가 유발한 점화가 %1미터 내의 다른 적에게 확산",
-"n": 1
-},
 "IgnitesyouinflictwiththisweaponspreadtootherEnemieswithin#metres": {
 "kr": "플레이어가 이 무기로 유발한 점화가 %1미터 내의 다른 적들에게 확산",
-"n": 1
-},
-"IgnoreStunswhileusingSocketedAttackSkillsSocketedAttackshave#toTotalManaCost": {
-"kr": "장착된 공격 스킬을 사용하는 동안 기절 무시장착된 공격의 총 마나 소모 %1",
 "n": 1
 },
 "ImmunetoCurseswhileyouhaveatleast#Rage": {
@@ -7849,14 +7505,6 @@
 },
 "Inflict#additionalPoisonsonthesameTargetwhenyouinflictPoisonwiththisweapon": {
 "kr": "이 무기로 중독 유발 시 동일한 대상에게추가 중독 %1회 유발",
-"n": 1
-},
-"InflictColdExposureonHit,applying#%toColdResistance": {
-"kr": "명중 시 냉기 노출을 유발하여 냉기 저항 %1% 적용",
-"n": 1
-},
-"InflictFireExposureonHit,applying#%toFireResistance": {
-"kr": "명중 시 화염 노출을 유발하여 화염 저항 %1% 적용",
 "n": 1
 },
 "InflictFireExposureonHitagainstEnemieswith#Cinderflame,applying#%toFireResistance": {
@@ -7902,10 +7550,6 @@
 "Leftringslot:Regenerate#ManaperSecond": {
 "kr": "왼쪽 반지 슬롯: 1초마다 마나 %1 재생",
 "n": 1
-},
-"Leftringslot:SkillssupportedbyUnleashhave#tomaximumnumberofSealsRightringslot:Shockwavehas#toCooldownUses": {
-"kr": "왼쪽 반지 슬롯: 촉발 보조 젬 효과가 적용되는 스킬이 가지는 최대 봉인 수 +%1오른쪽 반지 슬롯: 충격파의 재사용 횟수 +%2",
-"n": 2
 },
 "Leftringslot:youandyourMinionsprevent#%ofReflectedElementalDamage": {
 "kr": "왼쪽 반지 슬롯: 자신 및 소환수가 반사 원소 피해의 %1% 방지",
@@ -8067,10 +7711,6 @@
 "kr": "소환수가 1초마다 %1 생명력 재생",
 "n": 1
 },
-"Minionsconvert#%ofFireDamagetoChaosDamage": {
-"kr": "소환수가 화염 피해의 %1%를 카오스 피해로 전환",
-"n": 1
-},
 "Minionsconvert#%ofPhysicalDamagetoColdDamage": {
 "kr": "소환수가 물리 피해의 %1%를 냉기 피해로 전환",
 "n": 1
@@ -8097,6 +7737,10 @@
 },
 "Minionsdeal#%increasedDamageifyou'veHitRecently": {
 "kr": "최근 4초 이내 적 명중 시 소환수가 주는 피해 %1% 증가",
+"n": 1
+},
+"Minionsdeal#%increasedDamageifyou'veusedaMinionSkillRecently": {
+"kr": "최근 4초 이내 소환수 스킬을 사용한 경우 소환수 피해 %1% 증가",
 "n": 1
 },
 "Minionsdeal#%increasedDamageper#Dexterity": {
@@ -8239,10 +7883,6 @@
 "kr": "소환수의 카오스 저항 %1%",
 "n": 1
 },
-"Minionshave#%toCriticalStrikeMultiplier": {
-"kr": "소환수의 치명타 피해 배율 %1%",
-"n": 1
-},
 "Minionshave#%toCriticalStrikeMultiplierperWitheredDebuffonEnemy": {
 "kr": "적에게 걸린 위축 디버프 하나당 소환수의 치명타 피해 배율 +%1%",
 "n": 1
@@ -8285,10 +7925,6 @@
 },
 "Non-ChannellingSkillshave#toTotalManaCost": {
 "kr": "비-집중 유지 스킬의 총 마나 소모 %1",
-"n": 1
-},
-"Non-VaalStrikeSkillstarget#additionalnearbyEnemies": {
-"kr": "비-바알 타격 스킬이 주변 적 %1명을 추가 대상으로 삼음",
 "n": 1
 },
 "NotablePassiveSkillsinRadiusareTransformedtoinsteadgrant:#%increasedManaCostofSkillsand#%increasedSpellDamage": {
@@ -8387,10 +8023,6 @@
 "kr": "반사 피해의 %1% 방지",
 "n": 1
 },
-"Prevent#%ofReflectedDamageduringEffect": {
-"kr": "효과를 받는 동안 반사 피해의 %1% 방지",
-"n": 1
-},
 "Prevent#%ofSuppressedSpellDamage": {
 "kr": "억제된 주문 피해의 %1% 방지",
 "n": 1
@@ -8437,10 +8069,6 @@
 },
 "PurityofElementshas#%increasedAuraEffect": {
 "kr": "원소의 순수함의 오라 효과 %1% 증가",
-"n": 1
-},
-"PurityofElementshas#%increasedManaReservationEfficiency": {
-"kr": "원소의 순수함의 마나 점유 효율 %1% 증가",
 "n": 1
 },
 "PurityofFirehas#%increasedAuraEffect": {
@@ -8511,14 +8139,6 @@
 "kr": "퀄리티가 물리 피해를 증가시키지 않음퀄리티 10%당 무기 범위 %1미터",
 "n": 1
 },
-"QualitydoesnotincreasePhysicalDamageGrants#%increasedAccuracyper#%Quality": {
-"kr": "퀄리티가 물리 피해를 증가시키지 않음퀄리티 2%당 정확도 %1% 증가",
-"n": 1
-},
-"QualitydoesnotincreasePhysicalDamageGrants#%increasedAreaofEffectper#%Quality": {
-"kr": "퀄리티가 물리 피해를 증가시키지 않음퀄리티 4%당 효과 범위 %1% 증가",
-"n": 1
-},
 "QualitydoesnotincreasePhysicalDamageGrants#%increasedElementalDamageper#%Quality": {
 "kr": "퀄리티가 물리 피해를 증가시키지 않음퀄리티 2%당 원소 피해 %1% 증가",
 "n": 1
@@ -8575,10 +8195,6 @@
 "kr": "처치 시 에너지 보호막의 %1% 회복최근 4초 이내 적을 처치하지 않은 경우 에너지 보호막 회복 속도 %2% 증가",
 "n": 2
 },
-"Recover#%ofEnergyShieldwhenyouBlock": {
-"kr": "막아낼 시 에너지 보호막 %1% 회복",
-"n": 1
-},
 "Recover#%ofLifeonKill": {
 "kr": "처치 시 생명력의 %1% 회복",
 "n": 1
@@ -8593,10 +8209,6 @@
 },
 "Recover#%ofLifeperEnduranceChargeonuseLoseallEnduranceChargesonuse": {
 "kr": "사용 시 인내 충전 하나당 생명력의 %1% 회복사용 시 모든 인내 충전 상실",
-"n": 1
-},
-"Recover#%ofLifewhenyouBlock": {
-"kr": "막아낼 시 생명력의 %1% 회복",
 "n": 1
 },
 "Recover#%ofLifewhenyouConsumeacorpse": {
@@ -8622,10 +8234,6 @@
 "Recover#%ofManaonKill#%increasedManaRecoveryRateifyouhaven'tKilledRecently": {
 "kr": "처치 시 마나의 %1% 회복최근 4초 이내 적을 처치하지 않은 경우 마나 회복 속도 %2% 증가",
 "n": 2
-},
-"Recover#%ofyourmaximumManawhenyouBlock": {
-"kr": "막아낼 시 최대 마나의 %1% 회복",
-"n": 1
 },
 "Recover#LifewhenyouBlock": {
 "kr": "막아낼 시 생명력 %1 회복",
@@ -8743,20 +8351,12 @@
 "kr": "1초마다 생명력 %1 재생1초마다 생명력의 %2% 재생",
 "n": 2
 },
-"Regenerate#LifepersecondRegenerate#Manapersecond": {
-"kr": "1초마다 생명력 %1 재생1초마다 마나 %2 재생",
-"n": 2
-},
 "Regenerate#LifepersecondforeachUncorruptedItemEquipped": {
 "kr": "장착한 타락하지 않은 아이템 하나당 1초마다 생명력 %1 재생",
 "n": 1
 },
 "Regenerate#LifepersecondperLevel": {
 "kr": "1레벨당 1초마다 생명력 %1 재생",
-"n": 1
-},
-"Regenerate#Lifepersecondwhilemoving": {
-"kr": "이동 중일 때 1초마다 생명력 %1 재생",
 "n": 1
 },
 "Regenerate#ManaperSecondperPowerCharge": {
@@ -8875,6 +8475,10 @@
 "kr": "최근 4초 이내 이동 스킬을 사용한 경우 투사체 %1개 추가 발사",
 "n": 1
 },
+"Skillshave#%toCriticalStrikeChanceforeachWarcryExertingthem": {
+"kr": "스킬을 전력 공격으로 만드는 함성 하나당 스킬의 치명타 확률 %1%",
+"n": 1
+},
 "SkillssupportedbyUnleashhave#tomaximumnumberofSeals": {
 "kr": "촉발 보조 젬 효과가 적용되는 스킬이 가지는 최대 봉인 수 %1",
 "n": 1
@@ -8897,10 +8501,6 @@
 },
 "SkillsusedbyTrapshave#%increasedAreaofEffect": {
 "kr": "덫에 의해 사용된 스킬 효과 범위 %1% 증가",
-"n": 1
-},
-"SkillsusedbyyourTrapsandMinesChain#additionaltimes": {
-"kr": "플레이어의 함정 및 지뢰가 사용하는 스킬이 %1회 추가 연쇄",
 "n": 1
 },
 "SkillswhichThrowTrapshave#CooldownUses": {
@@ -8935,16 +8535,8 @@
 "kr": "장착된 젬 연쇄 %1회 추가",
 "n": 1
 },
-"SocketedGemsdeal#%moreDamageoverTime": {
-"kr": "장착된 젬 스킬이 주는 지속 피해 %1% 증폭",
-"n": 1
-},
 "SocketedGemsdeal#%moreDamagewhileonLowLife": {
 "kr": "낮은 생명력 상태일 때 장착된 젬 스킬로 주는 피해 %1% 증폭",
-"n": 1
-},
-"SocketedGemsdeal#%moreElementalDamage": {
-"kr": "장착된 젬 스킬이 주는 원소 피해 %1% 증폭",
 "n": 1
 },
 "SocketedGemsdeal#AddedFireDamage": {
@@ -8953,10 +8545,6 @@
 },
 "SocketedGemsfire#additionalProjectiles": {
 "kr": "장착된 젬이 투사체 %1개를 추가 발사",
-"n": 1
-},
-"SocketedGemsgain#%ofPhysicalDamageasextraLightningDamage": {
-"kr": "장착된 젬이 물리 피해의 %1%를 추가 번개 피해로 획득",
 "n": 1
 },
 "SocketedGemshave#%CriticalStrikeChance": {
@@ -9017,10 +8605,6 @@
 },
 "SocketedSpellshave#%reducedManaCost": {
 "kr": "장착된 주문의 마나 소모 %1% 감소",
-"n": 1
-},
-"SocketedSpellshave#%toCriticalStrikeChance": {
-"kr": "장착된 주문의 치명타 확률 %1%",
 "n": 1
 },
 "SocketedSpellshave#%toCriticalStrikeMultiplier": {
@@ -9133,10 +8717,6 @@
 },
 "ThisJewel'sSockethas#%increasedeffectperAllocatedPassiveSkillbetweenitandyourClass'startinglocation": {
 "kr": "주얼 슬롯의 효과가 해당 슬롯과 직업의 시작 지점 사이에 할당된 패시브스킬 하나당 %1% 증가",
-"n": 1
-},
-"Throwupto#additionalTrapsifdualwielding": {
-"kr": "쌍수 사용 시 덫 최대 %1개 추가 투척",
 "n": 1
 },
 "Totemsfire#additionalProjectiles": {
@@ -9295,24 +8875,12 @@
 "kr": "최종 아틀라스 보스가 접근해 있는 동안, %1%의 확률로 출혈 긴급회피",
 "n": 1
 },
-"WhileaPinnacleAtlasBossisinyourPresence,#%chancetoAvoidElementalAilments": {
-"kr": "최종 아틀라스 보스가 접근해 있는 동안, %1%의 확률로 원소 상태 이상 긴급회피",
-"n": 1
-},
 "WhileaPinnacleAtlasBossisinyourPresence,#%chancetoAvoidbeingFrozen": {
 "kr": "최종 아틀라스 보스가 접근해 있는 동안, %1%의 확률로 동결 긴급회피",
 "n": 1
 },
-"WhileaPinnacleAtlasBossisinyourPresence,#%chancetoAvoidbeingIgnited": {
-"kr": "최종 아틀라스 보스가 접근해 있는 동안, %1%의 확률로 점화 긴급회피",
-"n": 1
-},
 "WhileaPinnacleAtlasBossisinyourPresence,#%chancetoAvoidbeingPoisoned": {
 "kr": "최종 아틀라스 보스가 접근해 있는 동안, %1%의 확률로 중독 긴급회피",
-"n": 1
-},
-"WhileaPinnacleAtlasBossisinyourPresence,#%chancetoAvoidbeingShocked": {
-"kr": "최종 아틀라스 보스가 접근해 있는 동안, %1%의 확률로 감전 긴급회피",
 "n": 1
 },
 "WhileaPinnacleAtlasBossisinyourPresence,#%chancetoAvoidbeingStunned": {
@@ -9339,28 +8907,12 @@
 "kr": "최종 아틀라스 보스가 접근해 있는 동안, 공격 명중 시 %1%의 확률로 적 꿰뚫음",
 "n": 1
 },
-"WhileaPinnacleAtlasBossisinyourPresence,#%chancetoIntimidateEnemiesfor#secondsonHit": {
-"kr": "최종 아틀라스 보스가 접근해 있는 동안, 적중 시 %1%의 확률로 4초 동안 적 위협",
-"n": 1
-},
 "WhileaPinnacleAtlasBossisinyourPresence,#%chancetoPoisononHit": {
 "kr": "최종 아틀라스 보스가 접근해 있는 동안, 명중 시 %1%의 확률로 중독 유발",
 "n": 1
 },
 "WhileaPinnacleAtlasBossisinyourPresence,#%chancetoShock": {
 "kr": "최종 아틀라스 보스가 접근해 있는 동안, %1%의 확률로 감전 유발",
-"n": 1
-},
-"WhileaPinnacleAtlasBossisinyourPresence,#%chancetoSuppressSpellDamage": {
-"kr": "최종 아틀라스 보스가 접근해 있는 동안, 주문 피해 억제 확률 %1%",
-"n": 1
-},
-"WhileaPinnacleAtlasBossisinyourPresence,#%chancetoUnnerveEnemiesfor#secondsonHit": {
-"kr": "최종 아틀라스 보스가 접근해 있는 동안, 명중 시 %1%의 확률로 4초 동안 적 낙담 유발",
-"n": 1
-},
-"WhileaPinnacleAtlasBossisinyourPresence,#%increasedActionSpeed": {
-"kr": "최종 아틀라스 보스가 접근해 있는 동안, 동작 속도 %1% 증가",
 "n": 1
 },
 "WhileaPinnacleAtlasBossisinyourPresence,#%increasedArcticArmourBuffEffect": {
@@ -9379,14 +8931,6 @@
 "kr": "최종 아틀라스 보스가 접근해 있는 동안, 장착한 투구 및 장갑이 제공하는 방어도 %1% 증가",
 "n": 1
 },
-"WhileaPinnacleAtlasBossisinyourPresence,#%increasedAttackDamage": {
-"kr": "최종 아틀라스 보스가 접근해 있는 동안, 공격 피해 %1% 증가",
-"n": 1
-},
-"WhileaPinnacleAtlasBossisinyourPresence,#%increasedAttackSpeed": {
-"kr": "최종 아틀라스 보스가 접근해 있는 동안, 공격 속도 %1% 증가",
-"n": 1
-},
 "WhileaPinnacleAtlasBossisinyourPresence,#%increasedBattlemage'sCryBuffEffect": {
 "kr": "최종 아틀라스 보스가 접근해 있는 동안, 전투마법사의 함성 버프 효과 %1% 증가",
 "n": 1
@@ -9397,10 +8941,6 @@
 },
 "WhileaPinnacleAtlasBossisinyourPresence,#%increasedBrandAttachmentrange": {
 "kr": "최종 아틀라스 보스가 접근해 있는 동안, 낙인 부착 범위 %1% 증가",
-"n": 1
-},
-"WhileaPinnacleAtlasBossisinyourPresence,#%increasedCastSpeed": {
-"kr": "최종 아틀라스 보스가 접근해 있는 동안, 시전 속도 %1% 증가",
 "n": 1
 },
 "WhileaPinnacleAtlasBossisinyourPresence,#%increasedChaosDamage": {
@@ -9417,10 +8957,6 @@
 },
 "WhileaPinnacleAtlasBossisinyourPresence,#%increasedCooldownRecoveryRate": {
 "kr": "최종 아틀라스 보스가 접근해 있는 동안, 재사용 대기시간 회복 속도 %1% 증가",
-"n": 1
-},
-"WhileaPinnacleAtlasBossisinyourPresence,#%increasedCooldownRecoveryRateofTravelSkills": {
-"kr": "최종 아틀라스 보스가 접근해 있는 동안, 이동 전용 스킬의 재사용 대기시간 회복 속도 %1% 증가",
 "n": 1
 },
 "WhileaPinnacleAtlasBossisinyourPresence,#%increasedCriticalStrikeChanceforAttacks": {
@@ -9567,10 +9103,6 @@
 "kr": "최종 아틀라스 보스가 접근해 있는 동안, 번개 피해 %1% 증가",
 "n": 1
 },
-"WhileaPinnacleAtlasBossisinyourPresence,#%increasedManaCostEfficiency": {
-"kr": "최종 아틀라스 보스가 접근해 있는 동안, 마나 소모 효율 %1% 증가",
-"n": 1
-},
 "WhileaPinnacleAtlasBossisinyourPresence,#%increasedManaRecoveryrate": {
 "kr": "최종 아틀라스 보스가 접근해 있는 동안, 마나 회복 속도 %1% 증가",
 "n": 1
@@ -9601,10 +9133,6 @@
 },
 "WhileaPinnacleAtlasBossisinyourPresence,#%increasedPunishmentCurseEffect": {
 "kr": "최종 아틀라스 보스가 접근해 있는 동안, 응징 저주 효과 %1% 증가",
-"n": 1
-},
-"WhileaPinnacleAtlasBossisinyourPresence,#%increasedRallyingCryBuffEffect": {
-"kr": "최종 아틀라스 보스가 접근해 있는 동안, 집결의 함성 버프 효과 %1% 증가",
 "n": 1
 },
 "WhileaPinnacleAtlasBossisinyourPresence,#%increasedSkillEffectDuration": {
@@ -9693,10 +9221,6 @@
 },
 "WhileaPinnacleAtlasBossisinyourPresence,#%ofFireDamagetakenRecoupedasLife": {
 "kr": "최종 아틀라스 보스가 접근해 있는 동안, 받은 화염 피해의 %1%를 생명력으로 회생",
-"n": 1
-},
-"WhileaPinnacleAtlasBossisinyourPresence,#%ofLightningDamageLeechedasLife": {
-"kr": "최종 아틀라스 보스가 접근해 있는 동안, 번개 피해의 %1%를 생명력으로 흡수",
 "n": 1
 },
 "WhileaPinnacleAtlasBossisinyourPresence,#%ofLightningDamagetakenRecoupedasLife": {
@@ -9801,10 +9325,6 @@
 },
 "WhileaPinnacleAtlasBossisinyourPresence,#%toallElementalResistances": {
 "kr": "최종 아틀라스 보스가 접근해 있는 동안, 모든 원소 저항 %1%",
-"n": 1
-},
-"WhileaPinnacleAtlasBossisinyourPresence,#%toallmaximumResistances": {
-"kr": "최종 아틀라스 보스가 접근해 있는 동안, 모든 저항 최대치 %1%",
 "n": 1
 },
 "WhileaPinnacleAtlasBossisinyourPresence,#%tomaximumChaosResistance": {
@@ -9991,10 +9511,6 @@
 "kr": "최종 아틀라스 보스가 접근해 있는 동안, %1초마다 인내 충전 획득",
 "n": 1
 },
-"WhileaPinnacleAtlasBossisinyourPresence,General'sCryhas#%increasedCooldownRecoveryRate": {
-"kr": "최종 아틀라스 보스가 접근해 있는 동안, 장군의 함성의 재사용 대기시간 회복 속도 %1% 증가",
-"n": 1
-},
 "WhileaPinnacleAtlasBossisinyourPresence,Gracehas#%increasedAuraEffect": {
 "kr": "최종 아틀라스 보스가 접근해 있는 동안, 은총의 오라 효과 %1% 증가",
 "n": 1
@@ -10083,10 +9599,6 @@
 "kr": "최종 아틀라스 보스가 접근해 있는 동안, 소환수가 받을 반사 피해의 %1% 방지",
 "n": 1
 },
-"WhileaPinnacleAtlasBossisinyourPresence,Non-VaalStrikeSkillstarget#additionalnearbyEnemies": {
-"kr": "최종 아틀라스 보스가 접근해 있는 동안, 비-바알 타격 스킬이 주변 적 %1명을 추가 대상으로 삼음",
-"n": 1
-},
 "WhileaPinnacleAtlasBossisinyourPresence,PoisonsyouinflictdealDamage#%Faster": {
 "kr": "최종 아틀라스 보스가 접근해 있는 동안, 플레이어가 유발한 중독이 피해 %1% 가속",
 "n": 1
@@ -10163,10 +9675,6 @@
 "kr": "고유 적이 접근해 있는 동안, %1%의 확률로 출혈 긴급회피",
 "n": 1
 },
-"WhileaUniqueEnemyisinyourPresence,#%chancetoAvoidElementalAilments": {
-"kr": "고유 적이 접근해 있는 동안, %1%의 확률로 원소 상태 이상 긴급회피",
-"n": 1
-},
 "WhileaUniqueEnemyisinyourPresence,#%chancetoAvoidbeingFrozen": {
 "kr": "고유 적이 접근해 있는 동안, %1%의 확률로 동결 긴급회피",
 "n": 1
@@ -10177,10 +9685,6 @@
 },
 "WhileaUniqueEnemyisinyourPresence,#%chancetoAvoidbeingPoisoned": {
 "kr": "고유 적이 접근해 있는 동안, %1%의 확률로 중독 긴급회피",
-"n": 1
-},
-"WhileaUniqueEnemyisinyourPresence,#%chancetoAvoidbeingShocked": {
-"kr": "고유 적이 접근해 있는 동안, %1%의 확률로 감전 긴급회피",
 "n": 1
 },
 "WhileaUniqueEnemyisinyourPresence,#%chancetoAvoidbeingStunned": {
@@ -10207,10 +9711,6 @@
 "kr": "고유 적이 접근해 있는 동안, 공격 명중 시 %1%의 확률로 적 꿰뚫음",
 "n": 1
 },
-"WhileaUniqueEnemyisinyourPresence,#%chancetoIntimidateEnemiesfor#secondsonHit": {
-"kr": "고유 적이 접근해 있는 동안, 적중 시 %1%의 확률로 4초 동안 적 위협",
-"n": 1
-},
 "WhileaUniqueEnemyisinyourPresence,#%chancetoPoisononHit": {
 "kr": "고유 적이 접근해 있는 동안, 명중 시 %1%의 확률로 중독 유발",
 "n": 1
@@ -10221,14 +9721,6 @@
 },
 "WhileaUniqueEnemyisinyourPresence,#%chancetoSuppressSpellDamage": {
 "kr": "고유 적이 접근해 있는 동안, 주문 피해 억제 확률 %1%",
-"n": 1
-},
-"WhileaUniqueEnemyisinyourPresence,#%chancetoUnnerveEnemiesfor#secondsonHit": {
-"kr": "고유 적이 접근해 있는 동안, 명중 시 %1%의 확률로 4초 동안 적 낙담 유발",
-"n": 1
-},
-"WhileaUniqueEnemyisinyourPresence,#%increasedActionSpeed": {
-"kr": "고유 적이 접근해 있는 동안, 동작 속도 %1% 증가",
 "n": 1
 },
 "WhileaUniqueEnemyisinyourPresence,#%increasedArcticArmourBuffEffect": {
@@ -10249,10 +9741,6 @@
 },
 "WhileaUniqueEnemyisinyourPresence,#%increasedAttackDamage": {
 "kr": "고유 적이 접근해 있는 동안, 공격 피해 %1% 증가",
-"n": 1
-},
-"WhileaUniqueEnemyisinyourPresence,#%increasedAttackSpeed": {
-"kr": "고유 적이 접근해 있는 동안, 공격 속도 %1% 증가",
 "n": 1
 },
 "WhileaUniqueEnemyisinyourPresence,#%increasedBattlemage'sCryBuffEffect": {
@@ -10301,10 +9789,6 @@
 },
 "WhileaUniqueEnemyisinyourPresence,#%increasedDamageper#Intelligence": {
 "kr": "고유 적이 접근해 있는 동안, 지능 100당 피해 %1% 증가",
-"n": 1
-},
-"WhileaUniqueEnemyisinyourPresence,#%increasedDamageper#Strength": {
-"kr": "고유 적이 접근해 있는 동안, 힘 100당 피해 %1% 증가",
 "n": 1
 },
 "WhileaUniqueEnemyisinyourPresence,#%increasedDamageperEnduranceCharge": {
@@ -10369,10 +9853,6 @@
 },
 "WhileaUniqueEnemyisinyourPresence,#%increasedEffectofyourCurses": {
 "kr": "고유 적이 접근해 있는 동안, 플레이어의 저주 효과 %1% 증가",
-"n": 1
-},
-"WhileaUniqueEnemyisinyourPresence,#%increasedEffectofyourMarks": {
-"kr": "고유 적이 접근해 있는 동안, 플레이어의 징표 효과 %1% 증가",
 "n": 1
 },
 "WhileaUniqueEnemyisinyourPresence,#%increasedElementalWeaknessCurseEffect": {
@@ -10449,10 +9929,6 @@
 },
 "WhileaUniqueEnemyisinyourPresence,#%increasedManaRegenerationRateperPowerCharge": {
 "kr": "고유 적이 접근해 있는 동안, 권능 충전 하나당 마나 재생 속도 %1% 증가",
-"n": 1
-},
-"WhileaUniqueEnemyisinyourPresence,#%increasedManaReservationEfficiencyofSkills": {
-"kr": "고유 적이 접근해 있는 동안, 스킬의 마나 점유 효율 %1% 증가",
 "n": 1
 },
 "WhileaUniqueEnemyisinyourPresence,#%increasedMaximumEnergyShieldfromEquippedGlovesandBoots": {
@@ -10631,10 +10107,6 @@
 "kr": "고유 적이 접근해 있는 동안, 지속 카오스 피해 배율 %1%",
 "n": 1
 },
-"WhileaUniqueEnemyisinyourPresence,#%toChaosResistance": {
-"kr": "고유 적이 접근해 있는 동안, 카오스 저항 %1%",
-"n": 1
-},
 "WhileaUniqueEnemyisinyourPresence,#%toColdDamageoverTimeMultiplier": {
 "kr": "고유 적이 접근해 있는 동안, 지속 냉기 피해 배율 %1%",
 "n": 1
@@ -10669,10 +10141,6 @@
 },
 "WhileaUniqueEnemyisinyourPresence,#%toallElementalResistances": {
 "kr": "고유 적이 접근해 있는 동안, 모든 원소 저항 %1%",
-"n": 1
-},
-"WhileaUniqueEnemyisinyourPresence,#%toallmaximumResistances": {
-"kr": "고유 적이 접근해 있는 동안, 모든 저항 최대치 %1%",
 "n": 1
 },
 "WhileaUniqueEnemyisinyourPresence,#%tomaximumChaosResistance": {
@@ -10811,10 +10279,6 @@
 "kr": "고유 적이 접근해 있는 동안, 자신에게 적용된 플라스크의 효과 %1% 증가",
 "n": 1
 },
-"WhileaUniqueEnemyisinyourPresence,Flasksgain#Chargesevery#seconds": {
-"kr": "고유 적이 접근해 있는 동안, 3초마다 플라스크 %1 충전",
-"n": 1
-},
 "WhileaUniqueEnemyisinyourPresence,FleshOfferinghas#%increasedEffect": {
 "kr": "고유 적이 접근해 있는 동안, 살점 공물의 효과 %1% 증가",
 "n": 1
@@ -10931,10 +10395,6 @@
 "kr": "고유 적이 접근해 있는 동안, 악의의 오라 효과 %1% 증가",
 "n": 1
 },
-"WhileaUniqueEnemyisinyourPresence,MeleeHitshave#%chancetoFortify": {
-"kr": "고유 적이 접근해 있는 동안, 근접 명중 시 %1%의 확률로 방어 상승",
-"n": 1
-},
 "WhileaUniqueEnemyisinyourPresence,Minionsdeal#%increasedDamage": {
 "kr": "고유 적이 접근해 있는 동안, 소환수가 주는 피해 %1% 증가",
 "n": 1
@@ -10949,10 +10409,6 @@
 },
 "WhileaUniqueEnemyisinyourPresence,Minionsprevent#%ofReflectedDamagetheywouldtake": {
 "kr": "고유 적이 접근해 있는 동안, 소환수가 받을 반사 피해의 %1% 방지",
-"n": 1
-},
-"WhileaUniqueEnemyisinyourPresence,Non-VaalStrikeSkillstarget#additionalnearbyEnemies": {
-"kr": "고유 적이 접근해 있는 동안, 비-바알 타격 스킬이 주변 적 %1명을 추가 대상으로 삼음",
 "n": 1
 },
 "WhileaUniqueEnemyisinyourPresence,PoisonsyouinflictdealDamage#%Faster": {
@@ -11239,10 +10695,6 @@
 "kr": "진노의 오라 효과 %1% 증가",
 "n": 1
 },
-"Wrathhas#%increasedManaReservationEfficiency": {
-"kr": "진노의 마나 점유 효율 %1% 증가",
-"n": 1
-},
 "YouandAllieswithin#metresdeal#%increasedDamage": {
 "kr": "자신 및 6미터 내의 동료들이 주는 피해 %1% 증가",
 "n": 1
@@ -11289,10 +10741,6 @@
 },
 "Youcaninflict#additionalIgnitesoneachEnemy": {
 "kr": "적에게 추가 점화 %1회 가능",
-"n": 1
-},
-"YougainOnslaughtfor#secondsonHit": {
-"kr": "명중 시 %1초 동안 맹공 획득",
 "n": 1
 },
 "YougainOnslaughtfor#secondswhenHit": {
@@ -11345,10 +10793,6 @@
 },
 "YourMinionsspreadCausticGroundonDeath,dealing#%oftheirmaximumLifeasChaosDamagepersecond": {
 "kr": "소환수가 사망 시 부식성 지대를 확산해 1초마다 최대 생명력의 %1%를 카오스 피해로 줌",
-"n": 1
-},
-"YourTravelSkillsCriticallyStrikeonceevery#uses": {
-"kr": "이동 전용 스킬이 %1번 사용할 때마다 치명타를 줌",
 "n": 1
 },
 "YourWarcriescoverEnemiesinAshfor#seconds": {

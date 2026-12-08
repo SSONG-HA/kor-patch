@@ -3,91 +3,91 @@
 {
 "bases": 27,
 "class": "Claws",
-"mods": 1009,
+"mods": 736,
 "uniques": 21
 },
 {
 "bases": 13,
 "class": "Daggers",
-"mods": 1017,
+"mods": 745,
 "uniques": 7
 },
 {
 "bases": 27,
 "class": "Wands",
-"mods": 1306,
+"mods": 980,
 "uniques": 26
 },
 {
 "bases": 31,
 "class": "One_Hand_Swords",
-"mods": 983,
+"mods": 722,
 "uniques": 32
 },
 {
 "bases": 27,
 "class": "One_Hand_Axes",
-"mods": 973,
+"mods": 715,
 "uniques": 10
 },
 {
 "bases": 27,
 "class": "One_Hand_Maces",
-"mods": 926,
+"mods": 690,
 "uniques": 13
 },
 {
 "bases": 28,
 "class": "Sceptres",
-"mods": 1308,
+"mods": 989,
 "uniques": 27
 },
 {
 "bases": 17,
 "class": "Rune_Daggers",
-"mods": 1260,
+"mods": 954,
 "uniques": 15
 },
 {
 "bases": 25,
 "class": "Thrusting_One_Hand_Swords",
-"mods": 962,
+"mods": 721,
 "uniques": 8
 },
 {
 "bases": 28,
 "class": "Bows",
-"mods": 914,
+"mods": 723,
 "uniques": 31
 },
 {
 "bases": 15,
 "class": "Staves",
-"mods": 1392,
+"mods": 1132,
 "uniques": 18
 },
 {
 "bases": 24,
 "class": "Two_Hand_Swords",
-"mods": 1002,
+"mods": 787,
 "uniques": 20
 },
 {
 "bases": 24,
 "class": "Two_Hand_Axes",
-"mods": 977,
+"mods": 768,
 "uniques": 20
 },
 {
 "bases": 24,
 "class": "Two_Hand_Maces",
-"mods": 939,
+"mods": 745,
 "uniques": 16
 },
 {
 "bases": 11,
 "class": "Warstaves",
-"mods": 1144,
+"mods": 909,
 "uniques": 23
 },
 {
@@ -99,19 +99,19 @@
 {
 "bases": 88,
 "class": "Amulets",
-"mods": 1553,
+"mods": 1058,
 "uniques": 86
 },
 {
 "bases": 40,
 "class": "Rings",
-"mods": 914,
+"mods": 641,
 "uniques": 113
 },
 {
 "bases": 12,
 "class": "Belts",
-"mods": 708,
+"mods": 524,
 "uniques": 62
 },
 {
@@ -123,295 +123,295 @@
 {
 "bases": 15,
 "class": "Gloves_str",
-"mods": 1761,
+"mods": 1142,
 "uniques": 0
 },
 {
 "bases": 15,
 "class": "Gloves_dex",
-"mods": 1752,
+"mods": 1137,
 "uniques": 0
 },
 {
 "bases": 15,
 "class": "Gloves_int",
-"mods": 1772,
+"mods": 1134,
 "uniques": 0
 },
 {
 "bases": 10,
 "class": "Gloves_str_dex",
-"mods": 1768,
+"mods": 1155,
 "uniques": 0
 },
 {
 "bases": 11,
 "class": "Gloves_str_int",
-"mods": 1800,
+"mods": 1161,
 "uniques": 0
 },
 {
 "bases": 10,
 "class": "Gloves_dex_int",
-"mods": 1789,
+"mods": 1155,
 "uniques": 0
 },
 {
 "bases": 15,
 "class": "Boots_str",
-"mods": 1501,
+"mods": 960,
 "uniques": 0
 },
 {
 "bases": 14,
 "class": "Boots_dex",
-"mods": 1511,
+"mods": 962,
 "uniques": 0
 },
 {
 "bases": 14,
 "class": "Boots_int",
-"mods": 1524,
+"mods": 959,
 "uniques": 0
 },
 {
 "bases": 11,
 "class": "Boots_str_dex",
-"mods": 1506,
+"mods": 975,
 "uniques": 0
 },
 {
 "bases": 10,
 "class": "Boots_str_int",
-"mods": 1545,
+"mods": 978,
 "uniques": 0
 },
 {
 "bases": 12,
 "class": "Boots_dex_int",
-"mods": 1540,
+"mods": 980,
 "uniques": 0
 },
 {
 "bases": 21,
 "class": "Body_Armours_str",
-"mods": 1669,
+"mods": 1152,
 "uniques": 0
 },
 {
 "bases": 20,
 "class": "Body_Armours_dex",
-"mods": 1662,
+"mods": 1160,
 "uniques": 0
 },
 {
 "bases": 20,
 "class": "Body_Armours_int",
-"mods": 1686,
+"mods": 1151,
 "uniques": 0
 },
 {
 "bases": 20,
 "class": "Body_Armours_str_dex",
-"mods": 1699,
+"mods": 1174,
 "uniques": 0
 },
 {
 "bases": 20,
 "class": "Body_Armours_str_int",
-"mods": 1717,
+"mods": 1175,
 "uniques": 0
 },
 {
 "bases": 20,
 "class": "Body_Armours_dex_int",
-"mods": 1707,
+"mods": 1179,
 "uniques": 0
 },
 {
 "bases": 3,
 "class": "Body_Armours_str_dex_int",
-"mods": 1741,
+"mods": 1210,
 "uniques": 0
 },
 {
 "bases": 14,
 "class": "Helmets_str",
-"mods": 1642,
+"mods": 1139,
 "uniques": 0
 },
 {
 "bases": 13,
 "class": "Helmets_dex",
-"mods": 1649,
+"mods": 1149,
 "uniques": 0
 },
 {
 "bases": 14,
 "class": "Helmets_int",
-"mods": 1646,
+"mods": 1129,
 "uniques": 0
 },
 {
 "bases": 16,
 "class": "Helmets_str_dex",
-"mods": 1668,
+"mods": 1161,
 "uniques": 0
 },
 {
 "bases": 17,
 "class": "Helmets_str_int",
-"mods": 1671,
+"mods": 1156,
 "uniques": 0
 },
 {
 "bases": 17,
 "class": "Helmets_dex_int",
-"mods": 1676,
+"mods": 1163,
 "uniques": 0
 },
 {
 "bases": 15,
 "class": "Quivers",
-"mods": 672,
+"mods": 495,
 "uniques": 21
 },
 {
 "bases": 19,
 "class": "Shields_str",
-"mods": 854,
+"mods": 587,
 "uniques": 0
 },
 {
 "bases": 18,
 "class": "Shields_dex",
-"mods": 861,
+"mods": 594,
 "uniques": 0
 },
 {
 "bases": 18,
 "class": "Shields_int",
-"mods": 904,
+"mods": 591,
 "uniques": 0
 },
 {
 "bases": 13,
 "class": "Shields_str_dex",
-"mods": 894,
+"mods": 619,
 "uniques": 0
 },
 {
 "bases": 13,
 "class": "Shields_str_int",
-"mods": 903,
+"mods": 624,
 "uniques": 0
 },
 {
 "bases": 13,
 "class": "Shields_dex_int",
-"mods": 904,
+"mods": 627,
 "uniques": 0
 },
 {
 "bases": 1,
 "class": "Crimson_Jewel",
-"mods": 311,
+"mods": 333,
 "uniques": 58
 },
 {
 "bases": 1,
 "class": "Viridian_Jewel",
-"mods": 318,
+"mods": 341,
 "uniques": 58
 },
 {
 "bases": 1,
 "class": "Cobalt_Jewel",
-"mods": 311,
+"mods": 335,
 "uniques": 55
 },
 {
 "bases": 1,
 "class": "Prismatic_Jewel",
-"mods": 322,
+"mods": 345,
 "uniques": 7
 },
 {
 "bases": 1,
 "class": "Murderous_Eye_Jewel",
-"mods": 512,
+"mods": 532,
 "uniques": 2
 },
 {
 "bases": 1,
 "class": "Searching_Eye_Jewel",
-"mods": 416,
+"mods": 433,
 "uniques": 2
 },
 {
 "bases": 1,
 "class": "Hypnotic_Eye_Jewel",
-"mods": 444,
+"mods": 468,
 "uniques": 2
 },
 {
 "bases": 1,
 "class": "Ghastly_Eye_Jewel",
-"mods": 364,
+"mods": 382,
 "uniques": 2
 },
 {
 "bases": 1,
 "class": "Assembled_Eye_Jewel",
-"mods": 721,
+"mods": 748,
 "uniques": 1
 },
 {
 "bases": 1,
 "class": "Timeless_Jewel",
-"mods": 292,
+"mods": 315,
 "uniques": 6
 },
 {
 "bases": 12,
 "class": "Life_Flasks",
-"mods": 101,
+"mods": 62,
 "uniques": 1
 },
 {
 "bases": 12,
 "class": "Mana_Flasks",
-"mods": 85,
+"mods": 55,
 "uniques": 5
 },
 {
 "bases": 18,
 "class": "Utility_Flasks",
-"mods": 105,
+"mods": 36,
 "uniques": 32
 },
 {
 "bases": 10,
 "class": "Tinctures",
-"mods": 59,
+"mods": 48,
 "uniques": 5
 },
 {
 "bases": 1,
 "class": "Small_Cluster_Jewel",
-"mods": 262,
+"mods": 284,
 "uniques": 8
 },
 {
 "bases": 1,
 "class": "Medium_Cluster_Jewel",
-"mods": 231,
+"mods": 250,
 "uniques": 1
 },
 {
 "bases": 1,
 "class": "Large_Cluster_Jewel",
-"mods": 232,
+"mods": 250,
 "uniques": 1
 }
 ],
@@ -428,17 +428,9 @@
 "명중 시 %1%의 확률로 4초 동안 적 위협",
 "적중 시 %1%의 확률로 4초 동안 적 위협"
 ],
-"#%increasedDamageper#Dexterity": [
-"민첩 100당 피해 %1% 증가",
-"민첩 15당 피해 %1% 증가"
-],
 "#%increasedDamageper#Intelligence": [
 "지능 100당 피해 %1% 증가",
 "지능 15당 피해 %1% 증가"
-],
-"#%increasedDamageper#Strength": [
-"힘 100당 피해 %1% 증가",
-"힘 15당 피해 %1% 증가"
 ],
 "#%increasedSpellDamageper#Intelligence": [
 "지능 10당 주문 피해 %1% 증가",
